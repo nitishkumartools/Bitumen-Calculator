@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0ER2M3KBQ8"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-0ER2M3KBQ8');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asphalt Calculator – Calculate Asphalt Quantity &amp; Tonnage</title>
+    <meta name="description" content="Use our free asphalt calculator to estimate asphalt volume, weight and tonnage from length, width, thickness and asphalt density. Includes metric and imperial units.">
+    <meta name="keywords" content="asphalt calculator, asphalt quantity, asphalt tonnage, asphalt weight, driveway asphalt calculator, pavement estimator, asphalt volume">
+    <meta name="author" content="Bitumen Calculator">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://bitumencalculator.cloud/asphalt-calculator.html" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%23f59e0b'/><text x='50' y='68' font-size='55' font-weight='900' text-anchor='middle' fill='%230f172a' font-family='Arial'>B</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%23f59e0b'/><text x='50' y='68' font-size='55' font-weight='900' text-anchor='middle' fill='%230f172a' font-family='Arial'>B</text></svg>">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Asphalt Calculator – Calculate Asphalt Quantity &amp; Tonnage">
+    <meta property="og:description" content="Use our free asphalt calculator to estimate asphalt volume, weight and tonnage from length, width, thickness and asphalt density.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bitumencalculator.cloud/asphalt-calculator.html">
+    <meta property="og:image" content="https://bitumencalculator.cloud/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Bitumen Calculator">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Asphalt Calculator – Calculate Asphalt Quantity &amp; Tonnage">
+    <meta name="twitter:description" content="Use our free asphalt calculator to estimate asphalt volume, weight and tonnage from length, width, thickness and asphalt density.">
+    <meta name="twitter:image" content="https://bitumencalculator.cloud/og-image.jpg">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Asphalt Calculator",
+      "description": "Calculate required quantities of asphalt mix, tonnage, and material costs for driveway, road, and paving projects.",
+      "url": "https://bitumencalculator.cloud/asphalt-calculator.html",
+      "applicationCategory": "EngineeringCalculator",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Bitumen Calculator",
+        "url": "https://bitumencalculator.cloud/"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://bitumencalculator.cloud/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Asphalt Calculator",
+          "item": "https://bitumencalculator.cloud/asphalt-calculator.html"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you calculate asphalt quantity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calculate asphalt quantity by multiplying pavement length by width to get area, multiplying area by layer thickness (converted to meters or feet) to get volume, and multiplying volume by mix density (e.g., 2400 kg/m³)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many tonnes of asphalt do I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To find tonnes of asphalt required, convert your volume into cubic meters and multiply by density in t/m³ (typically 2.3 to 2.5 t/m³). For example, 17.5 m³ at 2.4 t/m³ equals 42 tonnes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What density should I use for asphalt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard compacted asphalt mix density typically ranges between 2300 kg/m³ and 2450 kg/m³ (143 to 153 lb/ft³). 2400 kg/m³ is a common benchmark default, but exact values should come from job-mix specs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How thick should an asphalt layer be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Asphalt thickness depends on traffic load and subgrade design. Residential driveways are typically 50 mm to 75 mm (2 to 3 in), while heavy commercial roads require multiple layers totaling 100 mm to 200+ mm."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">Skip to main content</a>
+
+    <!-- NAVBAR -->
+    <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" role="navigation" aria-label="Main navigation">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="/" class="flex items-center gap-2 font-bold text-xl tracking-tight text-amber-500" aria-label="Bitumen Calculator Homepage">
+                <span class="bg-amber-500 text-slate-900 rounded px-2 py-0.5 font-black">B</span> Bitumen Calculator
+            </a>
+            <div class="flex gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-300 overflow-x-auto whitespace-nowrap">
+                <a href="/" class="hover:text-amber-400 transition-colors">Bitumen Calculator</a>
+                <a href="/asphalt-calculator.html" class="hover:text-amber-400 transition-colors text-amber-400 font-semibold" aria-current="page">Asphalt Calculator</a>
+                <a href="/about.html" class="hover:text-amber-400 transition-colors">About</a>
+                <a href="/contact.html" class="hover:text-amber-400 transition-colors">Contact</a>
+                <a href="/terms.html" class="hover:text-amber-400 transition-colors">Terms</a>
+                <a href="/privacy.html" class="hover:text-amber-400 transition-colors">Privacy</a>
+                <a href="/disclaimer.html" class="hover:text-amber-400 transition-colors">Disclaimer</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="flex-grow max-w-7xl w-full mx-auto px-4 py-8">
+
+        <!-- BREADCRUMB -->
+        <nav aria-label="Breadcrumb" class="mb-4">
+            <ol class="flex text-xs text-slate-500" itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a href="/" class="hover:text-amber-600 transition-colors" itemprop="item"><span itemprop="name">Home</span></a>
+                    <meta itemprop="position" content="1" />
+                </li>
+                <li class="mx-2">/</li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <span itemprop="name" class="text-slate-800 font-semibold">Asphalt Calculator</span>
+                    <meta itemprop="position" content="2" />
+                </li>
+            </ol>
+        </nav>
+
+        <!-- HERO -->
+        <div class="mb-8 text-center md:text-left">
+            <span class="text-xs uppercase font-bold tracking-widest text-amber-600 bg-amber-50 px-2.5 py-1 rounded">Pavement Material Tool</span>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">Asphalt Calculator</h1>
+            <p class="text-slate-600 mt-1 max-w-2xl">Estimate the required asphalt volume, total mix weight, and tonnage for driveways, roads, and paving projects. Enter dimensions, adjust density, and calculate estimated material costs.</p>
+        </div>
+
+        <!-- CALCULATOR GRID -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+
+            <!-- LEFT: INPUT FORM -->
+            <div class="lg:col-span-7 space-y-6">
+                <form id="asphaltForm" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-6" novalidate>
+                    <div>
+                        <h2 class="text-xl font-bold text-slate-900">Project Dimensions & Density</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">Enter pavement dimensions and mix density to estimate total required asphalt tonnage.</p>
+                    </div>
+                    <hr class="border-slate-100">
+
+                    <!-- Dimensions -->
+                    <div>
+                        <h3 class="text-sm font-bold text-slate-700 uppercase tracking-wider mb-4">Dimensions</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div>
+                                <label for="asphaltLength" class="block text-xs font-semibold text-slate-600 mb-1">Length</label>
+                                <div class="flex rounded-md shadow-sm">
+                                    <input type="number" id="asphaltLength" step="any" min="0.001" value="100" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="e.g. 100" aria-describedby="asphaltLength-error">
+                                    <select id="asphaltLengthUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600" aria-label="Length unit">
+                                        <option value="m" selected>m</option>
+                                        <option value="ft">ft</option>
+                                    </select>
+                                </div>
+                                <p id="asphaltLength-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
+                            </div>
+                            <div>
+                                <label for="asphaltWidth" class="block text-xs font-semibold text-slate-600 mb-1">Width</label>
+                                <div class="flex rounded-md shadow-sm">
+                                    <input type="number" id="asphaltWidth" step="any" min="0.001" value="3.5" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="e.g. 3.5" aria-describedby="asphaltWidth-error">
+                                    <select id="asphaltWidthUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600" aria-label="Width unit">
+                                        <option value="m" selected>m</option>
+                                        <option value="ft">ft</option>
+                                    </select>
+                                </div>
+                                <p id="asphaltWidth-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
+                            </div>
+                            <div>
+                                <label for="asphaltThickness" class="block text-xs font-semibold text-slate-600 mb-1">Thickness</label>
+                                <div class="flex rounded-md shadow-sm">
+                                    <input type="number" id="asphaltThickness" step="any" min="0.1" value="50" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="e.g. 50" aria-describedby="asphaltThickness-error">
+                                    <select id="asphaltThicknessUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600" aria-label="Thickness unit">
+                                        <option value="mm" selected>mm</option>
+                                        <option value="cm">cm</option>
+                                        <option value="in">in</option>
+                                    </select>
+                                </div>
+                                <p id="asphaltThickness-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Density -->
+                    <div>
+                        <h3 class="text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">Asphalt Density</h3>
+                        <p class="text-xs text-slate-500 mb-3">Default is <strong>2400 kg/m³</strong> (standard compacted asphalt mix example). Adjust according to your project's mix specification.</p>
+                        <div class="w-full md:w-2/3">
+                            <label for="asphaltDensity" class="block text-xs font-semibold text-slate-600 mb-1">Mix Density</label>
+                            <div class="flex rounded-md shadow-sm">
+                                <input type="number" id="asphaltDensity" step="any" min="100" max="5000" value="2400" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="2400" aria-describedby="asphaltDensity-error">
+                                <select id="asphaltDensityUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600" aria-label="Density unit">
+                                    <option value="kg" selected>kg/m³</option>
+                                    <option value="lb">lb/ft³</option>
+                                </select>
+                            </div>
+                            <p id="asphaltDensity-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
+                        </div>
+                    </div>
+
+                    <!-- Optional Cost -->
+                    <div>
+                        <h3 class="text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">Cost Estimation <span class="text-xs text-slate-400 font-normal">(Optional)</span></h3>
+                        <div class="w-full md:w-1/2">
+                            <label for="asphaltPricePerTonne" class="block text-xs font-semibold text-slate-600 mb-1">Price per Tonne</label>
+                            <div class="flex rounded-md shadow-sm">
+                                <span class="bg-slate-100 border border-r-0 border-slate-300 rounded-l-md px-3 py-2 text-sm text-slate-500 font-semibold">$</span>
+                                <input type="number" id="asphaltPricePerTonne" step="any" min="0" class="w-full border border-slate-300 rounded-r-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="e.g. 125.00">
+                            </div>
+                            <p class="text-[11px] text-slate-400 mt-1">Leave blank to calculate material quantity only.</p>
+                        </div>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="flex gap-4 pt-2">
+                        <button type="submit" id="asphaltCalcBtn" class="flex-1 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3 px-6 rounded-lg transition-colors cursor-pointer shadow-sm shadow-amber-500/20 disabled:opacity-50 disabled:cursor-not-allowed">Calculate Asphalt</button>
+                        <button type="button" onclick="resetAsphaltForm()" class="bg-slate-100 hover:bg-slate-200 text-slate-600 font-medium py-3 px-6 rounded-lg transition-colors cursor-pointer">Reset</button>
+                    </div>
+                </form>
+
+                <!-- Live Unit Conversions -->
+                <div id="asphaltLiveConversions" class="bg-slate-100 border border-slate-200 rounded-lg p-4 text-sm hidden">
+                    <h4 class="font-bold text-slate-700 text-xs uppercase tracking-wider mb-2">Standardized SI Values</h4>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-2 text-xs font-mono text-slate-600">
+                        <div>Length: <span id="asphaltLiveLen" class="text-slate-900 font-semibold">—</span></div>
+                        <div>Width: <span id="asphaltLiveWid" class="text-slate-900 font-semibold">—</span></div>
+                        <div>Thickness: <span id="asphaltLiveThick" class="text-amber-600 font-semibold">—</span></div>
+                        <div>Density: <span id="asphaltLiveDens" class="text-slate-900 font-semibold">—</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT: RESULTS PANEL -->
+            <div class="lg:col-span-5 bg-slate-900 text-white rounded-xl p-6 shadow-md min-h-[500px] flex flex-col justify-between" aria-live="polite" aria-atomic="true">
+                <div>
+                    <h2 class="text-xl font-bold border-b border-slate-800 pb-3 flex items-center gap-2">
+                        <span aria-hidden="true">&#128202;</span> Asphalt Material Results
+                    </h2>
+
+                    <!-- Placeholder -->
+                    <div id="asphaltResultsPlaceholder" class="flex flex-col items-center justify-center text-center py-16 px-4">
+                        <div class="bg-slate-800 rounded-full p-4 mb-4">
+                            <svg class="w-8 h-8 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                        </div>
+                        <p class="text-slate-400 text-sm max-w-xs leading-relaxed">Enter your paving dimensions on the left and click <strong>Calculate Asphalt</strong> to see area, volume, total weight, and tonnage.</p>
+                    </div>
+
+                    <!-- Results Content -->
+                    <div id="asphaltResultsContent" class="hidden space-y-5 pt-4">
+
+                        <!-- Area & Volume Grid -->
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <span class="text-xs uppercase tracking-wider text-slate-400 font-medium block">Pavement Area</span>
+                                <div class="text-xl font-semibold mt-0.5 text-white"><span id="resAsphaltArea">0.00</span> m²</div>
+                                <div class="text-xs text-slate-400 mt-0.5">(<span id="resAsphaltAreaFt">0.00</span> ft²)</div>
+                            </div>
+                            <div>
+                                <span class="text-xs uppercase tracking-wider text-slate-400 font-medium block">Asphalt Volume</span>
+                                <div class="text-xl font-semibold mt-0.5 text-amber-400"><span id="resAsphaltVolume">0.00</span> m³</div>
+                                <div class="text-xs text-slate-400 mt-0.5">(<span id="resAsphaltVolumeYd">0.00</span> yd³)</div>
+                            </div>
+                        </div>
+                        <hr class="border-slate-800">
+
+                        <!-- Weight & Tonnes -->
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <span class="text-xs tracking-wider text-slate-400 font-medium block">Total Asphalt Weight</span>
+                                <div class="text-xl font-bold text-white mt-0.5"><span id="resAsphaltWeightKg">0</span> <span class="text-xs text-slate-400">kg</span></div>
+                                <div class="text-xs text-slate-400 mt-0.5">(<span id="resAsphaltWeightLbs">0</span> lbs)</div>
+                            </div>
+                            <div>
+                                <span class="text-xs tracking-wider text-slate-400 font-medium block">Asphalt Required</span>
+                                <div class="text-2xl font-black text-amber-500 mt-0.5"><span id="resAsphaltTonnes">0.00</span> <span class="text-xs text-slate-400">tonnes</span></div>
+                                <div class="text-xs text-slate-400 mt-0.5">(<span id="resAsphaltUsTons">0.00</span> US short tons)</div>
+                            </div>
+                        </div>
+                        <hr class="border-slate-800">
+
+                        <!-- Cost -->
+                        <div id="resAsphaltCostWrapper" class="hidden bg-slate-950 p-4 border-l-4 border-emerald-500 rounded-r-md mt-4">
+                            <span class="text-xs tracking-wider text-emerald-400 font-medium block uppercase">Estimated Material Cost</span>
+                            <div class="text-3xl font-black text-white mt-0.5">$<span id="resAsphaltCost">0.00</span></div>
+                            <p class="text-[10px] text-slate-400 mt-1">*Material cost only. Excludes delivery, site prep, equipment, and labor.</p>
+                        </div>
+
+                        <!-- Calculation Breakdown -->
+                        <div id="asphaltCalcBreakdown" class="hidden bg-slate-950 rounded-lg p-4 border border-slate-800 mt-4">
+                            <h4 class="text-xs uppercase tracking-wider text-amber-400 font-bold mb-3">Calculation Breakdown</h4>
+                            <div class="space-y-2 text-xs font-mono text-slate-300" id="asphaltBreakdownInner"></div>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="pt-4 flex gap-2">
+                            <button onclick="printResults()" class="flex-1 bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold py-2 px-4 rounded-lg transition-colors cursor-pointer flex items-center justify-center gap-2">
+                                <span aria-hidden="true">&#128424;</span> Print
+                            </button>
+                            <button onclick="copyAsphaltResults()" class="flex-1 bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold py-2 px-4 rounded-lg transition-colors cursor-pointer flex items-center justify-center gap-2">
+                                <span aria-hidden="true">&#128203;</span> Copy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-[11px] text-slate-500 pt-4 border-t border-slate-800 text-center lg:text-left mt-6">Estimates are for planning purposes. Verify job mix density and site waste allowances with your contractor.</div>
+            </div>
+        </div>
+
+        <!-- CONTENT SECTION -->
+        <div class="space-y-12 max-w-4xl">
+
+            <!-- HOW TO USE -->
+            <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span aria-hidden="true">&#128221;</span> How to Use the Asphalt Calculator</h2>
+                <p class="text-slate-600 text-sm mb-4 leading-relaxed">Our online asphalt calculator helps civil engineers, paving contractors, and homeowners determine exact asphalt material requirements. Enter your job site parameters to receive immediate material weight and cost estimations:</p>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-slate-700">
+                    <li class="bg-slate-50 p-3 rounded border border-slate-100"><strong class="text-slate-900 block mb-1">1. Length:</strong> Enter the total longitudinal distance of the driveway, road segment, or parking area in meters or feet.</li>
+                    <li class="bg-slate-50 p-3 rounded border border-slate-100"><strong class="text-slate-900 block mb-1">2. Width:</strong> Enter the transverse width of the paved lane or section in meters or feet.</li>
+                    <li class="bg-slate-50 p-3 rounded border border-slate-100"><strong class="text-slate-900 block mb-1">3. Thickness:</strong> Specify the final compacted layer depth in millimeters, centimeters, or inches.</li>
+                    <li class="bg-slate-50 p-3 rounded border border-slate-100"><strong class="text-slate-900 block mb-1">4. Mix Density:</strong> Input the target compacted density (defaults to 2400 kg/m³ or 149.8 lb/ft³).</li>
+                    <li class="bg-slate-50 p-3 rounded border border-slate-100 md:col-span-2"><strong class="text-slate-900 block mb-1">5. Price per Tonne (Optional):</strong> Supply your regional supplier's price per tonne to obtain total material cost estimations.</li>
+                </ul>
+            </section>
+
+            <!-- FORMULA -->
+            <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span aria-hidden="true">&#128300;</span> Asphalt Calculation Formula</h2>
+                <p class="text-slate-600 text-sm mb-4">Estimating hot mix asphalt (HMA) relies on three fundamental engineering formulas:</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-xs text-slate-800">
+                    <div class="bg-slate-50 p-4 rounded border border-slate-200">
+                        <span class="font-bold text-amber-600 block mb-1 font-sans">1. Surface Area</span>
+                        <code>Area (m²) = Length (m) × Width (m)</code>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded border border-slate-200">
+                        <span class="font-bold text-amber-600 block mb-1 font-sans">2. Asphalt Volume</span>
+                        <code>Volume (m³) = Area (m²) × Thickness (m)</code>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded border border-slate-200">
+                        <span class="font-bold text-amber-600 block mb-1 font-sans">3. Total Weight</span>
+                        <code>Weight (kg) = Volume (m³) × Density (kg/m³)</code>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded border border-slate-200">
+                        <span class="font-bold text-amber-600 block mb-1 font-sans">4. Tonnage Conversion</span>
+                        <code>Tonnes = Weight (kg) ÷ 1000</code>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HOW MUCH DO I NEED -->
+            <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span aria-hidden="true">&#10067;</span> How Much Asphalt Do I Need?</h2>
+                <p class="text-slate-600 text-sm leading-relaxed mb-3">The total tonnage of asphalt required for any project depends directly on three dimensions: length, width, and compacted thickness. While area determines surface coverage, layer thickness drives total volume exponentially.</p>
+                <p class="text-slate-600 text-sm leading-relaxed">In addition to raw geometric volume, density plays a critical role. A standard 50 mm (2-inch) lift over a 100 m² surface demands approximately 12 tonnes of material at standard compaction levels. Ordering an extra 5% to 10% allowance is standard practice to account for subgrade irregularities and edge loss during rolling.</p>
+            </section>
+
+            <!-- EXAMPLE -->
+            <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span aria-hidden="true">&#9878;</span> Worked Asphalt Calculation Example</h2>
+                <p class="text-slate-600 text-sm mb-4">Consider a standard road paving section with the following parameters:</p>
+
+                <div class="bg-slate-900 text-white p-5 rounded-lg text-xs font-mono space-y-2 mb-4">
+                    <div>Length = 100 m</div>
+                    <div>Width = 3.5 m</div>
+                    <div>Thickness = 50 mm (0.05 m)</div>
+                    <div>Target Density = 2400 kg/m³</div>
+                </div>
+
+                <div class="space-y-2 text-sm text-slate-700">
+                    <p><strong>Step 1: Calculate Pavement Area</strong><br><span class="font-mono text-xs text-slate-500">100 m × 3.5 m = 350 m²</span></p>
+                    <p><strong>Step 2: Convert Thickness to Meters</strong><br><span class="font-mono text-xs text-slate-500">50 mm ÷ 1000 = 0.05 m</span></p>
+                    <p><strong>Step 3: Calculate Asphalt Volume</strong><br><span class="font-mono text-xs text-slate-500">350 m² × 0.05 m = 17.5 m³</span></p>
+                    <p><strong>Step 4: Calculate Total Asphalt Weight</strong><br><span class="font-mono text-xs text-slate-500">17.5 m³ × 2400 kg/m³ = 42,000 kg</span></p>
+                    <p><strong>Step 5: Convert Weight to Tonnes</strong><br><span class="font-mono text-xs text-amber-600 font-bold">42,000 kg ÷ 1000 = 42 Tonnes</span></p>
+                </div>
+                <p class="text-xs text-slate-500 mt-4"><em>Note: 2400 kg/m³ represents a standard laboratory/field density default example. Always verify target density with your supplier's job-mix formula.</em></p>
+            </section>
+
+            <!-- DENSITY GUIDE -->
+            <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span aria-hidden="true">&#9879;</span> What Density Should I Use for Asphalt?</h2>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4">Asphalt mix density is not universal. It varies based on aggregate gradation, bitumen binder percentage, air void content, and field compaction effort. Typical compacted hot mix asphalt (HMA) ranges between <strong>2300 kg/m³ and 2450 kg/m³</strong> (143 to 153 lb/ft³).</p>
+
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs border-collapse">
+                        <thead>
+                            <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                                <th class="p-2.5">Mix Type</th>
+                                <th class="p-2.5">Metric Density (kg/m³)</th>
+                                <th class="p-2.5">Imperial Density (lb/ft³)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-slate-600 font-mono">
+                            <tr><td class="p-2.5 font-sans font-medium text-slate-800">Standard Hot Mix Asphalt (Default)</td><td class="p-2.5">2400 kg/m³</td><td class="p-2.5">149.8 lb/ft³</td></tr>
+                            <tr><td class="p-2.5 font-sans font-medium text-slate-800">Dense-Graded Wearing Course</td><td class="p-2.5">2320 – 2420 kg/m³</td><td class="p-2.5">144.8 – 151.1 lb/ft³</td></tr>
+                            <tr><td class="p-2.5 font-sans font-medium text-slate-800">Stone Mastic Asphalt (SMA)</td><td class="p-2.5">2380 – 2460 kg/m³</td><td class="p-2.5">148.5 – 153.5 lb/ft³</td></tr>
+                            <tr><td class="p-2.5 font-sans font-medium text-slate-800">Porous / Open-Graded Friction Course</td><td class="p-2.5">2000 – 2200 kg/m³</td><td class="p-2.5">124.8 – 137.3 lb/ft³</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- ROAD CONSTRUCTION -->
+            <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span aria-hidden="true">&#128663;</span> Asphalt Quantity for Paving &amp; Construction</h2>
+                <p class="text-slate-600 text-sm leading-relaxed mb-3">Whether estimating material for residential driveways, commercial parking lots, or municipal highway rehabilitation, calculating accurate mix volume is essential for budget control and logistics.</p>
+                <p class="text-slate-600 text-sm leading-relaxed">If you also need to isolate the raw binder/bitumen requirement contained inside your total asphalt mix tonnage, use our dedicated <a href="/" class="text-amber-600 hover:underline font-semibold">Bitumen Calculator</a>.</p>
+            </section>
+
+            <!-- FAQ SECTION -->
+            <section class="max-w-4xl">
+                <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2"><span aria-hidden="true">&#10067;</span> Frequently Asked Questions</h2>
+                <div class="space-y-2">
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="afaq-1">
+                            <span>How do you calculate asphalt quantity?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="afaq-1" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">To calculate asphalt quantity, multiply length by width to obtain pavement area. Multiply area by compacted lift thickness (converted to meters or feet) to determine total volume. Finally, multiply volume by mix density (e.g. 2400 kg/m³) to get total weight in kilograms or tonnes.</p></div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="afaq-2">
+                            <span>How many tonnes of asphalt do I need?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="afaq-2" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">Asphalt tonnage equals volume in cubic meters multiplied by density in tonnes per cubic meter (e.g. 2.4 t/m³). For example, 100 m² paved at 50 mm thickness equals 5 m³ volume. At 2.4 t/m³ density, you need 12 tonnes of asphalt mix.</p></div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="afaq-3">
+                            <span>How much asphalt is needed for 1 square meter?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="afaq-3" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">For a standard 50 mm (5 cm) thick layer at 2400 kg/m³ density, 1 square meter requires 120 kg (0.12 tonnes) of asphalt mix. A 40 mm layer requires approximately 96 kg per m².</p></div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="afaq-4">
+                            <span>How do I calculate asphalt tonnage in imperial units?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="afaq-4" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">In imperial units, multiply length (ft) × width (ft) × thickness (ft) to get cubic feet. Multiply cubic feet by density (e.g., 149.8 lb/ft³) to get total pounds, then divide by 2000 to convert to US short tons.</p></div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="afaq-5">
+                            <span>What density should I use for asphalt?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="afaq-5" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">Use 2400 kg/m³ (149.8 lb/ft³) as a general default for standard dense-graded HMA. Always verify exact target density with your asphalt plant batch specification sheets.</p></div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="afaq-6">
+                            <span>How thick should an asphalt layer be?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="afaq-6" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">Required asphalt layer thickness depends on subgrade strength, traffic volume, and structural design standards. Residential driveways are typically 50 mm to 75 mm (2 to 3 in), while commercial highways require multiple courses totaling 100 mm to 200+ mm.</p></div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="afaq-7">
+                            <span>How is asphalt volume calculated?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="afaq-7" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">Asphalt volume is calculated using 3D geometry: Volume = Length × Width × Thickness. Ensure all three measurements are converted into the same unit (meters or feet) before multiplying.</p></div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="afaq-8">
+                            <span>Can I calculate asphalt cost with this calculator?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="afaq-8" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">Yes. Enter your supplier's price per tonne into the optional price field to compute total estimated material cost. Note that this covers raw material costs and does not represent a full contractor job quote.</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RELATED CALCULATORS -->
+            <section class="bg-slate-100 border border-slate-200 rounded-xl p-6">
+                <h3 class="text-lg font-bold text-slate-900 mb-3">Related Calculators</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                    <a href="/" class="bg-white p-4 rounded-lg border border-slate-200 hover:border-amber-500 transition-colors flex justify-between items-center font-semibold text-slate-800">
+                        <span>Bitumen Calculator</span>
+                        <span class="text-amber-500 font-bold">&rarr;</span>
+                    </a>
+                    <a href="/asphalt-calculator.html" class="bg-white p-4 rounded-lg border border-slate-200 hover:border-amber-500 transition-colors flex justify-between items-center font-semibold text-amber-600">
+                        <span>Asphalt Calculator</span>
+                        <span class="text-amber-500 font-bold">&rarr;</span>
+                    </a>
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>&#169; <span id="currentYear">2026</span> Bitumen Calculator. For estimation purposes only.</div>
+            <div class="flex gap-4 flex-wrap justify-center">
+                <a href="/" class="hover:text-white transition-colors">Bitumen Calculator</a>
+                <a href="/asphalt-calculator.html" class="hover:text-white transition-colors">Asphalt Calculator</a>
+                <a href="/about.html" class="hover:text-white transition-colors">About Us</a>
+                <a href="/contact.html" class="hover:text-white transition-colors">Contact Us</a>
+                <a href="/terms.html" class="hover:text-white transition-colors">Terms of Service</a>
+                <a href="/privacy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="/disclaimer.html" class="hover:text-white transition-colors">Disclaimer</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-4 right-4 bg-slate-900 text-white px-4 py-3 rounded-lg shadow-lg text-sm font-medium opacity-0 pointer-events-none transition-opacity duration-300 z-50" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
