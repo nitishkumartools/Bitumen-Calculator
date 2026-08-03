@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0ER2M3KBQ8"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-0ER2M3KBQ8');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asphalt Density – Typical Values, Formula &amp; Unit Conversion</title>
+    <meta name="description" content="Learn about asphalt density, common units and the formula for converting asphalt volume to weight. Includes kg/m³, t/m³ and lb/ft³ conversions.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://bitumencalculator.cloud/asphalt-density.html" />
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%23f59e0b'/><text x='50' y='68' font-size='55' font-weight='900' text-anchor='middle' fill='%230f172a' font-family='Arial'>B</text></svg>">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">Skip to main content</a>
+
+    <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" role="navigation">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="/" class="flex items-center gap-2 font-bold text-xl tracking-tight text-amber-500">
+                <span class="bg-amber-500 text-slate-900 rounded px-2 py-0.5 font-black">B</span> Bitumen Calculator
+            </a>
+            <div class="flex gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-300 overflow-x-auto whitespace-nowrap">
+                <a href="/" class="hover:text-amber-400">Home</a>
+                <a href="/asphalt-calculator.html" class="hover:text-amber-400">Asphalt Calc</a>
+                <a href="/asphalt-density.html" class="hover:text-amber-400 text-amber-400 font-semibold" aria-current="page">Asphalt Density</a>
+                <a href="/bitumen-density.html" class="hover:text-amber-400">Bitumen Density</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="flex-grow max-w-4xl w-full mx-auto px-4 py-8 space-y-8">
+
+        <nav aria-label="Breadcrumb" class="mb-4">
+            <ol class="flex text-xs text-slate-500" itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a href="/" class="hover:text-amber-600" itemprop="item"><span itemprop="name">Home</span></a>
+                    <meta itemprop="position" content="1" />
+                </li>
+                <li class="mx-2">/</li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <span itemprop="name" class="text-slate-800 font-semibold">Asphalt Density Guide</span>
+                    <meta itemprop="position" content="2" />
+                </li>
+            </ol>
+        </nav>
+
+        <div>
+            <span class="text-xs uppercase font-bold tracking-widest text-amber-600 bg-amber-50 px-2.5 py-1 rounded">Reference Guide &amp; Unit Converter</span>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">Asphalt Density</h1>
+            <p class="text-slate-600 mt-1">Understanding density parameters for converting compacted asphalt volume to total mass and tonnage.</p>
+        </div>
+
+        <!-- DENSITY UNIT CONVERTER WIDGET -->
+        <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+            <h2 class="text-xl font-bold text-slate-900 mb-2">Asphalt Density Unit Converter</h2>
+            <p class="text-xs text-slate-500 mb-4">Convert asphalt mix density values between SI metric and imperial units.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div>
+                    <label for="densityValue" class="block text-xs font-semibold text-slate-600 mb-1">Density Value</label>
+                    <input type="number" id="densityValue" value="2400" step="any" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500">
+                </div>
+                <div>
+                    <label for="densityFromUnit" class="block text-xs font-semibold text-slate-600 mb-1">From Unit</label>
+                    <select id="densityFromUnit" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-slate-50">
+                        <option value="kg_m3" selected>kg/m³ (Kilograms / m³)</option>
+                        <option value="t_m3">t/m³ (Tonnes / m³)</option>
+                        <option value="lb_ft3">lb/ft³ (Pounds / ft³)</option>
+                    </select>
+                </div>
+                <div class="flex items-end">
+                    <button type="button" onclick="convertAsphaltDensity()" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-2 px-4 rounded-md text-sm transition-colors">Convert Units</button>
+                </div>
+            </div>
+
+            <div id="densityResults" class="mt-4 bg-slate-900 text-white p-4 rounded-lg grid grid-cols-3 gap-2 text-center text-xs font-mono">
+                <div><span class="text-slate-400 block font-sans">kg/m³</span><strong id="resKgM3" class="text-amber-400 text-sm">2,400</strong></div>
+                <div><span class="text-slate-400 block font-sans">t/m³</span><strong id="resTM3" class="text-white text-sm">2.40</strong></div>
+                <div><span class="text-slate-400 block font-sans">lb/ft³</span><strong id="resLbFt3" class="text-white text-sm">149.83</strong></div>
+            </div>
+        </div>
+
+        <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm">
+            <h2 class="text-2xl font-bold text-slate-900">What Is Asphalt Density?</h2>
+            <p>Asphalt density represents the mass of a compacted asphalt mixture per unit of volume. It serves as the mathematical bridge connecting geometric field measurements (length, width, thickness) to physical material weight (tonnes or US tons).</p>
+            
+            <div class="bg-slate-50 p-4 rounded-lg font-mono text-xs border border-slate-200">
+                Mass (kg) = Volume (m³) × Density (kg/m³)
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-800 pt-2">Typical Asphalt Mix Density Ranges</h3>
+            <p>Density varies based on aggregate specific gravity, bitumen binder content, air void targets, and field compaction effort. Below are standard engineering benchmarks:</p>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs border-collapse">
+                    <thead>
+                        <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                            <th class="p-2">Material State / Mix Type</th>
+                            <th class="p-2">kg/m³</th>
+                            <th class="p-2">t/m³</th>
+                            <th class="p-2">lb/ft³</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 font-mono text-slate-700">
+                        <tr><td class="p-2 font-sans font-medium">Standard Compacted HMA (Default Example)</td><td class="p-2">2400</td><td class="p-2">2.40</td><td class="p-2">149.8</td></tr>
+                        <tr><td class="p-2 font-sans font-medium">Stone Mastic Asphalt (SMA)</td><td class="p-2">2380 – 2460</td><td class="p-2">2.38 – 2.46</td><td class="p-2">148.5 – 153.5</td></tr>
+                        <tr><td class="p-2 font-sans font-medium">Loose / Uncompacted Hot Mix</td><td class="p-2">1600 – 1800</td><td class="p-2">1.60 – 1.80</td><td class="p-2">99.8 – 112.3</td></tr>
+                        <tr><td class="p-2 font-sans font-medium">Milled Asphalt (RAP) Bulk Loose</td><td class="p-2">1400 – 1600</td><td class="p-2">1.40 – 1.60</td><td class="p-2">87.4 – 99.8</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-800 pt-2">Factors Influencing Field Density</h3>
+            <ul class="list-disc list-inside space-y-1 text-xs text-slate-600">
+                <li><strong>Compaction Roller Operations:</strong> Steel-wheel vibratory and pneumatic-tire rollers reduce air voids to target percentages (typically 3%–5%).</li>
+                <li><strong>Aggregate Mineralogy:</strong> Dense basalt or granite aggregates yield higher mix densities than lighter limestone formulations.</li>
+                <li><strong>Temperature Loss:</strong> Cool ambient temperatures during placement inhibit proper roller compaction, lowering final density.</li>
+            </ul>
+        </section>
+
+        <section class="bg-slate-100 border border-slate-200 rounded-xl p-6">
+            <h3 class="text-base font-bold text-slate-900 mb-2">Pavement Calculation Tools</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-semibold">
+                <a href="/asphalt-calculator.html" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Quantity Calculator &rarr;</a>
+                <a href="/asphalt-cost-calculator.html" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Cost Calculator &rarr;</a>
+                <a href="/bitumen-density.html" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Bitumen Density Guide &rarr;</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div>&#169; <span id="currentYear">2026</span> Bitumen Calculator. Educational reference guide.</div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
