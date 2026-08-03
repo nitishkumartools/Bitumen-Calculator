@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0ER2M3KBQ8"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-0ER2M3KBQ8');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seal Coat Calculator – Estimate Pavement Sealer Quantity</title>
+    <meta name="description" content="Calculate required seal coat volume in liters and gallons based on surface area, application rate, and number of coats.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://bitumencalculator.cloud/seal-coat-calculator.html" />
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%23f59e0b'/><text x='50' y='68' font-size='55' font-weight='900' text-anchor='middle' fill='%230f172a' font-family='Arial'>B</text></svg>">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">Skip to main content</a>
+
+    <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="/" class="flex items-center gap-2 font-bold text-xl tracking-tight text-amber-500">
+                <span class="bg-amber-500 text-slate-900 rounded px-2 py-0.5 font-black">B</span> Bitumen Calculator
+            </a>
+            <div class="flex gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-300 overflow-x-auto whitespace-nowrap">
+                <a href="/" class="hover:text-amber-400">Home</a>
+                <a href="/asphalt-calculator.html" class="hover:text-amber-400">Asphalt Calc</a>
+                <a href="/seal-coat-calculator.html" class="hover:text-amber-400 text-amber-400 font-semibold" aria-current="page">Seal Coat Calc</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="flex-grow max-w-7xl w-full mx-auto px-4 py-8">
+
+        <nav aria-label="Breadcrumb" class="mb-4">
+            <ol class="flex text-xs text-slate-500" itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a href="/" class="hover:text-amber-600" itemprop="item"><span itemprop="name">Home</span></a>
+                    <meta itemprop="position" content="1" />
+                </li>
+                <li class="mx-2">/</li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <span itemprop="name" class="text-slate-800 font-semibold">Seal Coat Calculator</span>
+                    <meta itemprop="position" content="2" />
+                </li>
+            </ol>
+        </nav>
+
+        <div class="mb-8 text-center md:text-left">
+            <span class="text-xs uppercase font-bold tracking-widest text-amber-600 bg-amber-50 px-2.5 py-1 rounded">Maintenance &amp; Protection Tool</span>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">Seal Coat Calculator</h1>
+            <p class="text-slate-600 mt-1 max-w-2xl">Estimate required liquid seal coat emulsion quantities based on surface area, specified spread rates, and number of passes.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+            <!-- INPUT FORM -->
+            <div class="lg:col-span-7 space-y-6">
+                <form id="sealForm" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-6" novalidate>
+                    <div>
+                        <h2 class="text-xl font-bold text-slate-900">Area &amp; Application Parameters</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">Enter coverage area and manufacturer spread rates.</p>
+                    </div>
+                    <hr class="border-slate-100">
+
+                    <!-- Surface Area -->
+                    <div>
+                        <label for="sealArea" class="block text-xs font-semibold text-slate-600 mb-1">Pavement Surface Area</label>
+                        <div class="flex rounded-md shadow-sm">
+                            <input type="number" id="sealArea" step="any" min="0.001" value="500" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="e.g. 500">
+                            <select id="sealAreaUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
+                                <option value="m2" selected>m²</option>
+                                <option value="ft2">ft²</option>
+                                <option value="yd2">sq yards (yd²)</option>
+                            </select>
+                        </div>
+                        <p id="sealArea-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
+                    </div>
+
+                    <!-- Application Rate & Coats -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="sealRate" class="block text-xs font-semibold text-slate-600 mb-1">Application Rate (per coat)</label>
+                            <div class="flex rounded-md shadow-sm">
+                                <input type="number" id="sealRate" step="any" min="0.01" value="0.8" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="e.g. 0.8">
+                                <select id="sealRateUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
+                                    <option value="L_m2" selected>L/m²</option>
+                                    <option value="gal_yd2">gal/yd²</option>
+                                    <option value="gal_1000ft2">gal/1000 ft²</option>
+                                </select>
+                            </div>
+                            <p id="sealRate-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
+                        </div>
+                        <div>
+                            <label for="sealCoats" class="block text-xs font-semibold text-slate-600 mb-1">Number of Coats</label>
+                            <select id="sealCoats" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-slate-50 focus:outline-none focus:border-amber-500">
+                                <option value="1">1 Coat</option>
+                                <option value="2" selected>2 Coats (Standard)</option>
+                                <option value="3">3 Coats (Heavy Duty)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 pt-2">
+                        <button type="submit" id="sealCalcBtn" class="flex-1 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3 px-6 rounded-lg transition-colors cursor-pointer shadow-sm">Calculate Seal Coat</button>
+                        <button type="button" onclick="resetSealForm()" class="bg-slate-100 hover:bg-slate-200 text-slate-600 font-medium py-3 px-6 rounded-lg transition-colors cursor-pointer">Reset</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- RESULTS PANEL -->
+            <div class="lg:col-span-5 bg-slate-900 text-white rounded-xl p-6 shadow-md min-h-[400px] flex flex-col justify-between" aria-live="polite">
+                <div>
+                    <h2 class="text-xl font-bold border-b border-slate-800 pb-3 flex items-center gap-2">
+                        <span aria-hidden="true">&#128202;</span> Sealer Requirements
+                    </h2>
+
+                    <div id="sealResultsPlaceholder" class="flex flex-col items-center justify-center text-center py-16 px-4">
+                        <div class="bg-slate-800 rounded-full p-4 mb-4">
+                            <svg class="w-8 h-8 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                        </div>
+                        <p class="text-slate-400 text-sm max-w-xs">Enter surface area and spread rate to calculate seal coat volume.</p>
+                    </div>
+
+                    <div id="sealResultsContent" class="hidden space-y-4 pt-4">
+                        <div>
+                            <span class="text-xs uppercase tracking-wider text-slate-400 font-medium block">Total Liquid Sealer Required</span>
+                            <div class="text-3xl font-black text-amber-500 mt-0.5"><span id="resSealLitres">0.00</span> Litres</div>
+                            <div class="text-sm text-slate-300 mt-1">(<span id="resSealGallons">0.00</span> US Gallons)</div>
+                        </div>
+                        <hr class="border-slate-800">
+                        <div class="grid grid-cols-2 gap-2 text-xs text-slate-400">
+                            <div>Normalized Area: <strong class="text-white block text-sm" id="resSealNormArea">0 m²</strong></div>
+                            <div>Passes: <strong class="text-white block text-sm" id="resSealNumCoats">2 Coats</strong></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-[11px] text-slate-500 pt-4 border-t border-slate-800 mt-6">Application rates vary based on surface roughness, aging, and sealer dilution ratios.</div>
+            </div>
+        </div>
+
+        <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm max-w-4xl">
+            <h2 class="text-2xl font-bold text-slate-900">Understanding Surface Seal Coats</h2>
+            <p>A seal coat is a protective liquid emulsion applied over existing asphalt pavements to seal micro-cracks, prevent oxidation from UV exposure, and inhibit water intrusion. It is not structural asphalt.</p>
+            
+            <h3 class="text-lg font-bold text-slate-800">Seal Coat vs. Tack Coat vs. Prime Coat</h3>
+            <ul class="list-disc list-inside space-y-1 text-xs">
+                <li><strong>Seal Coat:</strong> Maintenance surface treatment applied to cured pavement.</li>
+                <li><strong>Tack Coat:</strong> Thin emulsion sprayed between asphalt lifts to bond old and new layers.</li>
+                <li><strong>Prime Coat:</strong> Low-viscosity binder sprayed onto untreated aggregate base before asphalt placement.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div>&#169; <span id="currentYear">2026</span> Bitumen Calculator. For estimation purposes only.</div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
