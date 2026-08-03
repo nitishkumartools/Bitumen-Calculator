@@ -582,3 +582,250 @@ document.addEventListener('DOMContentLoaded', () => {
         updateAsphaltLiveConversions();
     }
 });
+
+// ============================================
+// EXTENDED CALCULATOR MODULES
+// ============================================
+
+// --- 1. ASPHALT COST CALCULATOR ---
+document.addEventListener('DOMContentLoaded', () => {
+    const costForm = document.getElementById('asphaltCostForm');
+    if (costForm) {
+        const prepCheckbox = document.getElementById('costEnableBasePrep');
+        const remCheckbox = document.getElementById('costEnableRemoval');
+
+        if (prepCheckbox) {
+            prepCheckbox.addEventListener('change', (e) => {
+                document.getElementById('costBasePrepWrapper').classList.toggle('hidden', !e.target.checked);
+            });
+        }
+        if (remCheckbox) {
+            remCheckbox.addEventListener('change', (e) => {
+                document.getElementById('costRemovalWrapper').classList.toggle('hidden', !e.target.checked);
+            });
+        }
+
+        costForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const len = parseFloat(document.getElementById('costLength').value);
+            const wid = parseFloat(document.getElementById('costWidth').value);
+            const thick = parseFloat(document.getElementById('costThickness').value);
+            const dens = parseFloat(document.getElementById('costDensity').value);
+            const matPrice = parseFloat(document.getElementById('costMaterialPrice').value);
+
+            if (isNaN(len) || isNaN(wid) || isNaN(thick) || isNaN(dens) || isNaN(matPrice)) {
+                showToast('Please fill out all required fields.', 'error');
+                return;
+            }
+
+            const lenUnit = document.getElementById('costLengthUnit').value;
+            const widUnit = document.getElementById('costWidthUnit').value;
+            const thickUnit = document.getElementById('costThicknessUnit').value;
+            const densUnit = document.getElementById('costDensityUnit').value;
+            const laborUnit = document.getElementById('costLaborUnit').value;
+            const laborRate = parseFloat(document.getElementById('costLaborRate').value) || 0;
+
+            const lenM = len * CONVERSIONS.length[lenUnit];
+            const widM = wid * CONVERSIONS.length[widUnit];
+            const thickM = thick * CONVERSIONS.thickness[thickUnit];
+            const densKg = dens * CONVERSIONS.density[densUnit];
+
+            const areaM2 = lenM * widM;
+            const areaFt2 = areaM2 * 10.76391;
+            const volM3 = areaM2 * thickM;
+            const weightKg = volM3 * densKg;
+            const tonnes = weightKg / 1000;
+
+            const matCost = tonnes * matPrice;
+            const laborCost = (laborUnit === 'm2') ? (areaM2 * laborRate) : (areaFt2 * laborRate);
+
+            let basePrep = 0;
+            if (document.getElementById('costEnableBasePrep')?.checked) {
+                basePrep = parseFloat(document.getElementById('costBasePrepAmount').value) || 0;
+            }
+
+            let remCost = 0;
+            if (document.getElementById('costEnableRemoval')?.checked) {
+                remCost = parseFloat(document.getElementById('costRemovalAmount').value) || 0;
+            }
+
+            const totalCost = matCost + laborCost + basePrep + remCost;
+            const costPerArea = (laborUnit === 'm2') ? (totalCost / areaM2) : (totalCost / areaFt2);
+
+            const fmt = (n) => n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+            document.getElementById('resTotalCost').innerText = fmt(totalCost);
+            document.getElementById('resCostPerArea').innerText = fmt(costPerArea);
+            document.getElementById('resUnitAreaLabel').innerText = (laborUnit === 'm2') ? 'm²' : 'ft²';
+
+            document.getElementById('resCostArea').innerText = `${fmt(areaM2)} m² (${fmt(areaFt2)} ft²)`;
+            document.getElementById('resCostTonnes').innerText = `${fmt(tonnes)} Tonnes`;
+            document.getElementById('resMaterialCost').innerText = `$${fmt(matCost)}`;
+            document.getElementById('resLaborCost').innerText = `$${fmt(laborCost)}`;
+            document.getElementById('resBasePrepCost').innerText = `$${fmt(basePrep)}`;
+            document.getElementById('resRemovalCost').innerText = `$${fmt(remCost)}`;
+
+            document.getElementById('costResultsPlaceholder').classList.add('hidden');
+            document.getElementById('costResultsContent').classList.remove('hidden');
+            showToast('Paving cost calculated!', 'success');
+        });
+    }
+
+    // --- 2. SEAL COAT CALCULATOR ---
+    const sealForm = document.getElementById('sealForm');
+    if (sealForm) {
+        sealForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const area = parseFloat(document.getElementById('sealArea').value);
+            const rate = parseFloat(document.getElementById('sealRate').value);
+            const coats = parseInt(document.getElementById('sealCoats').value, 10);
+
+            if (isNaN(area) || isNaN(rate)) {
+                showToast('Please enter valid area and rate.', 'error');
+                return;
+            }
+
+            const areaUnit = document.getElementById('sealAreaUnit').value;
+            const rateUnit = document.getElementById('sealRateUnit').value;
+
+            // Normalize Area to m²
+            let areaM2 = area;
+            if (areaUnit === 'ft2') areaM2 = area * 0.092903;
+            else if (areaUnit === 'yd2') areaM2 = area * 0.836127;
+
+            // Normalize Rate to L/m²
+            let rateLM2 = rate;
+            if (rateUnit === 'gal_yd2') rateLM2 = (rate * 3.78541) / 0.836127;
+            else if (rateUnit === 'gal_1000ft2') rateLM2 = (rate * 3.78541) / 92.903;
+
+            const totalLitres = areaM2 * rateLM2 * coats;
+            const totalGallons = totalLitres / 3.78541;
+
+            const fmt = (n) => n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+            document.getElementById('resSealLitres').innerText = fmt(totalLitres);
+            document.getElementById('resSealGallons').innerText = fmt(totalGallons);
+            document.getElementById('resSealNormArea').innerText = `${fmt(areaM2)} m²`;
+            document.getElementById('resSealNumCoats').innerText = `${coats} Coat(s)`;
+
+            document.getElementById('sealResultsPlaceholder').classList.add('hidden');
+            document.getElementById('sealResultsContent').classList.remove('hidden');
+            showToast('Seal coat quantity calculated!', 'success');
+        });
+    }
+
+    // --- 3. REMOVAL CALCULATOR ---
+    const remForm = document.getElementById('removalForm');
+    if (remForm) {
+        remForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const area = parseFloat(document.getElementById('remArea').value);
+            const depth = parseFloat(document.getElementById('remDepth').value);
+            const dens = parseFloat(document.getElementById('remDensity').value);
+            const swell = parseFloat(document.getElementById('remSwellFactor').value) || 1.2;
+            const truckCap = parseFloat(document.getElementById('remTruckCap').value) || 15;
+            const haulRate = parseFloat(document.getElementById('remHaulRate').value) || 0;
+
+            if (isNaN(area) || isNaN(depth) || isNaN(dens)) {
+                showToast('Please enter valid removal parameters.', 'error');
+                return;
+            }
+
+            const areaUnit = document.getElementById('remAreaUnit').value;
+            const depthUnit = document.getElementById('remDepthUnit').value;
+            const densUnit = document.getElementById('remDensityUnit').value;
+
+            let areaM2 = area;
+            if (areaUnit === 'ft2') areaM2 = area * 0.092903;
+            else if (areaUnit === 'yd2') areaM2 = area * 0.836127;
+
+            const depthM = depth * CONVERSIONS.thickness[depthUnit];
+            const densKg = dens * CONVERSIONS.density[densUnit];
+
+            const inPlaceVolM3 = areaM2 * depthM;
+            const looseVolM3 = inPlaceVolM3 * swell;
+            const totalKg = inPlaceVolM3 * densKg;
+            const tonnes = totalKg / 1000;
+            const trucks = Math.ceil(tonnes / truckCap);
+            const totalHaulCost = tonnes * haulRate;
+
+            const fmt = (n) => n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+            document.getElementById('resRemTonnes').innerText = fmt(tonnes);
+            document.getElementById('resRemTrucks').innerText = trucks;
+            document.getElementById('resRemInPlaceVol').innerText = `${fmt(inPlaceVolM3)} m³`;
+            document.getElementById('resRemLooseVol').innerText = `${fmt(looseVolM3)} m³`;
+            document.getElementById('resRemCost').innerText = `$${fmt(totalHaulCost)}`;
+
+            document.getElementById('remResultsPlaceholder').classList.add('hidden');
+            document.getElementById('remResultsContent').classList.remove('hidden');
+            showToast('Removal estimation complete!', 'success');
+        });
+    }
+});
+
+// --- DENSITY CONVERTERS ---
+function convertAsphaltDensity() {
+    const val = parseFloat(document.getElementById('densityValue').value);
+    const unit = document.getElementById('densityFromUnit').value;
+    if (isNaN(val)) return;
+
+    let kgM3 = val;
+    if (unit === 't_m3') kgM3 = val * 1000;
+    else if (unit === 'lb_ft3') kgM3 = val * 16.018463;
+
+    const tM3 = kgM3 / 1000;
+    const lbFt3 = kgM3 / 16.018463;
+
+    document.getElementById('resKgM3').innerText = kgM3.toLocaleString('en-US', { maximumFractionDigits: 2 });
+    document.getElementById('resTM3').innerText = tM3.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    document.getElementById('resLbFt3').innerText = lbFt3.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+function convertBitumenDensity() {
+    const val = parseFloat(document.getElementById('bitDensityValue').value);
+    const unit = document.getElementById('bitDensityFromUnit').value;
+    if (isNaN(val)) return;
+
+    let kgM3 = val;
+    if (unit === 'g_cm3' || unit === 'kg_l' || unit === 't_m3') kgM3 = val * 1000;
+    else if (unit === 'lb_ft3') kgM3 = val * 16.018463;
+
+    const gCm3 = kgM3 / 1000;
+    const lbFt3 = kgM3 / 16.018463;
+
+    document.getElementById('resBitKgM3').innerText = kgM3.toLocaleString('en-US', { maximumFractionDigits: 2 });
+    document.getElementById('resBitGCm3').innerText = gCm3.toFixed(3);
+    document.getElementById('resBitKgL').innerText = gCm3.toFixed(3);
+    document.getElementById('resBitTM3').innerText = gCm3.toFixed(3);
+    document.getElementById('resBitLbFt3').innerText = lbFt3.toFixed(2);
+}
+
+function resetCostForm() {
+    document.getElementById('asphaltCostForm')?.reset();
+    document.getElementById('costBasePrepWrapper')?.classList.add('hidden');
+    document.getElementById('costRemovalWrapper')?.classList.add('hidden');
+    document.getElementById('costResultsPlaceholder')?.classList.remove('hidden');
+    document.getElementById('costResultsContent')?.classList.add('hidden');
+}
+
+function resetSealForm() {
+    document.getElementById('sealForm')?.reset();
+    document.getElementById('sealResultsPlaceholder')?.classList.remove('hidden');
+    document.getElementById('sealResultsContent')?.classList.add('hidden');
+}
+
+function resetRemovalForm() {
+    document.getElementById('removalForm')?.reset();
+    document.getElementById('remResultsPlaceholder')?.classList.remove('hidden');
+    document.getElementById('remResultsContent')?.classList.add('hidden');
+}
+
+function copyCostResults() {
+    const totalCost = document.getElementById('resTotalCost')?.innerText || '0';
+    const tonnes = document.getElementById('resCostTonnes')?.innerText || '0';
+    const text = `Asphalt Paving Cost Summary\nTotal Estimated Cost: $${totalCost}\nMaterial Required: ${tonnes}\nCalculated via Bitumen Calculator`;
+    if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => showToast('Summary copied!', 'success'));
+    }
+}
