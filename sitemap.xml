@@ -43,6 +43,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://bitumencalculator.cloud/blog</loc>
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bitumencalculator.cloud/blog/seal-coating-driveway</loc>
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://bitumencalculator.cloud/about.html</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
