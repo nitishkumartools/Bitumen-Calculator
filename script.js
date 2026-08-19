@@ -67,6 +67,16 @@ function clearValidation(input, errorId) {
     input.setAttribute('aria-invalid', 'false');
 }
 
+function hideOldResults(placeholderId, contentId, extraIds = []) {
+    document.getElementById(placeholderId)?.classList.remove('hidden');
+    document.getElementById(contentId)?.classList.add('hidden');
+
+    extraIds.forEach(id => {
+        document.getElementById(id)?.classList.add('hidden');
+    });
+}
+
+
 // ====== LIVE UNIT CONVERSION (BITUMEN CALCULATOR) ======
 function updateLiveConversions() {
     const lenEl = document.getElementById('length');
