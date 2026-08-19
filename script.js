@@ -426,34 +426,6 @@ function resetAsphaltForm() {
     showToast('Asphalt calculator reset successfully', 'info');
 }
 
-function copyAsphaltResults() {
-    const area = document.getElementById('resAsphaltArea')?.innerText || '0';
-    const volume = document.getElementById('resAsphaltVolume')?.innerText || '0';
-    const weightKg = document.getElementById('resAsphaltWeightKg')?.innerText || '0';
-    const tonnes = document.getElementById('resAsphaltTonnes')?.innerText || '0';
-    const costWrapper = document.getElementById('resAsphaltCostWrapper');
-    const costEl = document.getElementById('resAsphaltCost');
-
-    let text = `Asphalt Calculator Results\n`;
-    text += `========================\n`;
-    text += `Pavement Area: ${area} m²\n`;
-    text += `Asphalt Volume: ${volume} m³\n`;
-    text += `Total Weight: ${weightKg} kg\n`;
-    text += `Asphalt Required: ${tonnes} tonnes\n`;
-
-    if (costWrapper && !costWrapper.classList.contains('hidden') && costEl) {
-        text += `Estimated Cost: $${costEl.innerText}\n`;
-    }
-    text += `\nCalculated via Bitumen Calculator (asphalt-calculator.html)`;
-
-    if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text)
-            .then(() => showToast('Asphalt results copied to clipboard!', 'success'))
-            .catch(() => showToast('Failed to copy. Please try manually.', 'error'));
-    } else {
-        showToast('Clipboard access unavailable.', 'error');
-    }
-}
 
 // ====== COMMON UTILITIES ======
 function toggleAccordion(element) {
@@ -821,11 +793,3 @@ function resetRemovalForm() {
     document.getElementById('remResultsContent')?.classList.add('hidden');
 }
 
-function copyCostResults() {
-    const totalCost = document.getElementById('resTotalCost')?.innerText || '0';
-    const tonnes = document.getElementById('resCostTonnes')?.innerText || '0';
-    const text = `Asphalt Paving Cost Summary\nTotal Estimated Cost: $${totalCost}\nMaterial Required: ${tonnes}\nCalculated via Bitumen Calculator`;
-    if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(() => showToast('Summary copied!', 'success'));
-    }
-}
