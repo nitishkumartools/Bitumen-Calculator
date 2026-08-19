@@ -76,6 +76,21 @@ function hideOldResults(placeholderId, contentId, extraIds = []) {
     });
 }
 
+function watchForChangedInputs(formId, placeholderId, contentId, extraIds = []) {
+    const form = document.getElementById(formId);
+    if (!form) return;
+
+    form.querySelectorAll('input, select').forEach(field => {
+        field.addEventListener('input', () => {
+            hideOldResults(placeholderId, contentId, extraIds);
+        });
+
+        field.addEventListener('change', () => {
+            hideOldResults(placeholderId, contentId, extraIds);
+        });
+    });
+}
+
 
 // ====== LIVE UNIT CONVERSION (BITUMEN CALCULATOR) ======
 function updateLiveConversions() {
