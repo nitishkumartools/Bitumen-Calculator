@@ -610,10 +610,18 @@ document.addEventListener('DOMContentLoaded', () => {
             const dens = parseFloat(document.getElementById('costDensity').value);
             const matPrice = parseFloat(document.getElementById('costMaterialPrice').value);
 
-            if (isNaN(len) || isNaN(wid) || isNaN(thick) || isNaN(dens) || isNaN(matPrice)) {
-                showToast('Please fill out all required fields.', 'error');
-                return;
-            }
+          if (
+    isNaN(len) || isNaN(wid) || isNaN(thick) ||
+    isNaN(dens) || isNaN(matPrice) ||
+    len <= 0 || wid <= 0 || thick <= 0 ||
+    dens <= 0 || matPrice < 0
+) {
+    document.getElementById('costResultsPlaceholder')?.classList.remove('hidden');
+    document.getElementById('costResultsContent')?.classList.add('hidden');
+    showToast('Please enter valid positive values.', 'error');
+    return;
+}
+
 
             const lenUnit = document.getElementById('costLengthUnit').value;
             const widUnit = document.getElementById('costWidthUnit').value;
@@ -621,6 +629,13 @@ document.addEventListener('DOMContentLoaded', () => {
             const densUnit = document.getElementById('costDensityUnit').value;
             const laborUnit = document.getElementById('costLaborUnit').value;
             const laborRate = parseFloat(document.getElementById('costLaborRate').value) || 0;
+
+            if (laborRate < 0) {
+    document.getElementById('costResultsPlaceholder')?.classList.remove('hidden');
+    document.getElementById('costResultsContent')?.classList.add('hidden');
+    showToast('Labor rate cannot be negative.', 'error');
+    return;
+}
 
             const lenM = len * CONVERSIONS.length[lenUnit];
             const widM = wid * CONVERSIONS.length[widUnit];
