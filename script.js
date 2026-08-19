@@ -818,3 +818,38 @@ function resetRemovalForm() {
     document.getElementById('remResultsContent')?.classList.add('hidden');
 }
 
+document.addEventListener('DOMContentLoaded', () => {
+    watchForChangedInputs(
+        'calcForm',
+        'resultsPlaceholder',
+        'resultsContent',
+        ['resCostWrapper', 'calcBreakdown']
+    );
+
+    watchForChangedInputs(
+        'asphaltForm',
+        'asphaltResultsPlaceholder',
+        'asphaltResultsContent',
+        ['resAsphaltCostWrapper', 'asphaltCalcBreakdown']
+    );
+
+    watchForChangedInputs(
+        'asphaltCostForm',
+        'costResultsPlaceholder',
+        'costResultsContent'
+    );
+
+    watchForChangedInputs(
+        'sealForm',
+        'sealResultsPlaceholder',
+        'sealResultsContent'
+    );
+
+    watchForChangedInputs(
+        'removalForm',
+        'remResultsPlaceholder',
+        'remResultsContent'
+    );
+});
+
+
