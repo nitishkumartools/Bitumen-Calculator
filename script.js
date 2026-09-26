@@ -92,46 +92,6 @@ function watchForChangedInputs(formId, placeholderId, contentId, extraIds = []) 
 }
 
 
-// ====== LIVE UNIT CONVERSION (BITUMEN CALCULATOR) ======
-function updateLiveConversions() {
-    const lenEl = document.getElementById('length');
-    if (!lenEl) return;
-
-    const rawLength = parseFloat(lenEl.value);
-    const rawWidth = parseFloat(document.getElementById('width')?.value);
-    const rawThickness = parseFloat(document.getElementById('thickness')?.value);
-    const rawDensity = parseFloat(document.getElementById('density')?.value);
-
-    const lengthUnit = document.getElementById('lengthUnit')?.value || 'm';
-    const widthUnit = document.getElementById('widthUnit')?.value || 'm';
-    const thicknessUnit = document.getElementById('thicknessUnit')?.value || 'mm';
-    const densityUnit = document.getElementById('densityUnit')?.value || 'kg';
-
-    const liveEl = document.getElementById('liveConversions');
-
-    if (!isNaN(rawLength) && !isNaN(rawWidth) && !isNaN(rawThickness) && !isNaN(rawDensity)) {
-        if (liveEl) liveEl.classList.remove('hidden');
-
-        const lenM = rawLength * CONVERSIONS.length[lengthUnit];
-        const widM = rawWidth * CONVERSIONS.length[widthUnit];
-        const thickM = rawThickness * CONVERSIONS.thickness[thicknessUnit];
-        const densKg = rawDensity * CONVERSIONS.density[densityUnit];
-
-        const setTxt = (id, txt) => {
-            const el = document.getElementById(id);
-            if (el) el.textContent = txt;
-        };
-
-        setTxt('liveLen', lenM.toLocaleString('en-US', { maximumFractionDigits: 4 }) + ' m');
-        setTxt('liveWid', widM.toLocaleString('en-US', { maximumFractionDigits: 4 }) + ' m');
-        setTxt('liveThick', thickM.toLocaleString('en-US', { maximumFractionDigits: 4 }) + ' m');
-        setTxt('liveDens', densKg.toLocaleString('en-US', { maximumFractionDigits: 0 }) + ' kg/m³');
-
-        setTxt('thickness-conv', `${rawThickness} ${thicknessUnit} → ${thickM.toLocaleString('en-US', { maximumFractionDigits: 4 })} m`);
-    } else if (liveEl) {
-        liveEl.classList.add('hidden');
-    }
-}
 
 // ====== BITUMEN CALCULATION ENGINE ======
 function performCalculation(rawLength, rawWidth, rawThickness, rawBitumenPercent, rawDensity) {
