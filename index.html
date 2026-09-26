@@ -272,56 +272,61 @@
             <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">How to Calculate Bitumen Quantity</h2>
             <p class="text-slate-600 text-sm mb-6 max-w-3xl">Calculate the required bitumen quantity in four steps: determine the asphalt layer volume, calculate the total asphalt mix weight using the mix density, calculate the bitumen from the specified binder content, and subtract the bitumen weight from the total mix to estimate aggregate quantity.</p>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4 hover:shadow-md transition-shadow">
-                    <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">1</div>
-                    <div>
-                        <h4 class="font-bold text-sm text-slate-800">Standardize Units</h4>
-                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">All inputs are converted into base units: length & width to meters (m), thickness to meters (m) from mm, cm, or inches, and density to kilograms per cubic meter (kg/m³), including conversion from lb/ft³.</p>
-                    </div>
-                </div>
-                <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4 hover:shadow-md transition-shadow">
-                    <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">2</div>
-                    <div>
-                        <h4 class="font-bold text-sm text-slate-800">Calculate Mix Volume (m³)</h4>
-                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">The tool calculates the asphalt mix volume based on your inputs:</p>
-                        <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">Volume = Length (m) × Width (m) × Thickness (m)</code>
-                    </div>
-                </div>
-                <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4 hover:shadow-md transition-shadow">
-                    <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">3</div>
-                    <div>
-                        <h4 class="font-bold text-sm text-slate-800">Calculate Total Mix Weight</h4>
-                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">Using the selected mix density, the calculator finds:</p>
-                        <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">Weight (kg) = Volume × Density</code>
-                        <code class="block bg-slate-100 rounded px-2 py-1 mt-1 text-[11px] text-slate-700 font-mono">Weight (t) = Weight (kg) ÷ 1000</code>
-                    </div>
-                </div>
-                <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4 hover:shadow-md transition-shadow">
-                    <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">4</div>
-                    <div>
-                        <h4 class="font-bold text-sm text-slate-800">Bitumen Content Breakdown</h4>
-                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">Based on your entered bitumen percentage, the tool isolates the binder:</p>
-                        <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">Bitumen = Total Weight × (B% ÷ 100)</code>
-                    </div>
-                </div>
-                <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4 hover:shadow-md transition-shadow">
-                    <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">5</div>
-                    <div>
-                        <h4 class="font-bold text-sm text-slate-800">Aggregate Quantity</h4>
-                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">The remaining weight is assigned to aggregates:</p>
-                        <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">Aggregate = Total Weight − Bitumen</code>
-                    </div>
-                </div>
-                <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4 hover:shadow-md transition-shadow">
-                    <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">6</div>
-                    <div>
-                        <h4 class="font-bold text-sm text-slate-800">Cost Estimation (Optional)</h4>
-                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">When you provide a price per tonne, the calculator estimates the overall material cost:</p>
-                        <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">Cost = Total Weight (t) × Price/t</code>
-                    </div>
-                </div>
-            </div>
+           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+    <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4">
+        <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">1</div>
+        <div>
+            <h3 class="font-bold text-sm text-slate-800">Calculate Asphalt Volume</h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Multiply the pavement length, width, and compacted thickness.
+            </p>
+            <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">
+                Volume = Length × Width × Thickness
+            </code>
+        </div>
+    </div>
+
+    <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4">
+        <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">2</div>
+        <div>
+            <h3 class="font-bold text-sm text-slate-800">Calculate Total Asphalt Mix Weight</h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Multiply the calculated volume by the compacted asphalt mix density.
+            </p>
+            <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">
+                Mix Weight = Volume × Mix Density
+            </code>
+        </div>
+    </div>
+
+    <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4">
+        <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">3</div>
+        <div>
+            <h3 class="font-bold text-sm text-slate-800">Calculate Bitumen Quantity</h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Apply the specified bitumen content percentage to the total asphalt mix weight.
+            </p>
+            <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">
+                Bitumen = Mix Weight × Bitumen Content ÷ 100
+            </code>
+        </div>
+    </div>
+
+    <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4">
+        <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">4</div>
+        <div>
+            <h3 class="font-bold text-sm text-slate-800">Calculate Aggregate Quantity</h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Subtract the calculated bitumen quantity from the total asphalt mix weight.
+            </p>
+            <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">
+                Aggregate = Mix Weight − Bitumen
+            </code>
+        </div>
+    </div>
+
+</div>
         </div>
 
         <!-- BITUMEN FORMULA SECTION (Competitor-style) -->
