@@ -377,39 +377,53 @@
 
             <!-- Bitumen Quantity Calculation -->
             <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
-                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span aria-hidden="true">&#9878;</span> Bitumen Quantity Calculation</h2>
-                <p class="text-xs text-slate-500 mb-4">Step-by-step guide to calculate bitumen quantity</p>
+                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2"> Bitumen Calculation Example</h2>
+                <p class="text-xs text-slate-500 mb-4">    Example calculation for a 1 km × 3.5 m pavement section</p>
 
-                <div class="space-y-4">
-                    <div class="flex gap-3">
-                        <div class="bg-amber-500 text-white font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">1</div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">Calculate Volume</h4>
-                            <code class="block bg-slate-50 rounded px-2 py-1 mt-1 text-xs text-slate-700 font-mono">V (m³) = Length (m) × Width (m) × Thickness (m)</code>
-                            <p class="text-xs text-slate-500 mt-1">Example: 1000m × 3.5m × 0.05m = <strong>175 m³</strong></p>
-                        </div>
-                    </div>
-                    <div class="flex gap-3">
-                        <div class="bg-amber-500 text-white font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">2</div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">Calculate Total Mix Weight</h4>
-                            <code class="block bg-slate-50 rounded px-2 py-1 mt-1 text-xs text-slate-700 font-mono">Total Weight (kg) = V (m³) × Density (kg/m³)</code>
-                            <p class="text-xs text-slate-500 mt-1">Example: 175 m³ × 2350 kg/m³ = <strong>411,250 kg (411.25 tonnes)</strong></p>
-                        </div>
-                    </div>
-                    <div class="flex gap-3">
-                        <div class="bg-amber-500 text-white font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">3</div>
-                        <div>
-                            <h4 class="font-bold text-sm text-slate-800">Calculate Bitumen Quantity</h4>
-                            <code class="block bg-slate-50 rounded px-2 py-1 mt-1 text-xs text-slate-700 font-mono">Bitumen (kg) = Total Weight (kg) × (Bitumen % ÷ 100)</code>
-                            <p class="text-xs text-slate-500 mt-1">Example: 411,250 kg × (5.5 ÷ 100) = <strong>22,619 kg (22.62 tonnes)</strong></p>
-                        </div>
-                    </div>
-                    <div class="bg-amber-50 border border-amber-200 rounded-lg p-3 mt-2">
-                        <h4 class="font-bold text-xs text-amber-800 mb-1">Quick Formula Summary</h4>
-                        <code class="block bg-white border border-amber-200 rounded px-2 py-1 text-xs text-slate-700 font-mono text-center">Bitumen Qty = L × W × T × Density × (Bitumen % ÷ 100)</code>
-                    </div>
-                </div>
+<div class="space-y-3 text-sm text-slate-600">
+
+    <div class="bg-slate-50 rounded-lg p-3 border border-slate-100">
+        <strong class="text-slate-800">Input values</strong>
+        <ul class="mt-2 space-y-1 text-xs">
+            <li>Length: 1,000 m</li>
+            <li>Width: 3.5 m</li>
+            <li>Thickness: 50 mm (0.05 m)</li>
+            <li>Mix density: 2,350 kg/m³</li>
+            <li>Bitumen content: 5.5%</li>
+        </ul>
+    </div>
+
+    <div>
+        <strong class="text-slate-800">1. Asphalt volume</strong>
+        <code class="block bg-slate-100 rounded px-3 py-2 mt-1 text-xs font-mono">
+            1,000 × 3.5 × 0.05 = 175 m³
+        </code>
+    </div>
+
+    <div>
+        <strong class="text-slate-800">2. Total asphalt mix</strong>
+        <code class="block bg-slate-100 rounded px-3 py-2 mt-1 text-xs font-mono">
+            175 × 2,350 = 411,250 kg = 411.25 tonnes
+        </code>
+    </div>
+
+    <div>
+        <strong class="text-slate-800">3. Bitumen quantity</strong>
+        <code class="block bg-slate-100 rounded px-3 py-2 mt-1 text-xs font-mono">
+            411.25 × 5.5% = 22.62 tonnes
+        </code>
+    </div>
+
+    <div>
+        <strong class="text-slate-800">4. Aggregate quantity</strong>
+        <code class="block bg-slate-100 rounded px-3 py-2 mt-1 text-xs font-mono">
+            411.25 − 22.62 = 388.63 tonnes
+        </code>
+    </div>
+
+</div>
+
+                
             </div>
         </div>
 
