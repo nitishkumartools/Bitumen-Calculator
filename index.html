@@ -570,11 +570,11 @@
 
         <!-- FAQ SECTION -->
         <div class="max-w-4xl mb-16">
-            <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2"><span aria-hidden="true">&#10067;</span> Frequently Asked Questions</h2>
+            <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">Frequently Asked Questions</h2>
             <div class="space-y-2">
                 <div class="border border-slate-200 bg-white rounded-lg">
                     <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-1">
-                        <span>What is Bitumen calculation?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        <span>What is a bitumen calculator?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
                     </button>
                     <div id="faq-1" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">Bitumen calculation is the process of estimating how much bitumen (binder) is required for a pavement or asphalt layer based on the mix design, pavement area, thickness, and specified bitumen content. In practice, you first determine the volume of the layer (length × width × thickness), then multiply by the mix density and the percentage of bitumen in that mix to get the required quantity of bitumen.</p></div>
                 </div>
@@ -582,7 +582,11 @@
                     <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-2">
                         <span>What is the formula for bitumen calculation?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
                     </button>
-                    <div id="faq-2" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">A common approach for asphalt layers is: <strong>Bitumen (tons) = Area (m²) × Thickness (mm) ÷ 1000 × Mix density (t/m³) × Bitumen content (%) ÷ 100</strong>. Where Area = length × width, Thickness is the compacted thickness of the layer, Mix density is typically around 2.3–2.5 t/m³, and Bitumen content is taken from the approved mix design (for example, 4–6%). Always use the project's actual mix design values for accurate results.</p></div>
+                    <div id="faq-2" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">A common calculation for an asphalt layer is:
+    <strong>
+        Bitumen (tonnes) = Area (m²) × Thickness (mm) ÷ 1000 × Mix Density (t/m³) × Bitumen Content (%) ÷ 100
+    </strong>.
+    Here, Area = length × width. Use the compacted layer thickness, project-specific mix density, and approved bitumen content when available.</p></div>
                 </div>
                 <div class="border border-slate-200 bg-white rounded-lg">
                     <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-3">
