@@ -70,43 +70,6 @@
     <link rel="stylesheet" href="/style.css">
 </head>
 
-<!-- TABLE OF CONTENTS -->
-<nav class="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-8" aria-label="Table of Contents">
-    <div class="flex items-center justify-between cursor-pointer" onclick="toggleTOC(this)">
-        <h2 class="text-sm font-bold text-slate-900 uppercase tracking-wider flex items-center gap-2">
-            <span>📑</span> Table of Contents
-        </h2>
-        <span id="tocToggleIcon" class="text-xs text-amber-600 font-semibold">[Hide]</span>
-    </div>
-    <ol id="tocList" class="mt-3 space-y-2 text-sm text-slate-600 border-t border-slate-200/80 pt-3">
-        <li>
-            <a href="#section-1" class="hover:text-amber-600 hover:underline transition-colors flex items-center gap-2">
-                <span class="text-xs text-slate-400 font-mono">01.</span> Overview & What It Is
-            </a>
-        </li>
-        <li>
-            <a href="#how-to" class="hover:text-amber-600 hover:underline transition-colors flex items-center gap-2">
-                <span class="text-xs text-slate-400 font-mono">02.</span> Step-by-Step Instructions
-            </a>
-        </li>
-        <li>
-            <a href="#calculation" class="hover:text-amber-600 hover:underline transition-colors flex items-center gap-2">
-                <span class="text-xs text-slate-400 font-mono">03.</span> Coverage Math & Quantity Estimation
-            </a>
-        </li>
-        <li>
-            <a href="#faqs" class="hover:text-amber-600 hover:underline transition-colors flex items-center gap-2">
-                <span class="text-xs text-slate-400 font-mono">04.</span> Frequently Asked Questions
-            </a>
-        </li>
-    </ol>
-</nav>
-
-    
-<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
-
-    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">Skip to main content</a>
-
    <!-- NAVBAR -->
 <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" role="navigation" aria-label="Main navigation">
     <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
@@ -154,9 +117,29 @@
             Last Updated: <time datetime="2026-10-27">Oct 27, 2026</time>
         </span>
     </div>
-
-
 </header>
+
+        <!-- TABLE OF CONTENTS -->
+        <nav class="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-8" aria-label="Table of Contents">
+            <div class="flex items-center justify-between cursor-pointer" onclick="toggleTOC(this)">
+                <h2 class="text-sm font-bold text-slate-900 uppercase tracking-wider flex items-center gap-2">
+                    <span aria-hidden="true">&#128221;</span> Table of Contents
+                </h2>
+                <span id="tocToggleIcon" class="text-xs text-amber-600 font-semibold">[Hide]</span>
+            </div>
+            <ol id="tocList" class="mt-3 space-y-2 text-xs sm:text-sm text-slate-600 border-t border-slate-200/80 pt-3">
+                <li><a href="#what-is-seal-coating" class="hover:text-amber-600 hover:underline transition-colors"><span class="text-xs text-slate-400 font-mono">01.</span> What Is Driveway Seal Coating?</a></li>
+                <li><a href="#why-seal" class="hover:text-amber-600 hover:underline transition-colors"><span class="text-xs text-slate-400 font-mono">02.</span> Why Seal an Asphalt Driveway?</a></li>
+                <li><a href="#how-to-seal" class="hover:text-amber-600 hover:underline transition-colors"><span class="text-xs text-slate-400 font-mono">03.</span> How to Seal a Driveway (Step-by-Step)</a></li>
+                <li><a href="#frequency" class="hover:text-amber-600 hover:underline transition-colors"><span class="text-xs text-slate-400 font-mono">04.</span> How Often Should You Seal?</a></li>
+                <li><a href="#when-to-reseal" class="hover:text-amber-600 hover:underline transition-colors"><span class="text-xs text-slate-400 font-mono">05.</span> Signs You Need to Reseal</a></li>
+                <li><a href="#coverage-calculator" class="hover:text-amber-600 hover:underline transition-colors"><span class="text-xs text-slate-400 font-mono">06.</span> How Much Sealcoat Do You Need?</a></li>
+                <li><a href="#common-mistakes" class="hover:text-amber-600 hover:underline transition-colors"><span class="text-xs text-slate-400 font-mono">07.</span> Common Sealcoating Mistakes</a></li>
+                <li><a href="#faq" class="hover:text-amber-600 hover:underline transition-colors"><span class="text-xs text-slate-400 font-mono">08.</span> Frequently Asked Questions</a></li>
+            </ol>
+        </nav>
+
+        <article class="prose-content space-y-10">
 
             <!-- WHAT IS IT -->
             <section>
