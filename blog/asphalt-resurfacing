@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0ER2M3KBQ8"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-0ER2M3KBQ8');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asphalt Resurfacing 2026: Process, Cost & Drying Time</title>
+    <meta name="description" content="Learn how asphalt resurfacing works, what it costs, which method to choose, and how long it takes to dry. Includes a cost formula and free calculators.">
+    <meta name="keywords" content="asphalt resurfacing, asphalt overlay, mill and fill, driveway resurfacing cost, asphalt drying time">
+    <meta name="author" content="Bitumen Calculator">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://bitumencalculator.cloud/blog/asphalt-resurfacing" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%23f59e0b'/><text x='50' y='68' font-size='55' font-weight='900' text-anchor='middle' fill='%230f172a' font-family='Arial'>B</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%23f59e0b'/><text x='50' y='68' font-size='55' font-weight='900' text-anchor='middle' fill='%230f172a' font-family='Arial'>B</text></svg>">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Asphalt Resurfacing 2026: Process, Cost & Drying Time">
+    <meta property="og:description" content="Learn how asphalt resurfacing works, what it costs, which method to choose, and how long it takes to dry.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://bitumencalculator.cloud/blog/asphalt-resurfacing">
+    <meta property="og:image" content="https://bitumencalculator.cloud/og-image.jpg">
+    <meta property="og:site_name" content="Bitumen Calculator">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Asphalt Resurfacing 2026: Process, Cost & Drying Time">
+    <meta name="twitter:description" content="Learn how asphalt resurfacing works, what it costs, which method to choose, and how long it takes to dry.">
+    <meta name="twitter:image" content="https://bitumencalculator.cloud/og-image.jpg">
+
+    <!-- Universal Schema (Article + HowTo + FAQPage) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://bitumencalculator.cloud/blog/asphalt-resurfacing#article",
+          "isPartOf": {
+            "@type": "WebPage",
+            "@id": "https://bitumencalculator.cloud/blog/asphalt-resurfacing"
+          },
+          "headline": "Asphalt Resurfacing 2026: Process, Cost & Drying Time",
+          "description": "Learn how asphalt resurfacing works, what it costs, which method to choose, and how long it takes to dry. Includes a cost formula and free calculators.",
+          "image": "https://bitumencalculator.cloud/og-image.jpg",
+          "datePublished": "2026-10-29T08:00:00+00:00",
+          "dateModified": "2026-10-29T08:00:00+00:00",
+          "mainEntityOfPage": "https://bitumencalculator.cloud/blog/asphalt-resurfacing",
+          "author": {
+            "@type": "Organization",
+            "name": "Bitumen Calculator Editorial Team",
+            "url": "https://bitumencalculator.cloud/about"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Bitumen Calculator",
+            "url": "https://bitumencalculator.cloud/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://bitumencalculator.cloud/og-image.jpg"
+            }
+          }
+        },
+        {
+          "@type": "HowTo",
+          "@id": "https://bitumencalculator.cloud/blog/asphalt-resurfacing#howto",
+          "name": "How Asphalt Resurfacing Works Step by Step",
+          "description": "The engineering and paving procedure for installing a hot-mix asphalt overlay on existing pavement.",
+          "step": [
+            {
+              "@type": "HowToStep",
+              "position": 1,
+              "name": "Inspect and measure",
+              "text": "Walk the surface, mark failed areas, measure length and width, check drainage, and check grade limits around curbs and doors."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 2,
+              "name": "Clean the surface",
+              "text": "Remove weeds, dirt, oil, and loose debris. Power wash thoroughly and allow the subgrade surface to dry completely."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 3,
+              "name": "Repair defects",
+              "text": "Fill narrow cracks with rubberized filler, patch potholes, and execute full-depth patching over failed subgrade areas."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 4,
+              "name": "Mill if required",
+              "text": "Use a milling machine to plane down the old top layer where finished elevations must match existing gutters, curbs, or thresholds."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 5,
+              "name": "Apply a tack coat",
+              "text": "Spray an asphalt emulsion tack coat to act as an adhesive bonding agent between the oxidized base and new hot mix layer."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 6,
+              "name": "Lay the hot mix",
+              "text": "Spread fresh hot-mix asphalt uniformly across the pavement at a compacted depth of 1.5 to 2.5 inches."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 7,
+              "name": "Compact while hot",
+              "text": "Roll the asphalt immediately with heavy steel-wheel and pneumatic rollers before temperatures drop below compaction limits."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 8,
+              "name": "Cure and open",
+              "text": "Keep all vehicular traffic off the freshly rolled mat for 24 to 72 hours until the binder cools and hardens."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 9,
+              "name": "Sealcoat later",
+              "text": "Allow natural mix oils to oxidize for 6 to 12 months before applying the first protective maintenance sealcoat."
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://bitumencalculator.cloud/blog/asphalt-resurfacing#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can you put new asphalt over old asphalt?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, if the old pavement is structurally sound. That is what an overlay is. Damaged areas should be repaired first, and a tack coat is needed for bonding."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How thick should a resurfacing layer be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most driveways get 1.5 to 2 inches, and commercial lots 2 to 2.5 inches. The layer should be at least about two to three times the size of the largest stone in the mix, or it will not compact properly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does resurfaced asphalt last?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Typically 8 to 15 years with sealing and crack repair. Heavy traffic, poor drainage, and harsh freeze-thaw climates shorten it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I resurface in cold or wet weather?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually not. Hot mix needs warm, dry conditions, and most contractors avoid paving when air and ground temperatures are low."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is resurfacing cheaper than replacement?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Resurfacing is commonly quoted at roughly 30 to 50% less than full replacement, as long as the base is sound."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">Skip to main content</a>
+
+    <!-- NAVBAR -->
+    <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" role="navigation" aria-label="Main navigation">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="/" class="flex items-center gap-2 font-bold text-xl tracking-tight text-amber-500" aria-label="Bitumen Calculator Homepage">
+                <span class="bg-amber-500 text-slate-900 rounded px-2 py-0.5 font-black">B</span> Bitumen Calculator
+            </a>
+            <div class="flex gap-3 sm:gap-5 text-xs sm:text-sm font-medium text-slate-300 overflow-x-auto whitespace-nowrap py-1">
+                <a href="/" class="hover:text-amber-400 transition-colors">Bitumen Quantity</a>
+                <a href="/asphalt-calculator" class="hover:text-amber-400 transition-colors">Asphalt Quantity</a>
+                <a href="/asphalt-cost-calculator" class="hover:text-amber-400 transition-colors">Asphalt Cost</a>
+                <a href="/asphalt-removal-calculator" class="hover:text-amber-400 transition-colors">Asphalt Removal</a>
+                <a href="/seal-coat-calculator" class="hover:text-amber-400 transition-colors">Seal Coat</a>
+                <a href="/asphalt-density" class="hover:text-amber-400 transition-colors">Asphalt Density</a>
+                <a href="/bitumen-density" class="hover:text-amber-400 transition-colors">Bitumen Density</a>
+                <a href="/blog" class="text-amber-400 font-semibold">Blog</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="flex-grow max-w-3xl w-full mx-auto px-4 py-8">
+
+        <!-- BREADCRUMB -->
+        <nav class="text-xs text-slate-500 mb-6" aria-label="Breadcrumb">
+            <a href="/" class="hover:text-amber-600">Home</a> <span class="mx-1">/</span>
+            <a href="/blog" class="hover:text-amber-600">Blog</a> <span class="mx-1">/</span>
+            <span class="text-slate-700 font-medium">Asphalt Resurfacing Guide</span>
+        </nav>
+
+        <!-- ARTICLE HEADER -->
+        <header class="mb-8 border-b border-slate-200 pb-6">
+            <div class="flex items-center gap-2 mb-3">
+                <span class="text-xs uppercase font-bold tracking-widest text-amber-600 bg-amber-50 px-2.5 py-1 rounded">Pavement Resurfacing</span>
+                <span class="text-xs text-slate-400">•</span>
+                <span class="text-xs text-slate-500 font-medium">8 min read</span>
+            </div>
+
+            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight">
+                Asphalt Resurfacing: Process, Cost, Methods and Drying Time
+            </h1>
+
+            <div class="flex items-center gap-3 mt-4 text-xs text-slate-500">
+                <span>Published: <time datetime="2026-10-29">Oct 29, 2026</time></span>
+                <span class="text-slate-300">•</span>
+                <span class="text-amber-700 font-semibold bg-amber-50 px-2 py-0.5 rounded border border-amber-200/60">
+                    Last Updated: <time datetime="2026-10-29">Oct 29, 2026</time>
+                </span>
+            </div>
+
+            <p class="text-slate-600 mt-4 text-sm leading-relaxed">
+                Asphalt resurfacing is the process of laying a new layer of asphalt, usually 1.5 to 2.5 inches (40 to 65 mm) thick, over an existing pavement that is worn but still structurally sound. It restores a smooth, watertight surface for a fraction of the cost of tearing everything out.
+            </p>
+        </header>
+
+        <!-- FEATURED IMAGE -->
+        <figure class="mb-8">
+            <img src="/images/asphalt-resurfacing-featured.jpg" alt="Hot mix asphalt overlay paving machine resurfacing a roadway" class="w-full h-auto rounded-xl border border-slate-200 shadow-sm object-cover" width="800" height="450" loading="eager">
+            <figcaption class="text-[11px] text-slate-500 mt-2 text-center">Spreading and compacting a 2-inch hot-mix asphalt overlay on a prepared base.</figcaption>
+        </figure>
+
+        <!-- TABLE OF CONTENTS -->
+        <nav class="bg-slate-50 border border-slate-200 rounded-xl p-5 mb-8" aria-label="Table of Contents">
+            <div class="flex items-center justify-between cursor-pointer" onclick="toggleTOC(this)">
+                <h2 class="text-sm font-bold text-slate-900 uppercase tracking-wider flex items-center gap-2">
+                    <span aria-hidden="true">&#128221;</span> Table of Contents
+                </h2>
+                <span id="tocToggleIcon" class="text-xs text-amber-600 font-semibold">[Hide]</span>
+            </div>
+            <ol id="tocList" class="mt-3 space-y-2 text-xs sm:text-sm text-slate-600 border-t border-slate-200/80 pt-3">
+                <li><a href="#at-a-glance" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">01.</span> Resurfacing at a Glance</a></li>
+                <li><a href="#what-is-resurfacing" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">02.</span> What is Asphalt Resurfacing?</a></li>
+                <li><a href="#resurface-vs-replace" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">03.</span> Should You Resurface or Replace?</a></li>
+                <li><a href="#methods-compared" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">04.</span> Resurfacing Methods Compared</a></li>
+                <li><a href="#step-by-step-process" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">05.</span> The Resurfacing Process Step by Step</a></li>
+                <li><a href="#milling-and-resurfacing" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">06.</span> When Do You Need Milling & Resurfacing?</a></li>
+                <li><a href="#cost-guide" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">07.</span> Driveway Cost & Material Math Formula</a></li>
+                <li><a href="#drying-time" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">08.</span> Resurfaced Asphalt Drying Time Stages</a></li>
+                <li><a href="#commercial-parking-lots" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">09.</span> Resurfacing a Parking Lot</a></li>
+                <li><a href="#diy-vs-contractor" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">10.</span> Liquid Resurfacer vs. Professional Overlay</a></li>
+                <li><a href="#maintenance" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">11.</span> Maintaining Your Resurfaced Pavement</a></li>
+                <li><a href="#faq" class="hover:text-amber-600 hover:underline"><span class="text-xs text-slate-400 font-mono">12.</span> Frequently Asked Questions</a></li>
+            </ol>
+        </nav>
+
+        <article class="prose-content space-y-10">
+
+            <!-- AT A GLANCE -->
+            <section id="at-a-glance" class="bg-amber-50/70 border border-amber-200 rounded-xl p-5">
+                <h2 class="text-lg font-bold text-amber-950 mb-3 flex items-center gap-2">
+                    <span aria-hidden="true">&#9889;</span> Asphalt Resurfacing at a Glance
+                </h2>
+                <ul class="text-xs sm:text-sm text-amber-900 space-y-2">
+                    <li><strong>Typical Cost:</strong> Roughly $2 to $6 per sq ft ($22 to $65 per m²) in the US, depending on region, prep work, and thickness.</li>
+                    <li><strong>Lifespan Added:</strong> Typically 8 to 15 years with proper sealcoating and crack sealing maintenance.</li>
+                    <li><strong>Time on Site:</strong> 1 to 3 days for most residential driveways and small commercial parking lots.</li>
+                    <li><strong>Ready for Cars:</strong> Usually 24 to 72 hours; full aggregate-binder cure takes several months.</li>
+                    <li><strong>Prerequisite:</strong> Works only if the structural base and subgrade underneath are still solid.</li>
+                </ul>
+            </section>
+
+            <!-- WHAT IS IT -->
+            <section id="what-is-resurfacing">
+                <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <span aria-hidden="true">&#128295;</span> What is Asphalt Resurfacing?
+                </h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                    Resurfacing, also called an <strong>asphalt overlay</strong>, replaces or covers only the top (wearing) course of a pavement. The aggregate base and subgrade layers stay intact. Resurfacing pavement is most effective when the existing sub-base is stable and deterioration is limited strictly to the upper asphalt layer.
+                </p>
+                <p class="text-sm text-slate-600 leading-relaxed mb-3">There are two primary ways contractors execute resurfacing:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <div class="bg-white border border-slate-200 p-4 rounded-lg">
+                        <strong class="text-slate-900 text-sm block mb-1">1. Hot-Mix Overlay</strong>
+                        <p class="text-xs text-slate-600 leading-relaxed">After comprehensive cleaning, tack coat spraying, and crack repairs, a new hot-mix asphalt layer is compacted directly over the existing surface.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-4 rounded-lg">
+                        <strong class="text-slate-900 text-sm block mb-1">2. Mill and Fill</strong>
+                        <p class="text-xs text-slate-600 leading-relaxed">A cold planer milling machine grinds off the top 1.5 to 3 inches first, followed by repaving so the finished grade matches adjoining curbs, gutters, and garage lips.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-100 border border-slate-200 rounded-lg p-4 text-xs text-slate-700 leading-relaxed">
+                    <strong>What it fixes:</strong> Shallow surface cracking, aggregate raveling, sunlight oxidation fading, minor tire rutting, and small potholes. It <em>does not</em> fix a soft or sinking base, deep subgrade moisture traps, or tree-root heaves.
+                </div>
+            </section>
+
+            <!-- IN-ARTICLE IMAGE 1 -->
+            <figure class="my-6">
+                <img src="/images/milling-machine-operation.jpg" alt="Cold planer milling machine removing damaged asphalt layer before resurfacing" class="w-full h-auto rounded-xl border border-slate-200 shadow-sm" width="700" height="380" loading="lazy">
+                <figcaption class="text-[11px] text-slate-500 mt-2 text-center">Cold milling grinds away the compromised top layer to retain flush drainage grades.</figcaption>
+            </figure>
+
+            <!-- RESURFACE OR REPLACE -->
+            <section id="resurface-vs-replace">
+                <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <span aria-hidden="true">&#9878;</span> Should You Resurface or Replace?
+                </h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                    The deciding factor is what is happening below the surface, not how bad the top looks. Use these diagnostic checks before calling a contractor:
+                </p>
+
+                <div class="overflow-x-auto border border-slate-200 rounded-xl bg-white shadow-sm mb-4">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                                <th class="p-3">Inspection Check</th>
+                                <th class="p-3 text-emerald-800 bg-emerald-50/50">Candidate for Resurfacing</th>
+                                <th class="p-3 text-red-800 bg-red-50/50">Requires Full Replacement</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-slate-600">
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Crack Width</td>
+                                <td class="p-3">Under 1/4 inch (6 mm), stable</td>
+                                <td class="p-3">Wide, deep, or edges are actively sinking</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Alligator Cracking</td>
+                                <td class="p-3">Small, isolated local patches</td>
+                                <td class="p-3">Spanning over roughly 25% of surface area</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Rut Depth</td>
+                                <td class="p-3">Under 1/2 inch (12 mm)</td>
+                                <td class="p-3">Deeper depressions; surface flexes under foot</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Water Drainage</td>
+                                <td class="p-3">Sheets off and drains normally</td>
+                                <td class="p-3">Severe ponding, standing water, or soft subsoil</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Screwdriver Probe Test</td>
+                                <td class="p-3">Meets firm, unyielding resistance</td>
+                                <td class="p-3">Sinks easily into loose, muddy sub-base</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Pavement Age</td>
+                                <td class="p-3">Under roughly 15 to 20 years</td>
+                                <td class="p-3">Over 20 years with repeated structural failures</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- METHODS COMPARED -->
+            <section id="methods-compared">
+                <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <span aria-hidden="true">&#128202;</span> Asphalt Resurfacing Methods Compared
+                </h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                    An overlay is the standard choice, but several engineering treatments are available depending on budget and traffic volume:
+                </p>
+
+                <div class="overflow-x-auto border border-slate-200 rounded-xl bg-white shadow-sm mb-4">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                                <th class="p-2.5">Method</th>
+                                <th class="p-2.5">Engineering Scope</th>
+                                <th class="p-2.5">Typical Lifespan</th>
+                                <th class="p-2.5">Relative Cost</th>
+                                <th class="p-2.5">Best Application</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-slate-600">
+                            <tr>
+                                <td class="p-2.5 font-bold text-slate-800">Hot-Mix Overlay</td>
+                                <td class="p-2.5">New HMA layer placed over cleaned, tacked surface</td>
+                                <td class="p-2.5 font-medium text-amber-700">8 – 15 years</td>
+                                <td class="p-2.5">Medium</td>
+                                <td class="p-2.5">Driveways and lots with a sound aggregate base</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2.5 font-bold text-slate-800">Mill and Fill</td>
+                                <td class="p-2.5">Cold milling top 1.5–3", followed by flush repaving</td>
+                                <td class="p-2.5 font-medium text-amber-700">10 – 15 years</td>
+                                <td class="p-2.5">Medium - High</td>
+                                <td class="p-2.5">Sites with gutters, curbs, doorways, or grade limits</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2.5 font-bold text-slate-800">Hot-in-Place Recycling</td>
+                                <td class="p-2.5">Thermal heating, scarifying, and remixing on site</td>
+                                <td class="p-2.5 font-medium text-amber-700">8 – 12 years</td>
+                                <td class="p-2.5">Medium</td>
+                                <td class="p-2.5">Long road corridors and large uninterrupted lots</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2.5 font-bold text-slate-800">Microsurfacing / Slurry</td>
+                                <td class="p-2.5">Thin polymer-modified emulsion & fine aggregate</td>
+                                <td class="p-2.5 font-medium text-amber-700">5 – 8 years</td>
+                                <td class="p-2.5">Low</td>
+                                <td class="p-2.5">Preventative sealing for sound, uncracked surfaces</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2.5 font-bold text-slate-800">Chip Seal</td>
+                                <td class="p-2.5">Sprayed asphalt binder rolled with stone chips</td>
+                                <td class="p-2.5 font-medium text-amber-700">5 – 7 years</td>
+                                <td class="p-2.5">Low</td>
+                                <td class="p-2.5">Low-speed rural roadways and secondary access</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2.5 font-bold text-slate-800">Infrared Repair</td>
+                                <td class="p-2.5">Infrared heating to rework existing asphalt</td>
+                                <td class="p-2.5 font-medium text-amber-700">Variable</td>
+                                <td class="p-2.5">Low</td>
+                                <td class="p-2.5">Isolated pothole patches and trench utility cuts</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- STEP BY STEP PROCESS -->
+            <section id="step-by-step-process">
+                <h2 class="text-xl font-bold text-slate-900 mb-2 flex items-center gap-2">
+                    <span aria-hidden="true">&#128203;</span> The Asphalt Resurfacing Process: Step by Step
+                </h2>
+                <p class="text-sm text-slate-600 mb-6 leading-relaxed">
+                    Executing a long-lasting overlay demands strict adherence to preparation and compaction standards:
+                </p>
+
+                <div class="space-y-4">
+                    <div class="flex gap-3">
+                        <div class="bg-amber-500 text-slate-950 font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">1</div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-800">Inspect and Measure</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Walk the area, mark base failures, measure square footage, and check elevation transitions near garage aprons and stormwater catch basins.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-amber-500 text-slate-950 font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">2</div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-800">Clean the Surface</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Remove vegetation, power sweep loose gravel, degrease motor oil stains, and power wash. Let the pavement dry completely.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-amber-500 text-slate-950 font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">3</div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-800">Repair Defects</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Route and seal cracks exceeding 1/4 inch with hot-pour rubberized filler. Excavate potholes and saw-cut localized alligator failures for full-depth patching.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-amber-500 text-slate-950 font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">4</div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-800">Mill Transitions (If Required)</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Plane down the perimeter (keyways) or execute full-width milling so the new mat sits flush against concrete curbs and gutters.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-amber-500 text-slate-950 font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">5</div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-800">Apply a Tack Coat</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Uniformly spray an asphalt emulsion tack coat. This acts as the structural glue preventing delamination and slippage between pavement layers.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-amber-500 text-slate-950 font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">6</div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-800">Lay the Hot Mix</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Spread fresh Hot Mix Asphalt (HMA) at roughly 275°F to 300°F (135°C to 150°C), maintaining a loose lift thickness calculated for target compaction (typically 1.5 to 2.5 inches).</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-amber-500 text-slate-950 font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">7</div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-800">Compact While Hot</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Roll the mat with a steel-drum vibratory roller before mix temperatures drop below 175°F (80°C). Target target air voids between 4% and 7% to keep out water.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-amber-500 text-slate-950 font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">8</div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-800">Cure and Open</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Keep cars off the mat for 24 to 72 hours until the binder cools and develops sufficient shear strength.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-amber-500 text-slate-950 font-bold h-6 w-6 rounded-full flex items-center justify-center shrink-0 text-xs">9</div>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-800">Sealcoat Later</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Wait 6 to 12 months for volatile oils to oxidize before sealcoating. Reseal every 2 to 4 years thereafter.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- IN-ARTICLE IMAGE 2 -->
+            <figure class="my-6">
+                <img src="/images/asphalt-roller-compaction.jpg" alt="Vibratory asphalt roller compacting hot mix resurfacing layer" class="w-full h-auto rounded-xl border border-slate-200 shadow-sm" width="700" height="380" loading="lazy">
+                <figcaption class="text-[11px] text-slate-500 mt-2 text-center">Proper roller compaction while the mix is above 175°F eliminates voids and water paths.</figcaption>
+            </figure>
+
+            <!-- MILLING AND RESURFACING -->
+            <section id="milling-and-resurfacing">
+                <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <span aria-hidden="true">&#9881;</span> Asphalt Milling and Resurfacing: When You Need Both?
+                </h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                    Milling and resurfacing go hand in hand whenever finished elevations cannot change. Piling 2 inches of new asphalt over an existing driveway creates step-ups at garage entrances, submerges drainage curbs, and causes standing water pools.
+                </p>
+                <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                    Cold milling machines remove 1.5 to 3 inches of oxidized pavement, strip away surface cracks before they can telegraph through (reflective cracking), and re-establish proper grading toward stormwater systems.
+                </p>
+                <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 mb-4">
+                    <h3 class="font-bold text-amber-950 text-xs uppercase tracking-wider mb-1">When Milling is Mandatory:</h3>
+                    <ul class="text-xs text-amber-900 space-y-1 list-disc list-inside">
+                        <li>Finished grade must match existing concrete curbs, garage doors, and municipal street connections.</li>
+                        <li>The pavement has already received an overlay in the past.</li>
+                        <li>Extensive surface raveling and severe rutting exist.</li>
+                        <li>Cross-slopes require re-profiling to eliminate puddles.</li>
+                    </ul>
+                </div>
+                <p class="text-xs text-slate-500 leading-relaxed">
+                    Planning to haul away milled asphalt? Calculate disposal volume and tonnage with our <a href="/asphalt-removal-calculator" class="text-amber-600 font-semibold hover:underline">Asphalt Removal Calculator</a>. Milled material is highly valuable: according to the National Asphalt Pavement Association (NAPA), over 99% of Reclaimed Asphalt Pavement (RAP) is recycled into new asphalt designs.
+                </p>
+            </section>
+
+            <!-- DRIVEWAY COST -->
+            <section id="cost-guide">
+                <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <span aria-hidden="true">&#128178;</span> Asphalt Resurfacing Driveway Cost
+                </h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                    In the United States, asphalt resurfacing typically ranges from <strong>$2.00 to $6.00 per square foot</strong> ($22 to $65 per m²). Full replacement typically costs between $4.00 and $10.00+ per square foot. For a standard 600 sq ft residential driveway, expect an installed investment between $1,800 and $3,600.
+                </p>
+
+                <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wider mt-4 mb-2">How Material Tonnage is Calculated</h3>
+                <div class="bg-slate-900 text-white p-4 rounded-xl font-mono text-xs mb-4">
+                    Tonnage (US Short Tons) = Area (sq ft) × Thickness (ft) × Mix Density (lb/cu ft) ÷ 2,000
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-xl p-5 mb-4 text-xs sm:text-sm text-slate-700 space-y-2">
+                    <strong class="text-slate-900 block font-sans">Worked Example: 600 sq ft driveway at 2 inches thick</strong>
+                    <ul class="space-y-1 font-mono text-xs text-slate-600">
+                        <li>1. Convert thickness to feet: 2 inches ÷ 12 = 0.1667 ft</li>
+                        <li>2. Calculate volume: 600 sq ft × 0.1667 ft = 100 cu ft</li>
+                        <li>3. Multiply by standard compacted density: 100 × 145 lb/cu ft = 14,500 lbs</li>
+                        <li>4. Convert to US Short Tons: 14,500 ÷ 2,000 = <strong>7.25 Tons</strong></li>
+                    </ul>
+                    <p class="text-xs text-slate-500 pt-2 font-sans"><em>Metric equivalent: 50 m² at 50 mm thickness equals 2.5 m³. At 2.35 t/m³ density, this requires roughly 5.9 tonnes of hot mix.</em></p>
+                </div>
+
+                <!-- CALLOUT BOX -->
+                <div class="bg-slate-900 text-white rounded-xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div>
+                        <h4 class="font-bold text-white text-sm">Calculate Your Project Tonnage & Cost</h4>
+                        <p class="text-xs text-slate-400 mt-0.5">Use our engineering calculators for instant material estimates.</p>
+                    </div>
+                    <div class="flex gap-2 shrink-0">
+                        <a href="/asphalt-calculator" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-2 px-3 rounded-lg text-xs transition-colors">Tonnage Tool</a>
+                        <a href="/asphalt-cost-calculator" class="bg-slate-800 hover:bg-slate-700 text-white font-bold py-2 px-3 rounded-lg text-xs transition-colors">Cost Tool</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DRYING TIME -->
+            <section id="drying-time">
+                <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <span aria-hidden="true">&#9201;</span> Resurfaced Asphalt Drying Time
+                </h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                    Asphalt does not dry through liquid evaporation like paint; it hardens as the bitumen binder cools and oxidizes. These curing intervals determine when traffic can safely return:
+                </p>
+
+                <div class="overflow-x-auto border border-slate-200 rounded-xl bg-white shadow-sm mb-4">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                                <th class="p-3">Stage of Curing</th>
+                                <th class="p-3">Recommended Wait Time</th>
+                                <th class="p-3">Permitted Activity / Restrictions</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-slate-600">
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Foot Traffic</td>
+                                <td class="p-3 font-medium text-amber-700">2 – 6 hours</td>
+                                <td class="p-3">Safe once the asphalt cools below human body heat.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Passenger Cars</td>
+                                <td class="p-3 font-medium text-amber-700">24 – 72 hours</td>
+                                <td class="p-3">Avoid dry-steering (turning the wheels while stationary).</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Heavy Trucks & RVs</td>
+                                <td class="p-3 font-medium text-amber-700">5 – 7 days</td>
+                                <td class="p-3">Keep heavy axle point-loads off unconfined pavement edges.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Full Structural Cure</td>
+                                <td class="p-3 font-medium text-amber-700">3 – 12 months</td>
+                                <td class="p-3">Lighter oils weather out; asphalt reaches final compressive strength.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-slate-800">Initial Sealcoating</td>
+                                <td class="p-3 font-medium text-amber-700">6 – 12 months</td>
+                                <td class="p-3">Do not seal immediately; sealing green asphalt traps unhardened oils.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- COMMERCIAL PARKING LOTS -->
+            <section id="commercial-parking-lots">
+                <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <span aria-hidden="true">&#128665;</span> How to Resurface an Asphalt Parking Lot?
+                </h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                    Commercial parking lots involve traffic management and accessibility considerations during resurfacing:
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-600">
+                    <div class="bg-white border border-slate-200 p-4 rounded-xl">
+                        <strong class="text-slate-800 block mb-1">Sectional Phasing</strong>
+                        <p>Work is completed in sections so businesses can keep parking stalls open for staff and customers.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-4 rounded-xl">
+                        <strong class="text-slate-800 block mb-1">Catch Basins & Elevations</strong>
+                        <p>Invert catch basins, water shutoffs, and manhole rims must be mechanically elevated to meet the new surface grade.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-4 rounded-xl">
+                        <strong class="text-slate-800 block mb-1">Striping & ADA Standards</strong>
+                        <p>Pavement striping, crosswalks, and ADA-compliant stalls must be painted once the hot mix has cured.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-4 rounded-xl">
+                        <strong class="text-slate-800 block mb-1">Heavy Load Channels</strong>
+                        <p>Trash pickup pads and loading dock aprons often require thicker, 3-inch lifts or concrete pads to prevent rutting.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIY VS CONTRACTOR -->
+            <section id="diy-vs-contractor">
+                <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <span aria-hidden="true">&#129520;</span> Asphalt Resurfacer: The DIY Product vs a Contractor
+                </h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                    Home improvement stores sell 5-gallon pails of liquid product labeled "asphalt resurfacer." It is important to distinguish these pail coatings from a true hot-mix asphalt overlay:
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                    <div class="bg-white border border-slate-200 p-5 rounded-xl">
+                        <h3 class="font-bold text-slate-900 text-sm mb-1">DIY Pail Resurfacer</h3>
+                        <span class="text-amber-600 font-semibold text-xs block mb-2">Thickness: 1 – 3 millimeters</span>
+                        <p class="text-slate-600 text-xs leading-relaxed">A heavy polymer-modified emulsion filled with sand. Squeegeed over hairline cracks to refresh the surface. It provides no structural strength and cannot repair potholes or foundation settling.</p>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-5 rounded-xl">
+                        <h3 class="font-bold text-slate-900 text-sm mb-1">Professional Hot-Mix Overlay</h3>
+                        <span class="text-amber-600 font-semibold text-xs block mb-2">Thickness: 1.5 – 2.5 inches (40 – 65 mm)</span>
+                        <p class="text-slate-600 text-xs leading-relaxed">A structural lift of aggregate and liquid bitumen delivered hot from an asphalt plant and rolled to compaction. Adds 10+ years of structural life to sound pavements.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MAINTENANCE -->
+            <section id="maintenance">
+                <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                    <span aria-hidden="true">&#128737;</span> Maintaining Your Resurfaced Pavement
+                </h2>
+                <ul class="text-xs sm:text-sm text-slate-600 space-y-2 list-disc list-inside">
+                    <li><strong>Fill Cracks Promptly:</strong> Inspect the mat each spring and apply hot-pour rubberized sealant to hairline fractures before winter moisture freezes and expands.</li>
+                    <li><strong>Sealcoat Every 2 to 4 Years:</strong> Once the initial 6–12 month cure has passed, apply a protective emulsion coat to slow UV oxidation. Use our <a href="/seal-coat-calculator" class="text-amber-600 hover:underline font-semibold">Seal Coat Calculator</a> to estimate liquid gallons needed.</li>
+                    <li><strong>Backfill Unprotected Edges:</strong> Keep shoulder edges supported with topsoil or gravel so car wheels do not shear the uncompacted borders.</li>
+                    <li><strong>Clean Automotive Fluids:</strong> Gasoline and motor oils are petroleum distillates that soften the bitumen binder; treat stains promptly with an oil emulsifier.</li>
+                </ul>
+            </section>
+
+            <!-- FAQ SECTION -->
+            <section id="faq">
+                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2">
+                    <span aria-hidden="true">&#10067;</span> Frequently Asked Questions
+                </h2>
+                <div class="space-y-2">
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-1">
+                            <span>Can you put new asphalt over old asphalt?</span>
+                            <span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-1" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0">
+                            <p class="pb-4">Yes, if the old pavement is structurally sound. That is what an overlay is. Damaged areas should be repaired first, and a tack coat is needed for bonding.</p>
+                        </div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-2">
+                            <span>How thick should a resurfacing layer be?</span>
+                            <span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-2" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0">
+                            <p class="pb-4">Most driveways get 1.5 to 2 inches, and commercial lots 2 to 2.5 inches. The layer should be at least about two to three times the size of the largest stone in the mix, or it will not compact properly.</p>
+                        </div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-3">
+                            <span>How long does resurfaced asphalt last?</span>
+                            <span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-3" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0">
+                            <p class="pb-4">Typically 8 to 15 years with sealing and crack repair. Heavy traffic, poor drainage, and harsh freeze-thaw climates shorten it.</p>
+                        </div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-4">
+                            <span>Can I resurface in cold or wet weather?</span>
+                            <span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-4" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0">
+                            <p class="pb-4">Usually not. Hot mix needs warm, dry conditions, and most contractors avoid paving when air and ground temperatures are low.</p>
+                        </div>
+                    </div>
+                    <div class="border border-slate-200 bg-white rounded-lg">
+                        <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-5">
+                            <span>Is resurfacing cheaper than replacement?</span>
+                            <span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-5" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0">
+                            <p class="pb-4">Yes. Resurfacing is commonly quoted at roughly 30 to 50% less than full replacement, as long as the base is sound.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- AUTHOR / EDITORIAL BOX -->
+            <aside class="bg-white border border-slate-200 rounded-xl p-6 my-10 shadow-sm flex flex-col sm:flex-row gap-5 items-start">
+                <div class="w-16 h-16 rounded-full bg-slate-900 text-amber-500 font-black flex items-center justify-center text-2xl shrink-0 border-2 border-amber-500 shadow-sm">
+                    B
+                </div>
+                <div class="space-y-2">
+                    <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <h3 class="text-base font-bold text-slate-900">Bitumen Calculator Editorial Team</h3>
+                        <span class="text-[11px] bg-slate-100 text-slate-600 font-semibold px-2 py-0.5 rounded border border-slate-200">Civil & Paving Team</span>
+                    </div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Our content is developed alongside paving contractors and civil engineering estimation frameworks. We focus on transparent calculation methodologies, standard laboratory mix design guidelines (ASTM, EN), and practical on-site material management.
+                    </p>
+                    <div class="text-[11px] text-slate-400 flex gap-4 pt-1">
+                        <span>Reviewed for: Field Accuracy & Standards</span>
+                        <span>•</span>
+                        <a href="/about" class="text-amber-600 hover:underline font-medium">About Our Process &rarr;</a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- RELATED TOOLS -->
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2">
+                    <span aria-hidden="true">&#128295;</span> Related Paving Estimators
+                </h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <a href="/asphalt-calculator" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400 transition-colors">
+                        <h3 class="font-bold text-sm text-slate-800">Asphalt Tonnage Calculator</h3>
+                        <p class="text-xs text-slate-500 mt-1">Calculate exact hot-mix tons required for your overlay.</p>
+                    </a>
+                    <a href="/asphalt-cost-calculator" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400 transition-colors">
+                        <h3 class="font-bold text-sm text-slate-800">Asphalt Cost Calculator</h3>
+                        <p class="text-xs text-slate-500 mt-1">Estimate paving labor, materials, and prep budget.</p>
+                    </a>
+                    <a href="/asphalt-removal-calculator" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400 transition-colors">
+                        <h3 class="font-bold text-sm text-slate-800">Asphalt Removal Calculator</h3>
+                        <p class="text-xs text-slate-500 mt-1">Estimate cold milling tonnage and dump truck loads.</p>
+                    </a>
+                    <a href="/seal-coat-calculator" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400 transition-colors">
+                        <h3 class="font-bold text-sm text-slate-800">Seal Coat Calculator</h3>
+                        <p class="text-xs text-slate-500 mt-1">Calculate maintenance sealer volume after curing.</p>
+                    </a>
+                </div>
+            </section>
+
+        </article>
+
+        <!-- BACK TO BLOG -->
+        <div class="mt-12 pt-6 border-t border-slate-200">
+            <a href="/blog" class="text-sm font-semibold text-amber-600 hover:text-amber-700 inline-flex items-center gap-1">&larr; Back to all guides</a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>&#169; <span id="currentYear">2026</span> Bitumen Calculator. For estimation purposes only.</div>
+            <div class="flex gap-4 flex-wrap justify-center">
+                <a href="/about" class="hover:text-white transition-colors">About Us</a>
+                <a href="/contact" class="hover:text-white transition-colors">Contact Us</a>
+                <a href="/terms" class="hover:text-white transition-colors">Terms of Service</a>
+                <a href="/privacy" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="/disclaimer" class="hover:text-white transition-colors">Disclaimer</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/script.js"></script>
+</body>
+</html>
