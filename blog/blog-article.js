@@ -60,10 +60,13 @@
     const addAuthorBox = (main, box) => {
         if (!box) return;
         const name = main.dataset.authorName;
+        const jobTitle = main.dataset.authorJobTitle;
         const bio = main.dataset.authorBio;
+        const secondaryBio = main.dataset.authorBioSecondary;
         const expertise = main.dataset.authorExpertise;
-        if (!name || !bio || !expertise) {
-            console.error('Blog author metadata is incomplete. Set data-author-name, data-author-bio, and data-author-expertise.');
+        const linkedin = main.dataset.authorLinkedin;
+        if (!name || !jobTitle || !bio || !secondaryBio || !expertise || !linkedin) {
+            console.error('Blog author metadata is incomplete. Set the name, job title, both bio paragraphs, expertise, and LinkedIn URL.');
             return;
         }
 
@@ -74,18 +77,25 @@
 
         const details = document.createElement('div');
         const heading = document.createElement('h2');
-        heading.textContent = `Written by ${name}`;
+        heading.textContent = 'About the Author';
+        const authorName = document.createElement('h3');
+        authorName.className = 'mt-2 text-sm font-bold text-slate-800';
+        authorName.textContent = name;
+        const authorRole = document.createElement('p');
+        authorRole.className = 'mt-1 text-xs font-semibold text-amber-700';
+        authorRole.textContent = jobTitle;
         const biography = document.createElement('p');
         biography.textContent = bio;
-        const expertiseLine = document.createElement('p');
-        expertiseLine.className = 'blog-author-expertise';
-        expertiseLine.textContent = `Coverage: ${expertise}`;
+        const secondaryBiography = document.createElement('p');
+        secondaryBiography.textContent = secondaryBio;
         const profile = document.createElement('a');
-        profile.href = '/about';
+        profile.href = linkedin;
+        profile.target = '_blank';
+        profile.rel = 'noopener noreferrer';
         profile.className = 'inline-block mt-3 text-sm font-semibold text-amber-700 hover:text-amber-800';
-        profile.textContent = 'About our editorial team';
+        profile.textContent = 'Connect on LinkedIn';
 
-        details.append(heading, biography, expertiseLine, profile);
+        details.append(heading, authorName, authorRole, biography, secondaryBiography, profile);
         box.replaceChildren(avatar, details);
     };
 
@@ -106,10 +116,13 @@
         const published = main.dataset.published;
         const updated = main.dataset.updated;
         const authorName = main.dataset.authorName;
+        const authorJobTitle = main.dataset.authorJobTitle;
         const authorBio = main.dataset.authorBio;
+        const authorBioSecondary = main.dataset.authorBioSecondary;
         const authorExpertise = main.dataset.authorExpertise;
+        const authorLinkedin = main.dataset.authorLinkedin;
         if (!canonical || !description || !image || !formatDate(published) || !formatDate(updated)
-            || !authorName || !authorBio || !authorExpertise) {
+            || !authorName || !authorJobTitle || !authorBio || !authorBioSecondary || !authorExpertise || !authorLinkedin) {
             console.error('Cannot generate article schema: check the canonical URL, description, image, publication dates, and author metadata.');
             return;
         }
@@ -143,10 +156,12 @@
             datePublished: published,
             dateModified: updated,
             author: {
-                '@type': 'Organization',
+                '@type': 'Person',
                 name: authorName,
-                url: new URL('/about', window.location.origin).href,
-                description: authorBio,
+                jobTitle: authorJobTitle,
+                url: authorLinkedin,
+                sameAs: [authorLinkedin],
+                description: `${authorBio} ${authorBioSecondary}`,
                 knowsAbout: authorExpertise.split(',').map((item) => item.trim()).filter(Boolean)
             },
             publisher: {

@@ -90,15 +90,15 @@
     font-weight: 800;
 }
 
+.blog-author-box h3 {
+    margin-bottom: 0;
+}
+
 .blog-author-box p {
     margin: 0.5rem 0 0;
     color: #475569;
     font-size: 0.8125rem;
     line-height: 1.6;
-}
-
-.blog-author-expertise {
-    color: #64748b !important;
 }
 
 @media (max-width: 767px) {
