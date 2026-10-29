@@ -1,0 +1,128 @@
+git add blog/index.html blog/seal-coating-driveway.html blog/article-template.html blog/blog-article.css blog/blog-article.js
+git commit -m "Add reusable blog article features"
+git push origin main<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Copy this file for each new post. Replace the title, description, canonical URL,
+         Open Graph text, publication/update dates, and article sections before publishing.
+         Change robots to "index, follow" and add the finished post to blog/index.html and sitemap.xml. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REPLACE: Article title | Bitumen Calculator</title>
+    <meta name="description" content="REPLACE: A concise, accurate summary of this article.">
+    <meta name="author" content="Bitumen Calculator Editorial Team">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://bitumencalculator.cloud/blog/replace-with-article-slug">
+    <meta property="og:title" content="REPLACE: Article title | Bitumen Calculator">
+    <meta property="og:description" content="REPLACE: Article summary.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://bitumencalculator.cloud/blog/replace-with-article-slug">
+    <meta property="og:image" content="https://bitumencalculator.cloud/og-image.jpg">
+    <meta property="og:site_name" content="Bitumen Calculator">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="REPLACE: Article title | Bitumen Calculator">
+    <meta name="twitter:description" content="REPLACE: Article summary.">
+    <meta name="twitter:image" content="https://bitumencalculator.cloud/og-image.jpg">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/blog/blog-article.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">Skip to main content</a>
+
+    <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" aria-label="Main navigation">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="/" class="flex items-center gap-2 font-bold text-xl tracking-tight text-amber-500">
+                <span class="bg-amber-500 text-slate-900 rounded px-2 py-0.5 font-black">B</span> Bitumen Calculator
+            </a>
+            <div class="flex gap-3 sm:gap-5 text-xs sm:text-sm font-medium text-slate-300 overflow-x-auto whitespace-nowrap py-1">
+                <a href="/" class="hover:text-amber-400">Bitumen Quantity</a>
+                <a href="/asphalt-calculator" class="hover:text-amber-400">Asphalt Quantity</a>
+                <a href="/seal-coat-calculator" class="hover:text-amber-400">Seal Coat</a>
+                <a href="/blog" class="text-amber-400 font-semibold">Blog</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="flex-grow max-w-6xl w-full mx-auto px-4 py-8"
+        data-published="2026-10-29"
+        data-updated="2026-10-29"
+        data-author-name="Bitumen Calculator Editorial Team"
+        data-author-bio="The Bitumen Calculator editorial team publishes practical guides on asphalt, bitumen, sealcoating, and pavement material estimation. Our articles are informational; always follow product instructions and applicable local requirements."
+        data-author-expertise="Asphalt and bitumen estimation, pavement maintenance, sealcoating"
+        data-howto-section="#how-to"
+        data-faq-section="#faq">
+        <nav class="text-xs text-slate-500 mb-6" aria-label="Breadcrumb">
+            <a href="/" class="hover:text-amber-600">Home</a> <span class="mx-1">/</span>
+            <a href="/blog" class="hover:text-amber-600">Blog</a> <span class="mx-1">/</span>
+            <span class="text-slate-700">REPLACE: Article title</span>
+        </nav>
+
+        <header class="mb-8 border-b border-slate-200 pb-6">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight">REPLACE: Article title</h1>
+            <div class="flex flex-wrap items-center gap-3 mt-4 text-xs text-slate-500">
+                <span>Published: <time data-article-published datetime="2026-10-29">Oct 29, 2026</time></span>
+                <span aria-hidden="true">•</span>
+                <span class="text-amber-700 font-semibold bg-amber-50 px-2 py-0.5 rounded border border-amber-200/60">
+                    Last Updated: <time data-article-updated datetime="2026-10-29">Oct 29, 2026</time>
+                </span>
+                <span aria-hidden="true">•</span>
+                <span data-reading-time>Calculating read time…</span>
+            </div>
+        </header>
+
+        <div class="blog-article-layout">
+            <nav class="blog-toc" aria-label="Table of Contents">
+                <details open>
+                    <summary>On this page</summary>
+                    <ol data-toc-list class="mt-3 space-y-2 text-xs sm:text-sm text-slate-600 border-t border-slate-200/80 pt-3"></ol>
+                </details>
+            </nav>
+
+            <div class="blog-article-body">
+                <article class="prose-content space-y-10" data-article-content>
+                    <!-- Add article sections with h2 headings; the TOC is generated from them. -->
+                    <section id="how-to">
+                        <h2 class="text-xl font-bold text-slate-900">REPLACE: How to do the task</h2>
+                        <p>REPLACE: Briefly introduce the process described in this how-to.</p>
+                        <div>
+                            <h3 class="font-bold text-sm text-slate-800">REPLACE: Step 1</h3>
+                            <p>REPLACE: Explain this step accurately and clearly.</p>
+                        </div>
+                    </section>
+
+                    <section id="faq">
+                        <h2 class="text-xl font-bold text-slate-900">Frequently Asked Questions</h2>
+                        <div class="border border-slate-200 bg-white rounded-lg">
+                            <button type="button" onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800" aria-expanded="false" aria-controls="template-faq-1">
+                                <span>REPLACE: A question readers ask</span><span aria-hidden="true">+</span>
+                            </button>
+                            <div id="template-faq-1" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0">
+                                <p class="pb-4">REPLACE: A useful, complete answer that also appears visibly on the page.</p>
+                            </div>
+                        </div>
+                    </section>
+                </article>
+
+                <aside class="blog-author-box" data-author-box aria-label="About the author"></aside>
+                <a href="/blog" class="mt-8 inline-block text-sm font-semibold text-amber-600 hover:text-amber-700">&larr; Back to all guides</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>&#169; <span id="currentYear">2026</span> Bitumen Calculator. For estimation purposes only.</div>
+            <div class="flex gap-4 flex-wrap justify-center">
+                <a href="/about" class="hover:text-white">About Us</a>
+                <a href="/contact" class="hover:text-white">Contact Us</a>
+                <a href="/privacy" class="hover:text-white">Privacy Policy</a>
+                <a href="/disclaimer" class="hover:text-white">Disclaimer</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/script.js"></script>
+    <script src="/blog/blog-article.js"></script>
+</body>
+</html>
