@@ -170,7 +170,7 @@
                 url: `${window.location.origin}/`,
                 logo: {
                     '@type': 'ImageObject',
-                    url: new URL('/og-image.jpg', window.location.origin).href
+                    url: new URL('/Logo.png', window.location.origin).href
                 }
             },
             mainEntityOfPage: canonical
