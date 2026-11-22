@@ -20,6 +20,17 @@ content:
         options:
           language: html
 
+  - name: blog_index
+    label: Blog Home (blog/index.html)
+    type: file
+    path: blog/index.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
   - name: home_page
     label: Home Page (index.html)
     type: file
@@ -90,6 +101,61 @@ content:
     label: Bitumen Density Page
     type: file
     path: bitumen-density.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: about
+    label: About Page
+    type: file
+    path: about.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: contact
+    label: Contact Page
+    type: file
+    path: contact.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: privacy
+    label: Privacy Policy
+    type: file
+    path: privacy.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: terms
+    label: Terms & Conditions
+    type: file
+    path: terms.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: disclaimer
+    label: Disclaimer
+    type: file
+    path: disclaimer.html
     fields:
       - name: body
         label: HTML Source Code
