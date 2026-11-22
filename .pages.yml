@@ -1,0 +1,13 @@
+media: media
+content:
+  - name: pages
+    label: Website Content
+    type: collection
+    path: content 
+    fields:
+      - name: title
+        label: Page Title
+        type: string
+      - name: body
+        label: Content Body
+        type: rich-text
