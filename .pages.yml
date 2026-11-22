@@ -1,13 +1,27 @@
 media: media
+
 content:
-  - name: pages
-    label: Website Content
+  - name: root_pages
+    label: Website Pages
     type: collection
-    path: content 
+    path: "."
+    filename: "*.html"
     fields:
       - name: title
         label: Page Title
         type: string
       - name: body
-        label: Content Body
+        label: HTML Content
+        type: rich-text
+
+  - name: blog_posts
+    label: Blog Posts
+    type: collection
+    path: blog
+    fields:
+      - name: title
+        label: Post Title
+        type: string
+      - name: body
+        label: Post Content
         type: rich-text
