@@ -20,19 +20,10 @@ content:
         options:
           language: html
 
-  - name: calculators
-    label: Calculator & Tool Pages
-    path: .
-    type: collection
-    exclude:
-      - blog
-      - blog-images
-      - style.css
-      - script.js
-      - sitemap.xml
-      - robots.txt
-      - Logo.png
-      - og-image.jpg
+  - name: home_page
+    label: Home Page (index.html)
+    type: file
+    path: index.html
     fields:
       - name: body
         label: HTML Source Code
@@ -40,8 +31,74 @@ content:
         options:
           language: html
 
-  - name: site_files
-    label: Sitemap & Robots
+  - name: asphalt_calculator
+    label: Asphalt Calculator
+    type: file
+    path: asphalt-calculator.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: asphalt_cost_calculator
+    label: Asphalt Cost Calculator
+    type: file
+    path: asphalt-cost-calculator.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: asphalt_removal_calculator
+    label: Asphalt Removal Calculator
+    type: file
+    path: asphalt-removal-calculator.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: seal_coat_calculator
+    label: Seal Coat Calculator
+    type: file
+    path: seal-coat-calculator.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: asphalt_density
+    label: Asphalt Density Page
+    type: file
+    path: asphalt-density.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: bitumen_density
+    label: Bitumen Density Page
+    type: file
+    path: bitumen-density.html
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: sitemap
+    label: Sitemap (sitemap.xml)
     type: file
     path: sitemap.xml
     fields:
