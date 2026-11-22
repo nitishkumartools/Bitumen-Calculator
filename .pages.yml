@@ -1,0 +1,52 @@
+media:
+  input: blog-images
+  output: /blog-images
+
+content:
+  - name: blog
+    label: Blog Articles (HTML)
+    path: blog
+    type: collection
+    filename: "{primary}.html"
+    exclude:
+      - index.html
+      - article-template.html
+      - blog-article.css
+      - blog-article.js
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: calculators
+    label: Calculator & Tool Pages
+    path: .
+    type: collection
+    exclude:
+      - blog
+      - blog-images
+      - style.css
+      - script.js
+      - sitemap.xml
+      - robots.txt
+      - Logo.png
+      - og-image.jpg
+    fields:
+      - name: body
+        label: HTML Source Code
+        type: code
+        options:
+          language: html
+
+  - name: site_files
+    label: Sitemap & Robots
+    type: file
+    path: sitemap.xml
+    fields:
+      - name: body
+        label: Sitemap XML
+        type: code
+        options:
+          language: xml
