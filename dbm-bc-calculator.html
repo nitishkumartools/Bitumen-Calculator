@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0ER2M3KBQ8"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-0ER2M3KBQ8');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBM &amp; BC Calculator: Bitumen, Aggregate &amp; Mix per km</title>
+    <meta name="description" content="Free DBM and BC quantity calculator: enter length, width and thickness to get mix tonnes, bitumen and aggregate. Includes per-km chart and density values.">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://bitumencalculator.cloud/dbm-bc-calculator" />
+
+    <link rel="icon" type="image/png" href="https://bitumencalculator.cloud/Logo.png">
+    <link rel="apple-touch-icon" href="https://bitumencalculator.cloud/Logo.png">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://bitumencalculator.cloud/style.css">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Bitumen Calculator">
+    <meta property="og:title" content="DBM &amp; BC Calculator: Bitumen, Aggregate &amp; Mix per km">
+    <meta property="og:description" content="Free DBM and BC quantity calculator: enter length, width and thickness to get mix tonnes, bitumen and aggregate. Includes per-km chart and density values.">
+    <meta property="og:url" content="https://bitumencalculator.cloud/dbm-bc-calculator">
+    <meta property="og:image" content="https://bitumencalculator.cloud/Logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="DBM &amp; BC Calculator: Bitumen, Aggregate &amp; Mix per km">
+    <meta name="twitter:description" content="Free DBM and BC quantity calculator: enter length, width and thickness to get mix tonnes, bitumen and aggregate. Includes per-km chart and density values.">
+    <meta name="twitter:image" content="https://bitumencalculator.cloud/Logo.png">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://bitumencalculator.cloud/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "DBM & BC Calculator",
+          "item": "https://bitumencalculator.cloud/dbm-bc-calculator"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bitumencalculator.cloud/dbm-bc-calculator#webpage",
+      "url": "https://bitumencalculator.cloud/dbm-bc-calculator",
+      "name": "DBM & BC Calculator: Bitumen, Aggregate & Mix per km",
+      "description": "Free DBM and BC quantity calculator: enter length, width and thickness to get mix tonnes, bitumen and aggregate. Includes per-km chart and density values.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-04",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Bitumen Calculator",
+        "url": "https://bitumencalculator.cloud/"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "name": "DBM and BC Quantity Calculator",
+      "url": "https://bitumencalculator.cloud/dbm-bc-calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Estimate mix, bitumen and aggregate quantities for DBM, BC, SDBC and BM road layers.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate DBM quantity per km?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply length, width and thickness to get the volume, then multiply by the compacted density. For 1 km of a 3.75 m lane at 75 mm thick, the volume is 281.25 m³, which is about 661 tonnes of mix at a density of 2,350 kg/m³. Use the calculator above for your own dimensions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the density of DBM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compacted dense bituminous macadam (DBM) typically has a density of about 2,300 to 2,400 kg/m³ (2.3 to 2.4 t/m³). Many estimates use around 2,350 kg/m³. Use the value from your job mix formula or field density tests when available."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the density of BC (bituminous concrete)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compacted bituminous concrete (BC) typically has a density of about 2,300 to 2,450 kg/m³. The calculator preset uses 2,400 kg/m³. The exact value depends on the aggregate, gradation and compaction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much bitumen is needed per km for DBM and BC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the layer thickness and binder content. For a single 3.75 m lane, 1 km of DBM at 75 mm and 4.5% bitumen needs about 29.7 tonnes of bitumen. 1 km of BC at 40 mm and 5.4% bitumen needs about 19.4 tonnes. Double check your own thickness and mix design."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What bitumen percentage is used in DBM and BC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Indian road specifications (MoRTH) typically give minimum binder contents of about 4.0% to 4.5% by weight of total mix for DBM, and about 5.2% to 5.4% for BC, depending on the grading. The exact percentage comes from your Marshall mix design, so check the current specification and your job mix formula."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I convert bitumen percentage of aggregate to percentage of mix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide the percentage of aggregate by 1 plus that percentage as a decimal. For example, 5.0% of aggregate equals 5.0 ÷ 1.05 = 4.76% of the total mix. Enter the percentage of total mix in the calculator."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between DBM and BC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Indian road specifications, DBM is a coarser, thicker binder or base-binder layer, while BC is a finer-graded surface (wearing) course with a higher bitumen content. BC is laid in thinner layers than DBM. Your design and specification decide where each is used."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the calculator include tack coat or prime coat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It calculates the mix, bitumen and aggregate for the layer itself. Tack coat and prime coat are applied at their own rates per square metre and need to be estimated separately."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">Skip to main content</a>
+
+   <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" role="navigation" aria-label="Main navigation">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+        <a href="https://bitumencalculator.cloud/" class="flex items-center gap-2 font-bold text-xl tracking-tight text-amber-500" aria-label="Bitumen Calculator Homepage">
+            <img src="https://bitumencalculator.cloud/Logo.png" alt="Bitumen Calculator" class="h-12 w-auto object-contain">
+        </a>
+        <div class="flex gap-3 sm:gap-5 text-xs sm:text-sm font-medium text-slate-300 overflow-x-auto whitespace-nowrap py-1">
+            <a href="https://bitumencalculator.cloud/" class="hover:text-amber-400 transition-colors">Bitumen Quantity</a>
+            <a href="https://bitumencalculator.cloud/dbm-bc-calculator" class="text-amber-400 transition-colors" aria-current="page">DBM &amp; BC</a>
+            <a href="https://bitumencalculator.cloud/blog" class="hover:text-amber-400 transition-colors">Blog</a>
+            <a href="https://bitumencalculator.cloud/asphalt-calculator" class="hover:text-amber-400 transition-colors">Asphalt Quantity</a>
+            <a href="https://bitumencalculator.cloud/tarmac-calculator" class="hover:text-amber-400 transition-colors">Tarmac Calculator</a>
+            <a href="https://bitumencalculator.cloud/asphalt-cost-calculator" class="hover:text-amber-400 transition-colors">Asphalt Cost</a>
+            <a href="https://bitumencalculator.cloud/asphalt-removal-calculator" class="hover:text-amber-400 transition-colors">Asphalt Removal</a>
+            <a href="https://bitumencalculator.cloud/seal-coat-calculator" class="hover:text-amber-400 transition-colors">Seal Coat</a>
+            <a href="https://bitumencalculator.cloud/asphalt-density" class="hover:text-amber-400 transition-colors">Asphalt Density</a>
+            <a href="https://bitumencalculator.cloud/bitumen-density" class="hover:text-amber-400 transition-colors">Bitumen Density</a>
+        </div>
+    </div>
+</nav>
+
+    <main id="main-content" class="flex-grow max-w-4xl w-full mx-auto px-4 py-8 space-y-8">
+
+        <nav aria-label="Breadcrumb" class="mb-4">
+            <ol class="flex text-xs text-slate-500">
+                <li><a href="https://bitumencalculator.cloud/" class="hover:text-amber-600">Home</a></li>
+                <li class="mx-2" aria-hidden="true">/</li>
+                <li class="text-slate-800 font-semibold" aria-current="page">DBM &amp; BC Calculator</li>
+            </ol>
+        </nav>
+
+        <!-- INTRO -->
+        <div>
+            <span class="text-xs uppercase font-bold tracking-widest text-amber-600 bg-amber-50 px-2.5 py-1 rounded">Road Works Estimator</span>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">DBM &amp; BC Calculator: Mix, Bitumen &amp; Aggregate Quantity</h1>
+            <p class="text-slate-700 mt-3 text-base leading-relaxed">
+                Enter the length, width and thickness of a <strong>dense bituminous macadam (DBM)</strong> or <strong>bituminous concrete (BC)</strong> layer to get the <strong>mix tonnage, bitumen quantity and aggregate quantity</strong>. For example, <strong>1 km of a 3.75 m lane in DBM at 75 mm needs about 661 tonnes of mix</strong>, of which about 30 tonnes is bitumen at 4.5%.
+            </p>
+            <p class="text-slate-600 mt-3 text-sm leading-relaxed">
+                Pick a layer type to load typical density and binder content, then adjust them to your job mix formula. The tool also shows kg per m², bitumen in litres and an optional cost. Below it you will find a per-km quantity chart, density and binder reference values, the formulas with worked examples and a short FAQ.
+            </p>
+            <p class="text-xs text-slate-500 mt-3">Last reviewed: December 2026</p>
+
+            <nav aria-label="On this page" class="mt-4 text-xs flex flex-wrap gap-2">
+                <a href="#calculator" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Calculator</a>
+                <a href="#per-km" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Quantity per km</a>
+                <a href="#reference" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Density &amp; binder values</a>
+                <a href="#formula" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Formula &amp; examples</a>
+                <a href="#faq" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">FAQ</a>
+            </nav>
+        </div>
+
+        <!-- CALCULATOR -->
+        <div id="calculator" class="grid grid-cols-1 lg:grid-cols-2 gap-6 scroll-mt-20">
+
+            <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                <h2 class="text-xl font-bold text-slate-900 mb-1">DBM / BC Quantity Calculator</h2>
+                <p class="text-xs text-slate-500 mb-4">Results update as you type.</p>
+
+                <form id="dbmForm" class="space-y-4" novalidate>
+                    <div>
+                        <label for="dcLayer" class="block text-xs font-semibold text-slate-600 mb-1">Layer type</label>
+                        <select id="dcLayer" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-slate-50">
+                            <option value="dbm" selected>DBM (dense bituminous macadam)</option>
+                            <option value="bc">BC (bituminous concrete)</option>
+                            <option value="sdbc">SDBC (semi-dense bituminous concrete)</option>
+                            <option value="bm">BM (bituminous macadam)</option>
+                            <option value="custom">Custom mix</option>
+                        </select>
+                        <p class="text-[11px] text-slate-500 mt-1">Choosing a layer loads typical density and binder content. You can edit both below.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="dcLength" class="block text-xs font-semibold text-slate-600 mb-1">Length</label>
+                            <div class="flex gap-2">
+                                <input type="number" inputmode="decimal" id="dcLength" value="1" min="0" step="any" class="flex-1 min-w-0 border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500">
+                                <select id="dcLengthUnit" aria-label="Length unit" class="border border-slate-300 rounded-md px-2 py-2 text-sm bg-slate-50">
+                                    <option value="m">m</option>
+                                    <option value="km" selected>km</option>
+                                    <option value="ft">ft</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="dcWidth" class="block text-xs font-semibold text-slate-600 mb-1">Width</label>
+                            <div class="flex gap-2">
+                                <input type="number" inputmode="decimal" id="dcWidth" value="3.75" min="0" step="any" class="flex-1 min-w-0 border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500">
+                                <select id="dcWidthUnit" aria-label="Width unit" class="border border-slate-300 rounded-md px-2 py-2 text-sm bg-slate-50">
+                                    <option value="m" selected>m</option>
+                                    <option value="ft">ft</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="dcThickness" class="block text-xs font-semibold text-slate-600 mb-1">Compacted thickness</label>
+                        <div class="flex gap-2">
+                            <input type="number" inputmode="decimal" id="dcThickness" value="75" min="0" step="any" class="flex-1 min-w-0 border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500">
+                            <select id="dcThicknessUnit" aria-label="Thickness unit" class="border border-slate-300 rounded-md px-2 py-2 text-sm bg-slate-50">
+                                <option value="mm" selected>mm</option>
+                                <option value="cm">cm</option>
+                                <option value="in">in</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="dcDensity" class="block text-xs font-semibold text-slate-600 mb-1">Compacted density (kg/m³)</label>
+                            <input type="number" inputmode="decimal" id="dcDensity" value="2350" min="0" step="any" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500">
+                            <p class="text-[11px] text-slate-500 mt-1"><a href="https://bitumencalculator.cloud/asphalt-density" class="text-amber-700 underline">See density by mix type</a></p>
+                        </div>
+                        <div>
+                            <label for="dcBitumen" class="block text-xs font-semibold text-slate-600 mb-1">Bitumen (% by weight of total mix)</label>
+                            <input type="number" inputmode="decimal" id="dcBitumen" value="4.5" min="0" max="20" step="any" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500">
+                            <p class="text-[11px] text-slate-500 mt-1">Use the value from your job mix formula.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="dcWastage" class="block text-xs font-semibold text-slate-600 mb-1">Wastage allowance (%)</label>
+                            <input type="number" inputmode="decimal" id="dcWastage" value="2" min="0" step="any" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500">
+                        </div>
+                        <div>
+                            <label for="dcPrice" class="block text-xs font-semibold text-slate-600 mb-1">Mix price per tonne (optional)</label>
+                            <input type="number" inputmode="decimal" id="dcPrice" min="0" step="any" placeholder="Your currency" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500">
+                        </div>
+                    </div>
+
+                    <div class="flex gap-2 pt-2">
+                        <button type="submit" class="flex-1 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-2.5 px-4 rounded-md text-sm transition-colors">Calculate Quantity</button>
+                        <button type="button" id="dcReset" class="border border-slate-300 hover:border-slate-400 text-slate-700 font-semibold py-2.5 px-4 rounded-md text-sm transition-colors">Reset</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="bg-slate-900 text-white rounded-xl p-6 shadow-sm">
+                <h2 class="text-xl font-bold text-amber-400 mb-4">Quantities to Order</h2>
+                <p id="dcError" class="hidden text-red-300 text-sm mb-3" role="alert"></p>
+
+                <div id="dcResults" aria-live="polite" class="space-y-4">
+                    <div class="bg-slate-800 rounded-lg p-4">
+                        <div class="text-xs text-slate-400">Total mix (including wastage)</div>
+                        <div class="mt-1"><strong id="dcMixOrder" class="text-3xl text-amber-400 font-mono">674.16</strong> <span class="text-sm text-slate-300">tonnes</span></div>
+                        <div class="text-xs text-slate-400 mt-1">Without wastage: <span id="dcMixTonnes" class="text-white font-mono">660.94</span> tonnes</div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-slate-800 rounded-lg p-4">
+                            <div class="text-xs text-slate-400">Bitumen</div>
+                            <div class="mt-1"><strong id="dcBitOrder" class="text-xl text-white font-mono">30.34</strong> <span class="text-xs text-slate-300">t</span></div>
+                            <div class="text-xs text-slate-400 mt-1">&asymp; <span id="dcBitLitres" class="text-white font-mono">29,453</span> litres</div>
+                        </div>
+                        <div class="bg-slate-800 rounded-lg p-4">
+                            <div class="text-xs text-slate-400">Aggregate + filler</div>
+                            <div class="mt-1"><strong id="dcAggOrder" class="text-xl text-white font-mono">643.82</strong> <span class="text-xs text-slate-300">t</span></div>
+                        </div>
+                    </div>
+
+                    <div class="border-t border-slate-700 pt-4 space-y-2 text-sm font-mono">
+                        <div class="flex justify-between"><span class="text-slate-400 font-sans">Area</span><strong id="dcArea" class="text-white">3,750.00 m²</strong></div>
+                        <div class="flex justify-between"><span class="text-slate-400 font-sans">Volume</span><strong id="dcVolume" class="text-white">281.25 m³</strong></div>
+                        <div class="flex justify-between"><span class="text-slate-400 font-sans">Mix per m²</span><strong id="dcMixKgM2" class="text-white">176.25 kg</strong></div>
+                        <div class="flex justify-between"><span class="text-slate-400 font-sans">Bitumen per m²</span><strong id="dcBitKgM2" class="text-white">7.93 kg</strong></div>
+                        <div id="dcCostWrap" class="hidden"><div class="flex justify-between"><span class="text-slate-400 font-sans">Material cost</span><strong id="dcCost" class="text-emerald-400">0.00</strong></div></div>
+                    </div>
+
+                    <p class="text-[11px] text-slate-400">Estimate only. Bitumen litres assume about 1.03 kg/L at 15°C (<a href="https://bitumencalculator.cloud/bitumen-density" class="underline">see bitumen density</a>). Tack coat and prime coat are not included. Confirm quantities with your approved job mix formula.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PER KM CHART -->
+        <section id="per-km" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm scroll-mt-20">
+            <h2 class="text-2xl font-bold text-slate-900">DBM and BC Quantity per km (3.75 m Lane)</h2>
+            <p>Quick reference for 1 km of a single 3.75 m lane (3,750 m²), using typical values: DBM at 2,350 kg/m³ with 4.5% bitumen, and BC at 2,400 kg/m³ with 5.4% bitumen. For a different width, scale proportionally (a 7 m carriageway needs about 1.87 times these figures).</p>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs border-collapse min-w-[460px]">
+                    <caption class="sr-only">Mix and bitumen tonnes per kilometre of a 3.75 metre lane for DBM and BC at common thicknesses</caption>
+                    <thead>
+                        <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                            <th scope="col" class="p-2">Layer</th>
+                            <th scope="col" class="p-2">Thickness</th>
+                            <th scope="col" class="p-2">Volume (m³)</th>
+                            <th scope="col" class="p-2">Mix (tonnes)</th>
+                            <th scope="col" class="p-2">Bitumen (tonnes)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 font-mono text-slate-700">
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">DBM</th><td class="p-2">50 mm</td><td class="p-2">187.5</td><td class="p-2">440.6</td><td class="p-2">19.8</td></tr>
+                        <tr class="bg-amber-50"><th scope="row" class="p-2 font-sans font-semibold text-left">DBM</th><td class="p-2">75 mm</td><td class="p-2">281.3</td><td class="p-2">660.9</td><td class="p-2">29.7</td></tr>
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">DBM</th><td class="p-2">100 mm</td><td class="p-2">375.0</td><td class="p-2">881.3</td><td class="p-2">39.7</td></tr>
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">BC</th><td class="p-2">30 mm</td><td class="p-2">112.5</td><td class="p-2">270.0</td><td class="p-2">14.6</td></tr>
+                        <tr class="bg-amber-50"><th scope="row" class="p-2 font-sans font-semibold text-left">BC</th><td class="p-2">40 mm</td><td class="p-2">150.0</td><td class="p-2">360.0</td><td class="p-2">19.4</td></tr>
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">BC</th><td class="p-2">50 mm</td><td class="p-2">187.5</td><td class="p-2">450.0</td><td class="p-2">24.3</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-xs text-slate-500">These figures exclude wastage and any tack coat. Layer thicknesses depend on your design and specification.</p>
+        </section>
+
+        <!-- REFERENCE -->
+        <section id="reference" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm scroll-mt-20">
+            <h2 class="text-2xl font-bold text-slate-900">Density and Bitumen Content of DBM, BC, SDBC and BM</h2>
+            <p>Typical values used for estimating. Final values come from your Marshall mix design and the project specification.</p>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs border-collapse min-w-[460px]">
+                    <caption class="sr-only">Typical compacted density and bitumen content of DBM, BC, SDBC and BM</caption>
+                    <thead>
+                        <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                            <th scope="col" class="p-2">Layer</th>
+                            <th scope="col" class="p-2">Compacted density (kg/m³)</th>
+                            <th scope="col" class="p-2">Calculator preset</th>
+                            <th scope="col" class="p-2">Typical bitumen (% of mix)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 font-mono text-slate-700">
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">DBM</th><td class="p-2">2,300 – 2,400</td><td class="p-2">2,350 / 4.5%</td><td class="p-2">4.0 – 4.5</td></tr>
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">BC</th><td class="p-2">2,300 – 2,450</td><td class="p-2">2,400 / 5.4%</td><td class="p-2">5.2 – 5.4</td></tr>
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">SDBC</th><td class="p-2">2,300 – 2,400</td><td class="p-2">2,350 / 4.5%</td><td class="p-2">4.5</td></tr>
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">BM</th><td class="p-2">2,100 – 2,300</td><td class="p-2">2,200 / 3.5%</td><td class="p-2">3.3 – 3.5</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-xs text-slate-500">The bitumen percentages are typical minimum binder contents from Indian road specifications (MoRTH) and vary by grading and mix design, so always check the current specification and your job mix formula. For density values of other mixes, see the <a href="https://bitumencalculator.cloud/asphalt-density" class="text-amber-700 underline">asphalt density chart</a>.</p>
+        </section>
+
+        <!-- FORMULA -->
+        <section id="formula" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm scroll-mt-20">
+            <h2 class="text-2xl font-bold text-slate-900">DBM and BC Quantity Formula with Examples</h2>
+            <div class="bg-slate-50 p-4 rounded-lg font-mono text-xs border border-slate-200 space-y-1">
+                <div>Volume (m³) = Length (m) × Width (m) × Thickness (m)</div>
+                <div>Mix (tonnes) = Volume (m³) × Density (kg/m³) ÷ 1,000</div>
+                <div>Bitumen (tonnes) = Mix (tonnes) × Bitumen % ÷ 100</div>
+                <div>Aggregate + filler (tonnes) = Mix − Bitumen</div>
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-800 pt-2">Example 1: 1 km of 3.75 m lane, DBM 75 mm</h3>
+            <div class="bg-slate-50 p-4 rounded-lg font-mono text-xs border border-slate-200 space-y-1">
+                <div>Area = 1,000 × 3.75 = 3,750 m²</div>
+                <div>Volume = 3,750 × 0.075 = 281.25 m³</div>
+                <div>Mix = 281.25 × 2,350 ÷ 1,000 = <strong>660.9 tonnes</strong></div>
+                <div>Bitumen at 4.5% = 660.9 × 0.045 = <strong>29.7 tonnes</strong></div>
+                <div>Aggregate + filler = 660.9 − 29.7 = <strong>631.2 tonnes</strong></div>
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-800 pt-2">Example 2: 500 m × 7 m carriageway, BC 40 mm</h3>
+            <div class="bg-slate-50 p-4 rounded-lg font-mono text-xs border border-slate-200 space-y-1">
+                <div>Area = 500 × 7 = 3,500 m²</div>
+                <div>Volume = 3,500 × 0.04 = 140 m³</div>
+                <div>Mix = 140 × 2,400 ÷ 1,000 = <strong>336 tonnes</strong></div>
+                <div>Bitumen at 5.4% = 336 × 0.054 = <strong>18.1 tonnes</strong></div>
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-800 pt-2">Binder percentage: weight of mix or of aggregate?</h3>
+            <p>Indian specifications give bitumen content as a percentage of the <strong>total mix</strong>. Some mix designs quote it as a percentage of the <strong>aggregate</strong> instead. Convert before using the calculator:</p>
+            <div class="bg-slate-50 p-4 rounded-lg font-mono text-xs border border-slate-200 space-y-1">
+                <div>% of mix = % of aggregate ÷ (1 + % of aggregate ÷ 100)</div>
+                <div>Example: 5.0% of aggregate = 5.0 ÷ 1.05 = <strong>4.76% of mix</strong></div>
+            </div>
+            <p>To check how heavy the binder is per litre, see the <a href="https://bitumencalculator.cloud/bitumen-density" class="text-amber-700 underline hover:text-amber-600">bitumen density guide</a>. For general bitumen weight from a mix quantity, use the <a href="https://bitumencalculator.cloud/" class="text-amber-700 underline hover:text-amber-600">bitumen quantity calculator</a>.</p>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-3 scroll-mt-20">
+            <h2 class="text-2xl font-bold text-slate-900">DBM and BC FAQ</h2>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">How do I calculate DBM quantity per km?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">Multiply length, width and thickness to get the volume, then multiply by the compacted density. For 1 km of a 3.75 m lane at 75 mm thick, the volume is 281.25 m³, which is about 661 tonnes of mix at a density of 2,350 kg/m³. Use the calculator above for your own dimensions.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">What is the density of DBM?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">Compacted dense bituminous macadam (DBM) typically has a density of about 2,300 to 2,400 kg/m³ (2.3 to 2.4 t/m³). Many estimates use around 2,350 kg/m³. Use the value from your job mix formula or field density tests when available.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">What is the density of BC (bituminous concrete)?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">Compacted bituminous concrete (BC) typically has a density of about 2,300 to 2,450 kg/m³. The calculator preset uses 2,400 kg/m³. The exact value depends on the aggregate, gradation and compaction.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">How much bitumen is needed per km for DBM and BC?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">It depends on the layer thickness and binder content. For a single 3.75 m lane, 1 km of DBM at 75 mm and 4.5% bitumen needs about 29.7 tonnes of bitumen. 1 km of BC at 40 mm and 5.4% bitumen needs about 19.4 tonnes. Double check your own thickness and mix design.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">What bitumen percentage is used in DBM and BC?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">Indian road specifications (MoRTH) typically give minimum binder contents of about 4.0% to 4.5% by weight of total mix for DBM, and about 5.2% to 5.4% for BC, depending on the grading. The exact percentage comes from your Marshall mix design, so check the current specification and your job mix formula.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">How do I convert bitumen percentage of aggregate to percentage of mix?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">Divide the percentage of aggregate by 1 plus that percentage as a decimal. For example, 5.0% of aggregate equals 5.0 ÷ 1.05 = 4.76% of the total mix. Enter the percentage of total mix in the calculator.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">What is the difference between DBM and BC?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">In Indian road specifications, DBM is a coarser, thicker binder or base-binder layer, while BC is a finer-graded surface (wearing) course with a higher bitumen content. BC is laid in thinner layers than DBM. Your design and specification decide where each is used.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">Does the calculator include tack coat or prime coat?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">No. It calculates the mix, bitumen and aggregate for the layer itself. Tack coat and prime coat are applied at their own rates per square metre and need to be estimated separately.</div>
+            </details>
+        </section>
+
+        <!-- NOTES -->
+        <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-2 text-slate-600 text-xs">
+            <h2 class="text-base font-bold text-slate-900">Notes</h2>
+            <p>Density and binder values are typical estimating figures, not a specification. Layer names (DBM, BC, SDBC, BM) follow the usage in Indian road specifications such as the MoRTH Specifications for Road and Bridge Works. Always verify quantities against your approved job mix formula, drawings and current specification, and confirm with your engineer before procurement. See our <a href="https://bitumencalculator.cloud/disclaimer" class="text-amber-700 underline">disclaimer</a> and <a href="https://bitumencalculator.cloud/about" class="text-amber-700 underline">about page</a>.</p>
+        </section>
+
+        <!-- RELATED -->
+        <section class="bg-slate-100 border border-slate-200 rounded-xl p-6">
+            <h2 class="text-base font-bold text-slate-900 mb-3">Related Calculators &amp; Guides</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 text-xs font-semibold">
+                <a href="https://bitumencalculator.cloud/" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Bitumen Quantity Calculator &rarr;</a>
+                <a href="https://bitumencalculator.cloud/asphalt-density" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Density Guide &rarr;</a>
+                <a href="https://bitumencalculator.cloud/bitumen-density" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Bitumen Density Guide &rarr;</a>
+                <a href="https://bitumencalculator.cloud/asphalt-calculator" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Quantity Calculator &rarr;</a>
+                <a href="https://bitumencalculator.cloud/asphalt-cost-calculator" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Cost Calculator &rarr;</a>
+                <a href="https://bitumencalculator.cloud/tarmac-calculator" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Tarmac Calculator &rarr;</a>
+            </div>
+        </section>
+
+    </main>
+
+  <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div>&#169; <span id="currentYear">2026</span> Bitumen Calculator. For estimation purposes only.</div>
+        <div class="flex gap-4 flex-wrap justify-center">
+            <a href="https://bitumencalculator.cloud/about" class="hover:text-white transition-colors">About Us</a>
+            <a href="https://bitumencalculator.cloud/contact" class="hover:text-white transition-colors">Contact Us</a>
+            <a href="https://bitumencalculator.cloud/terms" class="hover:text-white transition-colors">Terms of Service</a>
+            <a href="https://bitumencalculator.cloud/privacy" class="hover:text-white transition-colors">Privacy Policy</a>
+            <a href="https://bitumencalculator.cloud/disclaimer" class="hover:text-white transition-colors">Disclaimer</a>
+        </div>
+    </div>
+</footer>
+
+    <script>
+    // Standalone DBM / BC calculator: self-contained, does not depend on script.js
+    (function () {
+        var LEN = { m: 1, km: 1000, ft: 0.3048 };
+        var THICK = { mm: 0.001, cm: 0.01, in: 0.0254 };
+        var PRESETS = {
+            dbm:  { density: 2350, bitumen: 4.5 },
+            bc:   { density: 2400, bitumen: 5.4 },
+            sdbc: { density: 2350, bitumen: 4.5 },
+            bm:   { density: 2200, bitumen: 3.5 }
+        };
+        var BITUMEN_KG_PER_L = 1.03;
+
+        function $(id) { return document.getElementById(id); }
+        function val(id) { var el = $(id); return el ? parseFloat(el.value) : NaN; }
+        function sel(id) { var el = $(id); return el ? el.value : ''; }
+        function fmt(n, min, max) {
+            return n.toLocaleString('en-US', { minimumFractionDigits: min, maximumFractionDigits: max });
+        }
+        function setText(id, t) { var el = $(id); if (el) el.textContent = t; }
+
+        function calc(o) {
+            var area = (o.length * LEN[o.lengthUnit]) * (o.width * LEN[o.widthUnit]);
+            var thick = o.thickness * THICK[o.thicknessUnit];
+            var volume = area * thick;
+            var mix = volume * o.density / 1000;
+            var factor = 1 + o.wastage / 100;
+            var mixOrder = mix * factor;
+            var bitOrder = mixOrder * o.bitumen / 100;
+            return {
+                area: area, volume: volume, mix: mix, mixOrder: mixOrder,
+                bitOrder: bitOrder,
+                litres: bitOrder * 1000 / BITUMEN_KG_PER_L,
+                aggOrder: mixOrder - bitOrder,
+                mixKgM2: area > 0 ? mix * 1000 / area : 0,
+                bitKgM2: area > 0 ? (mix * o.bitumen / 100) * 1000 / area : 0,
+                cost: o.price > 0 ? mixOrder * o.price : null
+            };
+        }
+
+        function showError(msg) {
+            var e = $('dcError');
+            if (!e) return;
+            if (msg) { e.textContent = msg; e.classList.remove('hidden'); }
+            else { e.textContent = ''; e.classList.add('hidden'); }
+        }
+
+        function run() {
+            var o = {
+                length: val('dcLength'), lengthUnit: sel('dcLengthUnit'),
+                width: val('dcWidth'), widthUnit: sel('dcWidthUnit'),
+                thickness: val('dcThickness'), thicknessUnit: sel('dcThicknessUnit'),
+                density: val('dcDensity'), bitumen: val('dcBitumen'),
+                wastage: isNaN(val('dcWastage')) ? 0 : val('dcWastage'),
+                price: val('dcPrice')
+            };
+            if (!(o.length > 0) || !(o.width > 0) || !(o.thickness > 0) || !(o.density > 0)) {
+                showError('Enter positive numbers for length, width, thickness and density.');
+                return;
+            }
+            if (!(o.bitumen >= 0) || o.bitumen > 20 || o.wastage < 0) {
+                showError('Bitumen content must be between 0 and 20%, and wastage cannot be negative.');
+                return;
+            }
+            showError('');
+            var r = calc(o);
+            setText('dcMixOrder', fmt(r.mixOrder, 2, 2));
+            setText('dcMixTonnes', fmt(r.mix, 2, 2));
+            setText('dcBitOrder', fmt(r.bitOrder, 2, 2));
+            setText('dcBitLitres', fmt(r.litres, 0, 0));
+            setText('dcAggOrder', fmt(r.aggOrder, 2, 2));
+            setText('dcArea', fmt(r.area, 2, 2) + ' m\u00B2');
+            setText('dcVolume', fmt(r.volume, 2, 2) + ' m\u00B3');
+            setText('dcMixKgM2', fmt(r.mixKgM2, 2, 2) + ' kg');
+            setText('dcBitKgM2', fmt(r.bitKgM2, 2, 2) + ' kg');
+            var wrap = $('dcCostWrap');
+            if (r.cost !== null) {
+                setText('dcCost', fmt(r.cost, 2, 2));
+                if (wrap) wrap.classList.remove('hidden');
+            } else if (wrap) {
+                wrap.classList.add('hidden');
+            }
+        }
+
+        function applyPreset() {
+            var p = PRESETS[sel('dcLayer')];
+            if (!p) return;
+            var d = $('dcDensity'), b = $('dcBitumen');
+            if (d) d.value = p.density;
+            if (b) b.value = p.bitumen;
+        }
+
+        var form = $('dbmForm');
+        if (form) {
+            form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
+            form.addEventListener('input', run);
+            form.addEventListener('change', run);
+        }
+        var layer = $('dcLayer');
+        if (layer) layer.addEventListener('change', function () { applyPreset(); run(); });
+        var reset = $('dcReset');
+        if (reset) reset.addEventListener('click', function () {
+            if (form) form.reset();
+            run();
+        });
+        var yr = $('currentYear');
+        if (yr) yr.textContent = new Date().getFullYear();
+        run();
+    })();
+    </script>
+</body>
+</html>
