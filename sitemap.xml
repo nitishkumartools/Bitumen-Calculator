@@ -102,5 +102,12 @@
     <loc>https://bitumencalculator.cloud/blog/how-to-remove-oil-stains-from-asphalt</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
+
+  <url>
+    <loc>https://bitumencalculator.cloud/dbm-bc-calculator</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   
 </urlset>
