@@ -208,23 +208,55 @@ function resetForm() {
     const form = document.getElementById('calcForm');
     if (!form) return;
     form.reset();
-    document.getElementById('resultsPlaceholder')?.classList.remove('hidden');
-    document.getElementById('resultsContent')?.classList.add('hidden');
-    document.getElementById('resCostWrapper')?.classList.add('hidden');
-    document.getElementById('liveConversions')?.classList.add('hidden');
-
-    const breakdownEl = document.getElementById('calcBreakdown');
-    if (breakdownEl) {
-        breakdownEl.classList.add('hidden');
-        document.getElementById('breakdownInner').innerHTML = '';
-    }
-
     ['length', 'width', 'thickness', 'bitumenPercent', 'density'].forEach(id => {
         const input = document.getElementById(id);
         if (input) clearValidation(input, `${id}-error`);
     });
+    updateLiveConversions();
+    liveCalculate(true);
+    showToast('Reset to default example values', 'info');
+}
 
-    showToast('Form reset successfully', 'info');
+// Unit hints under each field (this function was missing before)
+function updateLiveConversions() {
+    const fmtN = (n) => n.toLocaleString('en-US', { maximumFractionDigits: 4 });
+    const set = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
+    const val = (id) => parseFloat(document.getElementById(id)?.value);
+    const unit = (id) => document.getElementById(id)?.value;
+
+    const len = val('length'), wid = val('width'), thick = val('thickness'), dens = val('density');
+    set('length-conv', !isNaN(len) && unit('lengthUnit') !== 'm' ? `= ${fmtN(len * CONVERSIONS.length[unit('lengthUnit')])} m` : '');
+    set('width-conv', !isNaN(wid) && unit('widthUnit') !== 'm' ? `= ${fmtN(wid * CONVERSIONS.length[unit('widthUnit')])} m` : '');
+    set('thickness-conv', !isNaN(thick) ? `= ${fmtN(thick * CONVERSIONS.thickness[unit('thicknessUnit')])} m` : '');
+    set('density-conv', !isNaN(dens) && unit('densityUnit') !== 'kg' ? `= ${fmtN(dens * CONVERSIONS.density[unit('densityUnit')])} kg/m³` : '');
+}
+
+// Live calculation: results update as the user types
+function readBitumenInputs() {
+    const get = (id) => parseFloat(document.getElementById(id)?.value);
+    const v = {
+        length: get('length'), width: get('width'), thickness: get('thickness'),
+        bitumenPercent: get('bitumenPercent'), density: get('density')
+    };
+    for (const key in v) {
+        const r = VALIDATION_RANGES[key];
+        if (isNaN(v[key]) || v[key] <= 0 || v[key] < r.min || v[key] > r.max) return null;
+    }
+    return v;
+}
+
+let liveCalcTimer;
+function liveCalculate(immediate = false) {
+    clearTimeout(liveCalcTimer);
+    const run = () => {
+        const v = readBitumenInputs();
+        if (!v) {
+            hideOldResults('resultsPlaceholder', 'resultsContent', ['resCostWrapper', 'calcBreakdown']);
+            return;
+        }
+        performCalculation(v.length, v.width, v.thickness, v.bitumenPercent, v.density);
+    };
+    if (immediate) run(); else liveCalcTimer = setTimeout(run, 200);
 }
 
 // ====== ASPHALT CALCULATOR MODULE ======
@@ -478,22 +510,27 @@ document.addEventListener('DOMContentLoaded', () => {
             }, 250);
         });
 
-        ['length', 'width', 'thickness', 'bitumenPercent', 'density'].forEach(id => {
+              ['length', 'width', 'thickness', 'bitumenPercent', 'density', 'pricePerTonne'].forEach(id => {
             const input = document.getElementById(id);
             if (input) {
                 input.addEventListener('input', () => {
                     clearValidation(input, `${id}-error`);
                     updateLiveConversions();
+                    liveCalculate();
                 });
             }
         });
 
         ['lengthUnit', 'widthUnit', 'thicknessUnit', 'densityUnit'].forEach(id => {
             const select = document.getElementById(id);
-            if (select) select.addEventListener('change', updateLiveConversions);
+            if (select) select.addEventListener('change', () => {
+                updateLiveConversions();
+                liveCalculate(true);
+            });
         });
 
         updateLiveConversions();
+        liveCalculate(true); // show results for the default values on page load
     }
 
     // Init Asphalt Form if present
@@ -794,13 +831,6 @@ function resetRemovalForm() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    watchForChangedInputs(
-        'calcForm',
-        'resultsPlaceholder',
-        'resultsContent',
-        ['resCostWrapper', 'calcBreakdown']
-    );
-
     watchForChangedInputs(
         'asphaltForm',
         'asphaltResultsPlaceholder',
