@@ -1,730 +1,377 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0ER2M3KBQ8"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-0ER2M3KBQ8');
-</script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bitumen Calculator – Bitumen Quantity & Asphalt Mix (Free)</title>
-    <meta name="description" content="Calculate bitumen quantity, asphalt weight, and aggregate instantly. Free, no signup required. Perfect for road and driveway pavement estimates.">
-    <meta name="author" content="Bitumen Calculator">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://bitumencalculator.cloud/" />
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/Logo.png">
-    <link rel="apple-touch-icon" href="/Logo.png">
-
-    <!-- Open Graph -->
-  <meta property="og:title" content="Bitumen Calculator – Bitumen Quantity & Asphalt Mix (Free)">
-<meta property="og:description" content="Bitumen Calculator: Calculate bitumen quantity in kg or tonnes from pavement dimensions, asphalt density & bitumen content. Estimate total asphalt mix & cost.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://bitumencalculator.cloud/">
-    <meta property="og:image" content="https://bitumencalculator.cloud/Logo.png">
-    <meta property="og:image:width" content="2000">
-    <meta property="og:image:height" content="891">
-    <meta property="og:site_name" content="Bitumen Calculator">
-    <meta property="og:locale" content="en_US">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Bitumen Calculator – Bitumen Quantity & Asphalt Mix (Free)">
-<meta name="twitter:description" content="Bitumen Calculator: Calculate bitumen quantity in kg or tonnes from pavement dimensions, asphalt density & bitumen content. Estimate total asphalt mix & cost.">
-    <meta name="twitter:image" content="https://bitumencalculator.cloud/Logo.png">
-
-    <!-- Schema -->
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"WebApplication","name":"Bitumen Calculator","description":"Calculate bitumen quantity, total asphalt mix, aggregate quantity, and material cost for pavement projects using dimensions, mix density, and bitumen content.","url":"https://bitumencalculator.cloud/","applicationCategory":"EngineeringCalculator","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Bitumen Calculator","url":"https://bitumencalculator.cloud/"}}
-    </script>
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Bitumen calculation?","acceptedAnswer":{"@type":"Answer","text":"Bitumen calculation is the process of estimating how much bitumen binder is required for a pavement or asphalt layer based on the mix design, pavement area, thickness, and specified bitumen content."}},{"@type":"Question","name":"What is the formula for bitumen calculation?","acceptedAnswer":{"@type":"Answer","text":"Bitumen (tons) = Area (m²) × Thickness (mm) ÷ 1000 × Mix density (t/m³) × Bitumen content (%) ÷ 100. Where Area = length × width."}},{"@type":"Question","name":"How much bitumen is in 1 tonne of asphalt?","acceptedAnswer":{"@type":"Answer","text":"At 5.5% bitumen content, 1 tonne of asphalt contains approximately 55 kg of bitumen. The exact amount depends on the mix design, typically ranging from 45 kg (4.5%) to 65 kg (6.5%)."}}]}
-    </script>
-
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="style.css">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0ER2M3KBQ8');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Bitumen Calculator – Quantity, Litres & Asphalt Mix (Free)</title>
+<meta name="description" content="Free bitumen calculator: bitumen quantity in tonnes, kg or litres, asphalt mix weight, aggregate and cost. Metric and imperial, with wastage and loose volume.">
+<meta name="author" content="BitumenCalculator.cloud Editorial Team">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://bitumencalculator.cloud/">
+<link rel="icon" type="image/png" href="/Logo.png">
+<link rel="apple-touch-icon" href="/Logo.png">
+<meta property="og:title" content="Bitumen Calculator – Quantity, Litres & Asphalt Mix (Free)">
+<meta property="og:description" content="Calculate bitumen quantity in tonnes, kg or litres from pavement dimensions, mix density and bitumen content. Includes wastage, aggregate and cost.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bitumencalculator.cloud/">
+<meta property="og:image" content="https://bitumencalculator.cloud/Logo.png">
+<meta property="og:site_name" content="Bitumen Calculator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bitumen Calculator – Quantity, Litres & Asphalt Mix (Free)">
+<meta name="twitter:description" content="Calculate bitumen quantity in tonnes, kg or litres from pavement dimensions, mix density and bitumen content.">
+<meta name="twitter:image" content="https://bitumencalculator.cloud/Logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Bitumen Calculator","description":"Calculate bitumen quantity, total asphalt mix, aggregate, litres and cost for pavement projects.","url":"https://bitumencalculator.cloud/","applicationCategory":"EngineeringCalculator","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"BitumenCalculator.cloud Editorial Team","url":"https://bitumencalculator.cloud/","sameAs":["https://www.linkedin.com/in/nitish-web/","https://www.linkedin.com/in/bitumencalculator-cloud-47aa64422/"]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bitumencalculator.cloud/"},{"@type":"ListItem","position":2,"name":"Bitumen Calculator"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a bitumen calculator?","acceptedAnswer":{"@type":"Answer","text":"A bitumen calculator estimates how much bitumen binder an asphalt layer needs from its length, width, compacted thickness, mix density and bitumen content."}},
+{"@type":"Question","name":"What is the formula for bitumen calculation?","acceptedAnswer":{"@type":"Answer","text":"Bitumen (tonnes) = Area (m²) × Thickness (m) × Mix density (t/m³) × Bitumen content (%) ÷ 100."}},
+{"@type":"Question","name":"How much bitumen is in 1 tonne of asphalt?","acceptedAnswer":{"@type":"Answer","text":"At 5.5% bitumen content, 1 tonne of asphalt contains about 55 kg of bitumen. Typical mixes range from 45 kg (4.5%) to 65 kg (6.5%)."}},
+{"@type":"Question","name":"What is the density of asphalt?","acceptedAnswer":{"@type":"Answer","text":"Compacted asphalt is typically 2,300–2,450 kg/m³, depending on mix design, aggregate and compaction. Use the project's specified density when available."}},
+{"@type":"Question","name":"What is the difference between bitumen and asphalt?","acceptedAnswer":{"@type":"Answer","text":"Bitumen is the petroleum binder. Asphalt is the finished paving mixture of bitumen and mineral aggregate."}},
+{"@type":"Question","name":"What is the difference between bitumen content and application rate?","acceptedAnswer":{"@type":"Answer","text":"Bitumen content is the percentage of binder by weight in an asphalt mix. An application rate is the amount sprayed over an area, in kg/m² or L/m², such as for tack coat."}}]}</script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+<a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">Skip to main content</a>
 
-    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">Skip to main content</a>
-
-   <!-- NAVBAR -->
-<nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" role="navigation" aria-label="Main navigation">
-    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
-        <a href="/" class="flex items-center gap-2 font-bold text-xl tracking-tight text-amber-500" aria-label="Bitumen Calculator Homepage">
-            <img src="/Logo.png" alt="Bitumen Calculator" class="h-12 w-auto object-contain">
-        </a>
-        <div class="flex gap-3 sm:gap-5 text-xs sm:text-sm font-medium text-slate-300 overflow-x-auto whitespace-nowrap py-1">
-            <a href="/" class="hover:text-amber-400 transition-colors">Bitumen Calculator</a>
-            <a href="/blog" class="hover:text-amber-400 transition-colors">Blog</a>
-            <a href="/asphalt-calculator" class="hover:text-amber-400 transition-colors">Asphalt Calculator</a>
-            <a href="/asphalt-cost-calculator" class="hover:text-amber-400 transition-colors">Asphalt Cost Calculator</a>
-            <a href="/asphalt-removal-calculator" class="hover:text-amber-400 transition-colors">Asphalt Removal Calculator</a>
-            <a href="/tarmac-calculator" class="hover:text-amber-400 transition-colors">Tarmac Calculator</a>
-            <a href="/seal-coat-calculator" class="hover:text-amber-400 transition-colors">Seal Coat Calculator</a>
-            <a href="/asphalt-density" class="hover:text-amber-400 transition-colors">Asphalt Density</a>
-            <a href="/bitumen-density" class="hover:text-amber-400 transition-colors">Bitumen Density</a>
-        </div>
-    </div>
+<nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" aria-label="Main navigation">
+<div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center gap-4">
+<a href="/" target="_blank" rel="noopener" aria-label="Bitumen Calculator Homepage"><img src="/Logo.png" alt="Bitumen Calculator" class="h-9 sm:h-11 w-auto object-contain"></a>
+<div class="flex items-center gap-3 sm:gap-4 text-sm font-medium text-slate-300">
+<a href="/asphalt-calculator" target="_blank" rel="noopener" class="hover:text-amber-400">Asphalt</a>
+<a href="/asphalt-cost-calculator" target="_blank" rel="noopener" class="hover:text-amber-400 hidden sm:inline">Cost</a>
+<a href="/blog" target="_blank" rel="noopener" class="hover:text-amber-400">Blog</a>
+<details id="moreMenu" class="relative">
+<summary class="cursor-pointer hover:text-amber-400 list-none py-2">More ▾</summary>
+<div class="absolute right-0 mt-2 w-52 bg-slate-800 rounded-lg shadow-lg py-2 flex flex-col text-sm">
+<a href="/asphalt-cost-calculator" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700 sm:hidden">Asphalt Cost</a>
+<a href="/tarmac-calculator" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Tarmac</a>
+<a href="/asphalt-removal-calculator" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Asphalt Removal</a>
+<a href="/seal-coat-calculator" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Seal Coat</a>
+<a href="/asphalt-density" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Asphalt Density</a>
+<a href="/bitumen-density" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Bitumen Density</a>
+</div>
+</details>
+</div>
+</div>
 </nav>
 
-    <main id="main-content" class="flex-grow max-w-7xl w-full mx-auto px-4 py-8">
+<main id="main-content" class="flex-grow max-w-7xl w-full mx-auto px-4 py-6">
 
-         <!-- Breadcrumbs -->
-        <nav aria-label="Breadcrumb" class="text-xs text-slate-500 mb-5">
-    <ol class="flex items-center gap-2 flex-wrap">
-        <li><a href="/" class="hover:text-amber-600">Home</a></li>
-        <li aria-hidden="true">→</li>
-        <li><span>Engineering Calculators</span></li>
-        <li aria-hidden="true">→</li>
-        <li class="text-slate-800 font-medium" aria-current="page">Bitumen Calculator</li>
-    </ol>
-</nav>
+<div class="mb-6 text-center md:text-left">
+<h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">Bitumen Calculator</h1>
+<p class="text-slate-600 mt-2 max-w-2xl">Estimate bitumen quantity (tonnes, kg or litres), total asphalt mix, aggregate and cost from your pavement size, mix density and bitumen content.</p>
+<p class="text-sm mt-2"><a href="#formula" class="text-amber-700 underline">See the bitumen calculation formula</a></p>
+</div>
 
-        <!-- HERO -->
-        <div class="mb-8 text-center md:text-left">
-            <span class="text-xs uppercase font-bold tracking-widest text-amber-600 bg-amber-50 px-2.5 py-1 rounded">Engineering Tool</span>
-            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">Bitumen Calculator</h1>
-            <p class="text-slate-600 mt-1 max-w-2xl">Calculate bitumen quantity, total asphalt mix, aggregate quantity, and material cost for pavement projects. Enter the pavement dimensions, mix density, and bitumen content to calculate the required quantities instantly.</p>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-14">
+<div class="lg:col-span-7 min-w-0">
+<form id="calcForm" class="bg-white border border-slate-200 rounded-xl p-4 sm:p-6 shadow-sm space-y-6" novalidate>
+<div>
+<h2 class="text-xl font-bold text-slate-900">Bitumen &amp; Asphalt Quantity Calculator</h2>
+<p class="text-xs text-slate-500 mt-0.5">Results update as you type.</p>
+</div>
 
+<div>
+<h3 class="text-sm font-bold text-slate-700 mb-3">Dimensions</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div>
+<label for="length" class="block text-xs font-semibold text-slate-600 mb-1">Length</label>
+<div class="flex rounded-md shadow-sm">
+<input type="number" inputmode="decimal" id="length" step="any" min="0.001" value="1000" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" aria-describedby="length-error">
+<select id="lengthUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="m" selected>m</option><option value="ft">ft</option><option value="km">km</option></select>
+</div>
+<p id="length-conv" class="text-[11px] text-slate-400 mt-1 h-4"></p>
+<p id="length-error" class="text-red-500 text-xs hidden" role="alert"></p>
+</div>
+<div>
+<label for="width" class="block text-xs font-semibold text-slate-600 mb-1">Width</label>
+<div class="flex rounded-md shadow-sm">
+<input type="number" inputmode="decimal" id="width" step="any" min="0.001" value="3.5" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" aria-describedby="width-error">
+<select id="widthUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="m" selected>m</option><option value="ft">ft</option><option value="km">km</option></select>
+</div>
+<p id="width-conv" class="text-[11px] text-slate-400 mt-1 h-4"></p>
+<p id="width-error" class="text-red-500 text-xs hidden" role="alert"></p>
+</div>
+<div>
+<label for="thickness" class="block text-xs font-semibold text-slate-600 mb-1">Compacted thickness</label>
+<div class="flex rounded-md shadow-sm">
+<input type="number" inputmode="decimal" id="thickness" step="any" min="0.1" value="50" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" aria-describedby="thickness-error">
+<select id="thicknessUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="mm" selected>mm</option><option value="cm">cm</option><option value="in">in</option></select>
+</div>
+<p id="thickness-conv" class="text-[11px] text-amber-600 font-medium mt-1 h-4"></p>
+<p id="thickness-error" class="text-red-500 text-xs hidden" role="alert"></p>
+</div>
+</div>
+</div>
 
-            <p class="text-sm mt-2">
-  <a href="#bitumen-calculation-formula" class="text-amber-700 underline hover:text-amber-800">
-    <em>Looking for the math? Click here to see the Bitumen Calculation Formula</em>
-  </a>
+<div>
+<h3 class="text-sm font-bold text-slate-700 mb-3">Mix properties</h3>
+<div class="mb-4">
+<label for="mixPreset" class="block text-xs font-semibold text-slate-600 mb-1">Mix preset <span class="font-normal text-slate-400">(typical starting values)</span></label>
+<select id="mixPreset" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-white focus:outline-none focus:border-amber-500">
+<option value="">Custom (enter your own)</option>
+<option value="hma">Dense graded HMA – 2,350 kg/m³, 5.5%</option>
+<option value="dbm">DBM – 2,350 kg/m³, 4.5%</option>
+<option value="bc">BC / SDBC – 2,350 kg/m³, 5.4%</option>
+<option value="sma">Stone Mastic Asphalt – 2,400 kg/m³, 6.5%</option>
+<option value="ogfc">Open Graded Friction Course – 2,100 kg/m³, 5.0%</option>
+<option value="porous">Porous asphalt – 2,100 kg/m³, 6.0%</option>
+<option value="pmb">Polymer modified – 2,350 kg/m³, 6.0%</option>
+</select>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div>
+<label for="bitumenPercent" class="block text-xs font-semibold text-slate-600 mb-1">Bitumen content</label>
+<div class="flex rounded-md shadow-sm">
+<input type="number" inputmode="decimal" id="bitumenPercent" step="any" min="0.1" max="100" value="5.5" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" aria-describedby="bitumen-error">
+<span class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-3 py-2 text-sm text-slate-500 font-semibold">%</span>
+</div>
+<p id="bitumen-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
+</div>
+<div>
+<label for="density" class="block text-xs font-semibold text-slate-600 mb-1">Mix density</label>
+<div class="flex rounded-md shadow-sm">
+<input type="number" inputmode="decimal" id="density" step="any" min="100" value="2350" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" aria-describedby="density-error">
+<select id="densityUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="kg" selected>kg/m³</option><option value="lb">lb/ft³</option></select>
+</div>
+<p id="density-conv" class="text-[11px] text-slate-400 mt-1 h-4"></p>
+<p id="density-error" class="text-red-500 text-xs hidden" role="alert"></p>
+</div>
+</div>
+</div>
+
+<details class="border border-slate-200 rounded-lg p-4 bg-slate-50">
+<summary class="text-sm font-bold text-slate-700 cursor-pointer">Advanced options <span class="text-xs text-slate-400 font-normal">(wastage, loose volume, litres, currency)</span></summary>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+<div><label for="wastage" class="block text-xs font-semibold text-slate-600 mb-1">Wastage allowance (%)</label>
+<input type="number" inputmode="decimal" id="wastage" step="any" min="0" max="50" value="0" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm"><p class="text-[11px] text-slate-400 mt-1">Typical 2–5%. Affects order quantity only.</p></div>
+<div><label for="compaction" class="block text-xs font-semibold text-slate-600 mb-1">Compaction factor (loose ÷ compacted)</label>
+<input type="number" inputmode="decimal" id="compaction" step="any" min="1" max="2" value="1" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm"><p class="text-[11px] text-slate-400 mt-1">Commonly 1.15–1.25. Leave at 1 to skip.</p></div>
+<div><label for="binderDensity" class="block text-xs font-semibold text-slate-600 mb-1">Binder density (kg/L)</label>
+<input type="number" inputmode="decimal" id="binderDensity" step="any" min="0.9" max="1.2" value="1.03" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm"><p class="text-[11px] text-slate-400 mt-1">Converts bitumen weight to litres and drums.</p></div>
+<div><label for="currency" class="block text-xs font-semibold text-slate-600 mb-1">Currency symbol</label>
+<select id="currency" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-white"><option value="$">$ USD</option><option value="€">€ EUR</option><option value="£">£ GBP</option><option value="₹">₹ INR</option><option value="AED ">AED</option><option value="A$">A$ AUD</option><option value="C$">C$ CAD</option></select></div>
+</div>
+</details>
+
+<div class="w-full md:w-1/2">
+<label for="pricePerTonne" class="block text-xs font-semibold text-slate-600 mb-1">Asphalt mix price per tonne <span class="font-normal text-slate-400">(optional)</span></label>
+<div class="flex rounded-md shadow-sm">
+<span class="currSym bg-slate-100 border border-r-0 border-slate-300 rounded-l-md px-3 py-2 text-sm text-slate-500 font-semibold">$</span>
+<input type="number" inputmode="decimal" id="pricePerTonne" step="any" min="0" class="w-full border border-slate-300 rounded-r-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="0.00">
+</div>
+</div>
+
+<div class="flex gap-4">
+<button type="submit" id="calcBtn" class="flex-1 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3 px-6 rounded-lg cursor-pointer disabled:opacity-50">Calculate</button>
+<button type="button" onclick="resetForm()" class="bg-slate-100 hover:bg-slate-200 text-slate-600 font-medium py-3 px-6 rounded-lg cursor-pointer">Reset</button>
+</div>
+</form>
+</div>
+
+<div class="lg:col-span-5 bg-slate-900 text-white rounded-xl p-4 sm:p-6 shadow-md flex flex-col justify-between min-w-0 scroll-mt-20" id="results" aria-live="polite" aria-atomic="true">
+<div>
+<h2 class="text-xl font-bold border-b border-slate-800 pb-3">Results</h2>
+<div id="resultsPlaceholder" class="text-center py-14 px-4"><p class="text-slate-400 text-sm max-w-xs mx-auto">Enter valid project details to see total mix, bitumen, aggregate and cost.</p></div>
+<div id="resultsContent" class="hidden space-y-5 pt-4">
+<div><span class="text-xs text-slate-400 font-medium block">Total volume</span><div class="text-xl font-semibold text-amber-400"><span id="resVolume">0.00</span> m³</div></div>
+<hr class="border-slate-800">
+<div class="grid grid-cols-2 gap-4">
+<div><span class="text-xs text-slate-400 font-medium block">Total mix weight</span><div class="text-xl sm:text-2xl font-bold break-words"><span id="resTotalMix">0.00</span> <span class="text-xs text-slate-400">tonnes</span></div></div>
+<div><span class="text-xs text-slate-400 font-medium block">Bitumen quantity</span><div class="text-xl sm:text-2xl font-bold text-amber-500 break-words"><span id="resBitumen">0.00</span> <span class="text-xs text-slate-400">tonnes</span></div></div>
+</div>
+<hr class="border-slate-800">
+<div><span class="text-xs text-slate-400 font-medium block">Aggregate weight</span><div class="text-lg font-semibold text-slate-200"><span id="resAggregate">0.00</span> tonnes</div></div>
+<div id="resCostWrapper" class="hidden bg-slate-950 p-4 border-l-4 border-emerald-500 rounded-r-md">
+<span class="text-xs text-emerald-400 font-medium block">Estimated total cost</span>
+<div class="text-3xl font-black"><span class="currSym">$</span><span id="resCost">0.00</span></div>
+</div>
+<div id="advResults" class="bg-slate-950 rounded-lg p-4 border border-slate-800">
+<h3 class="text-xs text-amber-400 font-bold mb-3">Ordering details</h3>
+<dl class="grid grid-cols-2 gap-x-4 gap-y-2 text-xs text-slate-300">
+<dt>Bitumen to order</dt><dd id="advOrderBitumen" class="text-right text-white font-semibold">–</dd>
+<dt>Mix to order</dt><dd id="advOrderMix" class="text-right text-white">–</dd>
+<dt>Loose volume</dt><dd id="advLoose" class="text-right text-white">–</dd>
+<dt>Bitumen volume</dt><dd id="advLitres" class="text-right text-white">–</dd>
+<dt>Drums needed</dt><dd id="advDrums" class="text-right text-white">–</dd>
+<dt>Bitumen per m²</dt><dd id="advKgM2" class="text-right text-white">–</dd>
+<dt>Bitumen (US short tons)</dt><dd id="advShortTons" class="text-right text-white">–</dd>
+</dl>
+</div>
+<div id="calcBreakdown" class="hidden bg-slate-950 rounded-lg p-4 border border-slate-800">
+<h3 class="text-xs text-amber-400 font-bold mb-3">Calculation breakdown</h3>
+<div class="space-y-2 text-xs font-mono text-slate-300 overflow-x-auto" id="breakdownInner"></div>
+</div>
+<div class="flex gap-2">
+<button type="button" onclick="printResults()" class="flex-1 bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold py-3 px-4 rounded-lg cursor-pointer">Print</button>
+<button type="button" onclick="copyResults()" class="flex-1 bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold py-3 px-4 rounded-lg cursor-pointer">Copy results</button>
+</div>
+</div>
+</div>
+<p class="text-[11px] text-slate-500 pt-4 border-t border-slate-800 mt-6">Values are theoretical estimates. Verify with a qualified engineer before procurement.</p>
+</div>
+</div>
+
+<section id="formula" class="mb-14 max-w-4xl scroll-mt-20">
+<h2 class="text-2xl font-bold text-slate-900 mb-3">How to calculate bitumen quantity</h2>
+<p class="text-sm text-slate-600 mb-4">Work out the layer volume, convert it to mix weight with the compacted density, take the bitumen share, then subtract it from the mix to get aggregate.</p>
+<div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm space-y-2 text-sm font-mono text-slate-700">
+<p>1. Volume = Length × Width × Thickness</p>
+<p>2. Mix weight = Volume × Mix density</p>
+<p>3. Bitumen = Mix weight × Bitumen % ÷ 100</p>
+<p>4. Aggregate = Mix weight − Bitumen</p>
+</div>
+<h3 class="text-lg font-bold text-slate-900 mt-6 mb-2">Worked example: 1 km × 3.5 m × 50 mm at 5.5%</h3>
+<ul class="text-sm text-slate-600 space-y-1 list-disc list-inside">
+<li>Volume: 1,000 × 3.5 × 0.05 = 175 m³</li>
+<li>Mix: 175 × 2,350 = 411,250 kg = 411.25 tonnes</li>
+<li>Bitumen: 411.25 × 5.5% = 22.62 tonnes (about 21,960 L at 1.03 kg/L)</li>
+<li>Aggregate: 411.25 − 22.62 = 388.63 tonnes</li>
+</ul>
+</section>
+
+<section class="mb-14 grid grid-cols-1 lg:grid-cols-2 gap-8">
+<div class="bg-white border border-slate-200 rounded-xl p-4 sm:p-6 shadow-sm">
+<h2 class="text-xl font-bold text-slate-900 mb-2">How much bitumen is in asphalt?</h2>
+<p class="text-sm text-slate-600 mb-4">Most mixes contain about 4.5–7% bitumen by weight. Use the approved job mix formula when you have it.</p>
+<div class="flex h-6 rounded overflow-hidden text-[11px] font-bold mb-2" role="img" aria-label="5.5% bitumen, 94.5% aggregate">
+<div class="bg-amber-500 text-slate-900 flex items-center justify-center" style="width:12%">5.5%</div>
+<div class="bg-slate-700 text-white flex items-center justify-center flex-1">Aggregate 94.5%</div>
+</div>
+<p class="text-xs text-slate-500 mb-4">Bar not to scale at the bitumen end, for legibility.</p>
+<div class="grid grid-cols-3 sm:grid-cols-5 gap-2 text-center text-xs">
+<div class="bg-slate-50 rounded p-2 border"><b>4.5%</b><br>45 kg</div>
+<div class="bg-slate-50 rounded p-2 border"><b>5.0%</b><br>50 kg</div>
+<div class="bg-amber-50 rounded p-2 border border-amber-200"><b>5.5%</b><br>55 kg</div>
+<div class="bg-slate-50 rounded p-2 border"><b>6.0%</b><br>60 kg</div>
+<div class="bg-slate-50 rounded p-2 border"><b>6.5%</b><br>65 kg</div>
+</div>
+<p class="text-xs text-slate-500 mt-2">Bitumen per tonne of asphalt.</p>
+</div>
+<div class="bg-white border border-slate-200 rounded-xl p-4 sm:p-6 shadow-sm overflow-x-auto">
+<h2 class="text-xl font-bold text-slate-900 mb-3">Typical bitumen content by mix</h2>
+<table class="w-full text-left text-sm">
+<thead><tr class="bg-slate-100 text-slate-700"><th class="p-2">Mix type</th><th class="p-2">Bitumen %</th><th class="p-2">Use</th></tr></thead>
+<tbody class="divide-y divide-slate-100 text-slate-600">
+<tr><td class="p-2 font-medium text-slate-800">Dense graded HMA</td><td class="p-2 font-mono">5.0–6.0</td><td class="p-2">General paving</td></tr>
+<tr><td class="p-2 font-medium text-slate-800">Stone Mastic Asphalt</td><td class="p-2 font-mono">6.0–7.0</td><td class="p-2">High-traffic roads</td></tr>
+<tr><td class="p-2 font-medium text-slate-800">Open graded friction</td><td class="p-2 font-mono">4.5–5.5</td><td class="p-2">Drainage layer</td></tr>
+<tr><td class="p-2 font-medium text-slate-800">Porous asphalt</td><td class="p-2 font-mono">5.5–6.5</td><td class="p-2">Permeable pavements</td></tr>
+<tr><td class="p-2 font-medium text-slate-800">Polymer modified</td><td class="p-2 font-mono">5.5–7.0</td><td class="p-2">Heavy duty, airports</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="mb-14 max-w-4xl">
+<h2 class="text-2xl font-bold text-slate-900 mb-2">Bitumen required per kilometre (3.5 m wide, 2,350 kg/m³)</h2>
+<div class="overflow-x-auto border border-slate-200 rounded-xl bg-white shadow-sm">
+<table class="w-full text-left text-sm">
+<thead><tr class="bg-slate-100 text-slate-700"><th class="p-3">Thickness</th><th class="p-3">Bitumen %</th><th class="p-3">Mix (t)</th><th class="p-3">Bitumen (t)</th></tr></thead>
+<tbody class="divide-y divide-slate-100 text-slate-600 font-mono">
+<tr><td class="p-3">40 mm</td><td class="p-3">4.5</td><td class="p-3">329.0</td><td class="p-3 text-amber-600 font-semibold">14.8</td></tr>
+<tr><td class="p-3">40 mm</td><td class="p-3">5.5</td><td class="p-3">329.0</td><td class="p-3 text-amber-600 font-semibold">18.1</td></tr>
+<tr><td class="p-3">50 mm</td><td class="p-3">5.0</td><td class="p-3">411.3</td><td class="p-3 text-amber-600 font-semibold">20.6</td></tr>
+<tr class="bg-amber-50"><td class="p-3">50 mm</td><td class="p-3">5.5</td><td class="p-3">411.3</td><td class="p-3 text-amber-700 font-bold">22.6</td></tr>
+<tr><td class="p-3">50 mm</td><td class="p-3">6.0</td><td class="p-3">411.3</td><td class="p-3 text-amber-600 font-semibold">24.7</td></tr>
+<tr><td class="p-3">60 mm</td><td class="p-3">5.5</td><td class="p-3">493.5</td><td class="p-3 text-amber-600 font-semibold">27.1</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="mb-14 max-w-4xl">
+<h2 class="text-2xl font-bold text-slate-900 mb-2">Asphalt &amp; bitumen density quick reference</h2>
+<p class="text-sm text-slate-600 mb-4">Typical compacted densities for tonnage estimates. Use the density on your mix design or plant ticket when you have it.</p>
+<div class="overflow-x-auto border border-slate-200 rounded-xl bg-white shadow-sm">
+<table class="w-full text-left text-sm">
+<thead><tr class="bg-slate-100 text-slate-700"><th class="p-3">Material</th><th class="p-3">kg/m³</th><th class="p-3">t/m³</th></tr></thead>
+<tbody class="divide-y divide-slate-100 text-slate-600">
+<tr><td class="p-3 font-medium text-slate-800">Dense graded hot mix asphalt</td><td class="p-3 font-mono">2,300–2,450</td><td class="p-3 font-mono">2.30–2.45</td></tr>
+<tr><td class="p-3 font-medium text-slate-800">Dense Bituminous Macadam (DBM)</td><td class="p-3 font-mono">2,300–2,400</td><td class="p-3 font-mono">2.30–2.40</td></tr>
+<tr><td class="p-3 font-medium text-slate-800">Bituminous Concrete (BC / SDBC)</td><td class="p-3 font-mono">2,300–2,400</td><td class="p-3 font-mono">2.30–2.40</td></tr>
+<tr><td class="p-3 font-medium text-slate-800">Stone Mastic Asphalt</td><td class="p-3 font-mono">2,300–2,450</td><td class="p-3 font-mono">2.30–2.45</td></tr>
+<tr><td class="p-3 font-medium text-slate-800">Open graded / porous asphalt</td><td class="p-3 font-mono">1,900–2,200</td><td class="p-3 font-mono">1.90–2.20</td></tr>
+<tr><td class="p-3 font-medium text-slate-800">Bitumen binder (pure)</td><td class="p-3 font-mono">1,010–1,040</td><td class="p-3 font-mono">1.01–1.04</td></tr>
+</tbody>
+</table>
+</div>
+<p class="text-sm text-slate-600 mt-3">One litre of bitumen weighs about 1.03 kg, so a 200 L drum holds roughly 206 kg. More detail in the <a href="/asphalt-density" target="_blank" rel="noopener" class="text-amber-700 underline">asphalt density guide</a> and <a href="/bitumen-density" target="_blank" rel="noopener" class="text-amber-700 underline">bitumen density guide</a>.</p>
+</section>
+
+<section class="mb-14 max-w-4xl bg-white border border-slate-200 rounded-xl p-4 sm:p-6 shadow-sm">
+<h2 class="text-2xl font-bold text-slate-900 mb-3">Mix density vs binder density</h2>
+<p class="text-sm text-slate-600 leading-relaxed mb-4">Mix density (about 2,300–2,450 kg/m³) is the weight of the finished layer. Binder density (about 1,030 kg/m³) is the weight of pure bitumen. Use mix density to turn volume into tonnes, and binder density only to turn bitumen weight into litres or drums.</p>
+<h3 class="text-lg font-bold text-slate-900 mb-2">Common mistakes</h3>
+<ul class="text-sm text-slate-600 space-y-1 list-disc list-inside">
+<li>Entering loose thickness instead of compacted thickness.</li>
+<li>Using the bitumen % of a different mix type.</li>
+<li>Confusing tonnes with US short tons (1 tonne = 1.10231 short tons).</li>
+<li>Treating tack coat as part of the mix. It is a separate rate in kg/m² or L/m², not a percentage.</li>
+<li>Ordering the exact net quantity with no wastage allowance.</li>
+</ul>
+</section>
+
+<section class="mb-14">
+<h2 class="text-2xl font-bold text-slate-900 mb-4">Related calculators &amp; guides</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+<a href="/asphalt-calculator" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Asphalt Calculator</b><span class="block text-xs text-slate-500 mt-1">Volume and tonnage.</span></a>
+<a href="/asphalt-cost-calculator" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Asphalt Cost</b><span class="block text-xs text-slate-500 mt-1">Material, labor and prep.</span></a>
+<a href="/tarmac-calculator" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Tarmac Calculator</b><span class="block text-xs text-slate-500 mt-1">Tarmac tonnage.</span></a>
+<a href="/asphalt-removal-calculator" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Asphalt Removal</b><span class="block text-xs text-slate-500 mt-1">Tonnes, trucks, haul cost.</span></a>
+<a href="/seal-coat-calculator" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Seal Coat</b><span class="block text-xs text-slate-500 mt-1">Surface treatment quantity.</span></a>
+<a href="/asphalt-density" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Asphalt Density</b><span class="block text-xs text-slate-500 mt-1">Converter and reference.</span></a>
+<a href="/bitumen-density" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Bitumen Density</b><span class="block text-xs text-slate-500 mt-1">Converter and reference.</span></a>
+<a href="/blog" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Blog</b><span class="block text-xs text-slate-500 mt-1">Guides on asphalt and bitumen.</span></a>
+</div>
+</section>
+
+<section class="max-w-4xl mb-14">
+<h2 class="text-2xl font-bold text-slate-900 mb-4">Frequently asked questions</h2>
+<div class="space-y-2">
+<div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-1"><span>What is a bitumen calculator?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-1" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4">It estimates how much bitumen binder an asphalt layer needs from its length, width, compacted thickness, mix density and bitumen content.</p></div></div>
+<div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-2"><span>What is the formula for bitumen calculation?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-2" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4"><strong>Bitumen (tonnes) = Area (m²) × Thickness (m) × Mix density (t/m³) × Bitumen content (%) ÷ 100.</strong> Use compacted thickness and the density and bitumen content from your mix design.</p></div></div>
+<div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-3"><span>How much bitumen is in 1 tonne of asphalt?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-3" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4">At 5.5% content, about 55 kg. Typical mixes range from 45 kg (4.5%) to 65 kg (6.5%).</p></div></div>
+<div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-4"><span>What is the density of asphalt?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-4" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4">Compacted asphalt is typically 2,300–2,450 kg/m³, depending on mix design, aggregate and compaction. Use the project's specified density when available.</p></div></div>
+<div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-5"><span>What is the difference between bitumen and asphalt?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-5" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4">Bitumen is the petroleum binder. Asphalt is the finished paving mixture of bitumen and mineral aggregate.</p></div></div>
+<div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-6"><span>What is the difference between bitumen content and application rate?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-6" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4">Content is the percentage of binder by weight in a mix. An application rate is the amount sprayed over an area, in kg/m² or L/m², such as for tack coat or prime coat. They are separate calculations.</p></div></div>
+</div>
+</section>
+
+<section class="mb-8 max-w-4xl border border-slate-200 bg-white rounded-xl p-4 sm:p-6 shadow-sm">
+<h2 class="text-lg font-bold text-slate-900 mb-2">About this calculator</h2>
+<p class="text-sm text-slate-600 leading-relaxed">Written and maintained by the BitumenCalculator.cloud Editorial Team, an independent resource for contractors, engineers and DIY users working with asphalt and bitumen. Formulas follow standard volume × density × binder-content estimation. Results are estimates; confirm quantities against your approved mix design. Last updated December 2026.</p>
+<p class="text-sm mt-3 space-x-4">
+<a href="/about" target="_blank" rel="noopener" class="text-amber-700 underline">About us</a>
+<a href="https://www.linkedin.com/in/nitish-web/" target="_blank" rel="noopener me" class="text-amber-700 underline">Author on LinkedIn</a>
+<a href="https://www.linkedin.com/in/bitumencalculator-cloud-47aa64422/" target="_blank" rel="noopener" class="text-amber-700 underline">Brand on LinkedIn</a>
+<a href="mailto:bitumencal@gmail.com" class="text-amber-700 underline">bitumencal@gmail.com</a>
 </p>
-        </div>
+</section>
+</main>
 
-<!-- CALCULATOR EXPLANATION -->
-<div class="mb-6 max-w-4xl">
-    <h2 class="text-xl font-bold text-slate-900 mb-2">What does the Bitumen Calculator calculate?</h2>
-    <p class="text-sm text-slate-600 leading-relaxed">
-        This calculator estimates the total asphalt mix volume and weight from your pavement dimensions and mix density, then calculates the bitumen and aggregate quantities from the specified bitumen content.
-    </p>
-    <p class="text-sm text-slate-700 mt-3 font-medium">
-       Bitumen formula for calculation: Length × Width × Thickness → Mix Volume → Mix Weight → Bitumen Quantity
-    </p>
+<footer class="bg-slate-900 pb-20 lg:pb-8 text-slate-400 text-xs py-8 border-t border-slate-800 mt-auto">
+<div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+<div>© <span id="currentYear">2026</span> Bitumen Calculator. For estimation purposes only.</div>
+<div class="flex gap-4 flex-wrap justify-center">
+<a href="/about" target="_blank" rel="noopener" class="hover:text-white">About Us</a>
+<a href="/contact" target="_blank" rel="noopener" class="hover:text-white">Contact Us</a>
+<a href="/terms" target="_blank" rel="noopener" class="hover:text-white">Terms of Service</a>
+<a href="/privacy" target="_blank" rel="noopener" class="hover:text-white">Privacy Policy</a>
+<a href="/disclaimer" target="_blank" rel="noopener" class="hover:text-white">Disclaimer</a>
 </div>
-        
-        <!-- CALCULATOR GRID -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
-
-            <!-- LEFT: INPUT FORM -->
-            <div class="lg:col-span-7 space-y-6">
-                <form id="calcForm" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-6" novalidate>
-                    <div>
-                        <h2 class="text-xl font-bold text-slate-900">Bitumen & Asphalt Quantity Calculator</h2>
-                        <p class="text-xs text-slate-500 mt-0.5">Enter your pavement dimensions and asphalt mix properties to calculate total mix, bitumen, aggregate, and estimated cost.</p>
-                    </div>
-                    <hr class="border-slate-100">
-
-                    <!-- Dimensions -->
-                    <div>
-                        <h3 class="text-sm font-bold text-slate-700 uppercase tracking-wider mb-4">Dimensions</h3>
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                            <div>
-                                <label for="length" class="block text-xs font-semibold text-slate-600 mb-1">Length</label>
-                                <div class="flex rounded-md shadow-sm">
-                                    <input type="number" id="length" step="any" min="0.001" value="1000" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="0.00" aria-describedby="length-error">
-                                    <select id="lengthUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
-                                        <option value="m" selected>m</option>
-                                        <option value="ft">ft</option>
-                                        <option value="km">km</option>
-                                    </select>
-                                </div>
-                                <p id="length-conv" class="text-[11px] text-slate-400 mt-1 h-4"></p>
-                                <p id="length-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
-                            </div>
-                            <div>
-                                <label for="width" class="block text-xs font-semibold text-slate-600 mb-1">Width</label>
-                                <div class="flex rounded-md shadow-sm">
-                                    <input type="number" id="width" step="any" min="0.001" value="3.5" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="0.00" aria-describedby="width-error">
-                                    <select id="widthUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
-                                        <option value="m" selected>m</option>
-                                        <option value="ft">ft</option>
-                                        <option value="km">km</option>
-                                    </select>
-                                </div>
-                                <p id="width-conv" class="text-[11px] text-slate-400 mt-1 h-4"></p>
-                                <p id="width-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
-                            </div>
-                            <div>
-                                <label for="thickness" class="block text-xs font-semibold text-slate-600 mb-1">Thickness</label>
-                                <div class="flex rounded-md shadow-sm">
-                                    <input type="number" id="thickness" step="any" min="0.1" value="50" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="0.00" aria-describedby="thickness-error">
-                                    <select id="thicknessUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
-                                        <option value="mm" selected>mm</option>
-                                        <option value="cm">cm</option>
-                                        <option value="in">in</option>
-                                    </select>
-                                </div>
-                                <p id="thickness-conv" class="text-[11px] text-amber-600 font-medium mt-1 h-4"></p>
-                                <p id="thickness-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Mix Properties -->
-                    <div>
-                        <h3 class="text-sm font-bold text-slate-700 uppercase tracking-wider mb-4">Mix Properties</h3>
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                            <div>
-                                <label for="bitumenPercent" class="block text-xs font-semibold text-slate-600 mb-1">Bitumen Content</label>
-                                <div class="flex rounded-md shadow-sm">
-                                    <input type="number" id="bitumenPercent" step="any" min="0.1" max="100" value="5.5" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="e.g. 5.5" aria-describedby="bitumen-error">
-                                    <span class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-3 py-2 text-sm text-slate-500 font-semibold">%</span>
-                                </div>
-                                <p id="bitumen-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
-                            </div>
-                            <div>
-                                <label for="density" class="block text-xs font-semibold text-slate-600 mb-1">Mix Density</label>
-                                <div class="flex rounded-md shadow-sm">
-                                    <input type="number" id="density" step="any" min="100" required value="2350" class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="2350" aria-describedby="density-error">
-                                    <select id="densityUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
-                                        <option value="kg" selected>kg/m³</option>
-                                        <option value="lb">lb/ft³</option>
-                                    </select>
-                                </div>
-                                <p id="density-conv" class="text-[11px] text-slate-400 mt-1 h-4"></p>
-                                <p id="density-error" class="text-red-500 text-xs mt-1 hidden" role="alert"></p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Cost -->
-                    <div>
-                        <h3 class="text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">Cost Estimation <span class="text-xs text-slate-400 font-normal">(Optional)</span></h3>
-                        <div class="w-full md:w-1/2">
-                            <label for="pricePerTonne" class="block text-xs font-semibold text-slate-600 mb-1">Price per Tonne</label>
-                            <div class="flex rounded-md shadow-sm">
-                                <span class="bg-slate-100 border border-r-0 border-slate-300 rounded-l-md px-3 py-2 text-sm text-slate-500 font-semibold">$</span>
-                                <input type="number" id="pricePerTonne" step="any" min="0" class="w-full border border-slate-300 rounded-r-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" placeholder="0.00">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Buttons -->
-                    <div class="flex gap-4 pt-2">
-                        <button type="submit" id="calcBtn" class="flex-1 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3 px-6 rounded-lg transition-colors cursor-pointer shadow-sm shadow-amber-500/20 disabled:opacity-50 disabled:cursor-not-allowed">Calculate</button>
-                        <button type="button" onclick="resetForm()" class="bg-slate-100 hover:bg-slate-200 text-slate-600 font-medium py-3 px-6 rounded-lg transition-colors cursor-pointer">Reset</button>
-                    </div>
-                </form>
-            </div>
-
-            <!-- RIGHT: RESULTS PANEL -->
-            <div class="lg:col-span-5 bg-slate-900 text-white rounded-xl p-6 shadow-md min-h-[500px] flex flex-col justify-between" aria-live="polite" aria-atomic="true">
-                <div>
-                    <h2 class="text-xl font-bold border-b border-slate-800 pb-3 flex items-center gap-2">
-                        <span aria-hidden="true">&#128202;</span> Results Panel
-                    </h2>
-
-                    <!-- Placeholder -->
-                    <div id="resultsPlaceholder" class="flex flex-col items-center justify-center text-center py-16 px-4">
-                        <div class="bg-slate-800 rounded-full p-4 mb-4">
-                            <svg class="w-8 h-8 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
-                        </div>
-<p class="text-slate-400 text-sm max-w-xs leading-relaxed">Enter valid project details to see total mix, bitumen, aggregate, and cost update instantly.</p>                    </div>
-
-                    <!-- Results Content -->
-                    <div id="resultsContent" class="hidden space-y-5 pt-4">
-
-                        <!-- Volume -->
-                        <div>
-                            <span class="text-xs uppercase tracking-wider text-slate-400 font-medium block">Total Volume</span>
-                            <div class="text-xl font-semibold mt-0.5 text-amber-400"><span id="resVolume">0.00</span> m³</div>
-                        </div>
-                        <hr class="border-slate-800">
-
-                        <!-- Weight Grid -->
-                        <div class="grid grid-cols-2 gap-4">
-                            <div>
-                                <span class="text-xs tracking-wider text-slate-400 font-medium block">Total Mix Weight</span>
-                                <div class="text-2xl font-bold text-white mt-0.5"><span id="resTotalMix">0.00</span> <span class="text-xs text-slate-400">tonnes</span></div>
-                            </div>
-                            <div>
-                                <span class="text-xs tracking-wider text-slate-400 font-medium block">Bitumen Quantity</span>
-                                <div class="text-2xl font-bold text-amber-500 mt-0.5"><span id="resBitumen">0.00</span> <span class="text-xs text-slate-400">tonnes</span></div>
-                            </div>
-                        </div>
-                        <hr class="border-slate-800">
-
-                        <!-- Aggregate -->
-                        <div>
-                            <span class="text-xs tracking-wider text-slate-400 font-medium block">Aggregate Weight</span>
-                            <div class="text-lg font-semibold text-slate-200 mt-0.5"><span id="resAggregate">0.00</span> tonnes</div>
-                        </div>
-
-                        <!-- Cost -->
-                        <div id="resCostWrapper" class="hidden bg-slate-950 p-4 border-l-4 border-emerald-500 rounded-r-md mt-4">
-                            <span class="text-xs tracking-wider text-emerald-400 font-medium block uppercase">Estimated Total Cost</span>
-                            <div class="text-3xl font-black text-white mt-0.5">$<span id="resCost">0.00</span></div>
-                        </div>
-
-                        <!-- Calculation Breakdown -->
-                        <div id="calcBreakdown" class="hidden bg-slate-950 rounded-lg p-4 border border-slate-800 mt-4">
-                            <h4 class="text-xs uppercase tracking-wider text-amber-400 font-bold mb-3">Calculation Breakdown</h4>
-                            <div class="space-y-2 text-xs font-mono text-slate-300" id="breakdownInner"></div>
-                        </div>
-
-                        <!-- Action Buttons -->
-                        <div class="pt-4 flex gap-2">
-                            <button onclick="printResults()" class="flex-1 bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold py-2 px-4 rounded-lg transition-colors cursor-pointer flex items-center justify-center gap-2">
-                                <span aria-hidden="true">&#128424;</span> Print
-                            </button>
-                        
-                        </div>
-                    </div>
-                </div>
-                <div class="text-[11px] text-slate-500 pt-4 border-t border-slate-800 text-center lg:text-left mt-6">Values are theoretical approximations. Always verify with a qualified engineer before procurement.</div>
-            </div>
-        </div>
-
-        <!-- HOW IT WORKS (Competitor-style) -->
-        <div class="mb-16">
-            <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">How to Calculate Bitumen Quantity</h2>
-            <p class="text-slate-600 text-sm mb-6 max-w-3xl">Calculate the required bitumen quantity in four steps: determine the asphalt layer volume, calculate the total asphalt mix weight using the mix density, calculate the bitumen from the specified binder content, and subtract the bitumen weight from the total mix to estimate aggregate quantity.</p>
-
-           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-
-    <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4">
-        <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">1</div>
-        <div>
-            <h3 class="font-bold text-sm text-slate-800">Calculate Asphalt Volume</h3>
-            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                Multiply the pavement length, width, and compacted thickness.
-            </p>
-            <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">
-                Volume = Length × Width × Thickness
-            </code>
-        </div>
-    </div>
-
-    <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4">
-        <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">2</div>
-        <div>
-            <h3 class="font-bold text-sm text-slate-800">Calculate Total Asphalt Mix Weight</h3>
-            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                Multiply the calculated volume by the compacted asphalt mix density.
-            </p>
-            <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">
-                Mix Weight = Volume × Mix Density
-            </code>
-        </div>
-    </div>
-
-    <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4">
-        <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">3</div>
-        <div>
-            <h3 class="font-bold text-sm text-slate-800">Calculate Bitumen Quantity</h3>
-            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                Apply the specified bitumen content percentage to the total asphalt mix weight.
-            </p>
-            <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">
-                Bitumen = Mix Weight × Bitumen Content ÷ 100
-            </code>
-        </div>
-    </div>
-
-    <div class="bg-white border border-slate-200 p-5 rounded-xl flex gap-4">
-        <div class="bg-amber-100 text-amber-800 font-bold h-8 w-8 rounded-full flex items-center justify-center shrink-0 text-sm">4</div>
-        <div>
-            <h3 class="font-bold text-sm text-slate-800">Calculate Aggregate Quantity</h3>
-            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                Subtract the calculated bitumen quantity from the total asphalt mix weight.
-            </p>
-            <code class="block bg-slate-100 rounded px-2 py-1 mt-2 text-[11px] text-slate-700 font-mono">
-                Aggregate = Mix Weight − Bitumen
-            </code>
-        </div>
-    </div>
-
 </div>
-        </div>
-
-        <!-- BITUMEN FORMULA SECTION (Competitor-style) -->
-    <div id="bitumen-calculation-formula" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm scroll-mt-6">
-
-            <!-- Bitumen Formula -->
-            <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
-                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2"> Bitumen Calculation Formula</h2>
-                <p class="text-xs text-slate-500 mb-4">Use these formulas to calculate asphalt mix weight, bitumen quantity, and aggregate quantity.</p>
-
-                <div class="space-y-4">
-                    <div class="bg-slate-50 rounded-lg p-4 border border-slate-100">
-                        <h4 class="font-bold text-sm text-slate-800 mb-2">Bitumen Weight Formula</h4>
-                        <code class="block bg-white border border-slate-200 rounded px-3 py-2 text-sm text-slate-700 font-mono text-center">W<sub>b</sub> = W<sub>total</sub> × (B% ÷ 100)</code>
-                        <ul class="text-xs text-slate-600 mt-2 space-y-1 list-disc list-inside">
-                            <li>W<sub>b</sub> = Weight of bitumen (kg or tonnes)</li>
-                            <li>W<sub>total</sub> = Total asphalt mix weight</li>
-                            <li>B% = Bitumen content percentage</li>
-                        </ul>
-                    </div>
-                    <div class="bg-slate-50 rounded-lg p-4 border border-slate-100">
-                        <h4 class="font-bold text-sm text-slate-800 mb-2">Total Mix Weight Formula</h4>
-                        <code class="block bg-white border border-slate-200 rounded px-3 py-2 text-sm text-slate-700 font-mono text-center">W<sub>total</sub> = V × ρ</code>
-                        <ul class="text-xs text-slate-600 mt-2 space-y-1 list-disc list-inside">
-                            <li>W<sub>total</sub> = Total weight (kg)</li>
-                            <li>V = Volume (m³)</li>
-                           <li>ρ = Compacted asphalt mix density (kg/m³), based on the project mix design</li>
-                        </ul>
-                    </div>
-                    <div class="bg-slate-50 rounded-lg p-4 border border-slate-100">
-                        <h4 class="font-bold text-sm text-slate-800 mb-2">Complete Calculation Chain</h4>
-                        <div class="flex items-center justify-center gap-2 text-xs font-mono text-slate-600 flex-wrap">
-                            <span class="bg-white border border-slate-200 rounded px-2 py-1">L × W × T</span>
-                            <span class="text-amber-500">→</span>
-                            <span class="bg-white border border-slate-200 rounded px-2 py-1">Volume (m³)</span>
-                            <span class="text-amber-500">→</span>
-                            <span class="bg-white border border-slate-200 rounded px-2 py-1">× Density</span>
-                            <span class="text-amber-500">→</span>
-                            <span class="bg-white border border-slate-200 rounded px-2 py-1">Total Weight</span>
-                            <span class="text-amber-500">→</span>
-                            <span class="bg-white border border-slate-200 rounded px-2 py-1">× B%</span>
-                            <span class="text-amber-500">→</span>
-                            <span class="bg-amber-100 border border-amber-200 rounded px-2 py-1 text-amber-800 font-bold">Bitumen Qty</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            
-
-            <!-- Bitumen Quantity Calculation -->
-            <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
-                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2"> Bitumen Calculation Example</h2>
-                <p class="text-xs text-slate-500 mb-4">    Example calculation for a 1 km × 3.5 m pavement section</p>
-
-<div class="space-y-3 text-sm text-slate-600">
-
-    <div class="bg-slate-50 rounded-lg p-3 border border-slate-100">
-        <strong class="text-slate-800">Input values</strong>
-        <ul class="mt-2 space-y-1 text-xs">
-            <li>Length: 1,000 m</li>
-            <li>Width: 3.5 m</li>
-            <li>Thickness: 50 mm (0.05 m)</li>
-            <li>Mix density: 2,350 kg/m³</li>
-            <li>Bitumen content: 5.5%</li>
-        </ul>
-    </div>
-
-    <div>
-        <strong class="text-slate-800">1. Asphalt volume</strong>
-        <code class="block bg-slate-100 rounded px-3 py-2 mt-1 text-xs font-mono">
-            1,000 × 3.5 × 0.05 = 175 m³
-        </code>
-    </div>
-
-    <div>
-        <strong class="text-slate-800">2. Total asphalt mix</strong>
-        <code class="block bg-slate-100 rounded px-3 py-2 mt-1 text-xs font-mono">
-            175 × 2,350 = 411,250 kg = 411.25 tonnes
-        </code>
-    </div>
-
-    <div>
-        <strong class="text-slate-800">3. Bitumen quantity</strong>
-        <code class="block bg-slate-100 rounded px-3 py-2 mt-1 text-xs font-mono">
-            411.25 × 5.5% = 22.62 tonnes
-        </code>
-    </div>
-
-    <div>
-        <strong class="text-slate-800">4. Aggregate quantity</strong>
-        <code class="block bg-slate-100 rounded px-3 py-2 mt-1 text-xs font-mono">
-            411.25 − 22.62 = 388.63 tonnes
-        </code>
-    </div>
-
-</div>
-
-                
-            </div>
-        </div>
-
-        <!-- BITUMEN CONTENT & COMPOSITION -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
-
-            <!-- How Much Bitumen in Asphalt -->
-            <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
-                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2"> How Much Bitumen Is in Asphalt? </h2>
-                <p class="text-xs text-slate-500 mb-4">Understanding bitumen proportions in asphalt mixes</p>
-
-                <p class="text-sm text-slate-600 mb-4">Many asphalt mixes contain roughly <span class="text-amber-600 font-bold">4.5%–7%</span> bitumen by total mix weight, but the required binder content varies by mix design and project specification. Always use the approved job mix formula or laboratory-design value when available.
- </p>
-
-                <!-- Visual Composition -->
-                <div class="flex items-center gap-4 mb-4">
-                    <div class="relative w-24 h-24 shrink-0">
-                        <svg viewBox="0 0 100 100" class="w-full h-full">
-                            <circle cx="50" cy="50" r="45" fill="#f59e0b" />
-                            <path d="M50,50 L50,5 A45,45 0 0,1 95,50 Z" fill="#334155" />
-                            <text x="35" y="55" font-size="10" fill="white" font-weight="bold" text-anchor="middle">5.5%</text>
-                            <text x="72" y="40" font-size="8" fill="white" font-weight="bold" text-anchor="middle">94.5%</text>
-                        </svg>
-                    </div>
-                    <div class="text-sm">
-                        <div class="flex items-center gap-2 mb-1">
-                            <span class="w-3 h-3 rounded-full bg-amber-500"></span>
-                            <span class="text-slate-700">Bitumen (~5.5%)</span>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <span class="w-3 h-3 rounded-full bg-slate-700"></span>
-                            <span class="text-slate-700">Aggregates (~94.5%)</span>
-                        </div>
-                    </div>
-                </div>
-
-                <h4 class="font-bold text-sm text-slate-800 mb-2">Quick Facts</h4>
-                <ul class="text-sm text-slate-600 space-y-1">
-                    <li class="flex items-start gap-2"><span class="text-emerald-500 mt-0.5">&#10003;</span> 1 tonne of asphalt contains ~55 kg of bitumen (at 5.5%)</li>
-                    <li class="flex items-start gap-2"><span class="text-emerald-500 mt-0.5">&#10003;</span> Optimal content determined by Marshall or Superpave testing</li>
-                </ul>
-            </div>
-
-            <!-- Bitumen per Tonne Reference -->
-            <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
-                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2"> Typical Bitumen Content by Asphalt Mix</h2>
-                <p class="text-xs text-slate-500 mb-4">    General reference ranges for asphalt mixes. Actual binder content should come from the approved mix design and project specification.</p>
-
-                <div class="overflow-x-auto">
-                    <table class="w-full text-left border-collapse text-sm">
-                        <thead>
-                            <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
-                                <th class="p-3">Mix Type</th>
-                                <th class="p-3">Bitumen %</th>
-                                <th class="p-3">Typical Use</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-slate-100 text-slate-600">
-                            <tr><td class="p-3 font-medium text-slate-800">Dense Graded HMA</td><td class="p-3 font-mono">5.0 – 6.0%</td><td class="p-3">General paving</td></tr>
-                            <tr><td class="p-3 font-medium text-slate-800">Stone Mastic Asphalt (SMA)</td><td class="p-3 font-mono">6.0 – 7.0%</td><td class="p-3">High-traffic roads</td></tr>
-                            <tr><td class="p-3 font-medium text-slate-800">Open Graded Friction Course</td><td class="p-3 font-mono">4.5 – 5.5%</td><td class="p-3">Highway drainage layer</td></tr>
-                            <tr><td class="p-3 font-medium text-slate-800">Porous Asphalt</td><td class="p-3 font-mono">5.5 – 6.5%</td><td class="p-3">Permeable pavements</td></tr>
-                            <tr><td class="p-3 font-medium text-slate-800">Polymer Modified</td><td class="p-3 font-mono">5.5 – 7.0%</td><td class="p-3">Heavy duty / airports</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <h4 class="font-bold text-sm text-slate-800 mt-4 mb-2">Bitumen per Tonne of Asphalt</h4>
-                <p class="text-xs text-slate-600 mb-3">
-    The amount of bitumen in one tonne of asphalt depends directly on the specified bitumen content.
-</p>
-                <div class="grid grid-cols-5 gap-2 text-center text-xs">
-                    <div class="bg-slate-50 rounded p-2 border border-slate-200">
-                        <div class="font-bold text-slate-800">4.5%</div>
-                        <div class="text-slate-500">45 kg</div>
-                    </div>
-                    <div class="bg-slate-50 rounded p-2 border border-slate-200">
-                        <div class="font-bold text-slate-800">5.0%</div>
-                        <div class="text-slate-500">50 kg</div>
-                    </div>
-                    <div class="bg-amber-50 rounded p-2 border border-amber-200">
-                        <div class="font-bold text-amber-700">5.5%</div>
-                        <div class="text-amber-600 font-semibold">55 kg</div>
-                    </div>
-                    <div class="bg-slate-50 rounded p-2 border border-slate-200">
-                        <div class="font-bold text-slate-800">6.0%</div>
-                        <div class="text-slate-500">60 kg</div>
-                    </div>
-                    <div class="bg-slate-50 rounded p-2 border border-slate-200">
-                        <div class="font-bold text-slate-800">6.5%</div>
-                        <div class="text-slate-500">65 kg</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- REFERENCE TABLE -->
-        <div class="mb-16">
-            <h2 class="text-2xl font-bold text-slate-900 mb-4 flex items-center gap-2"> Bitumen Required Per Kilometer of Road </h2>
-            <p class="text-sm text-slate-600 mb-4">    The amount of bitumen required per kilometer depends on road width, asphalt layer thickness, mix density, and bitumen content. The examples below assume a 3.5 m road width and 2,350 kg/m³ mix density.</p>
-
-            <div class="overflow-x-auto border border-slate-200 rounded-xl bg-white shadow-sm">
-                <table class="w-full text-left border-collapse text-sm">
-                    <thead>
-                        <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
-                            <th class="p-3">Length × Width × Thickness</th>
-                            <th class="p-3">Bitumen Content</th>
-                            <th class="p-3">Total Mix (tonnes)</th>
-                            <th class="p-3">Bitumen Required (tonnes)</th>
-                        </tr>
-                    </thead>
-                    <tbody class="divide-y divide-slate-100 text-slate-600">
-                        <tr><td class="p-3 font-mono text-slate-800">1 km × 3.5 m × 40 mm</td><td class="p-3 font-mono">4.5%</td><td class="p-3 font-mono">329.0</td><td class="p-3 font-mono text-amber-600 font-semibold">14.8</td></tr>
-                        <tr><td class="p-3 font-mono text-slate-800">1 km × 3.5 m × 40 mm</td><td class="p-3 font-mono">5.0%</td><td class="p-3 font-mono">329.0</td><td class="p-3 font-mono text-amber-600 font-semibold">16.5</td></tr>
-                        <tr><td class="p-3 font-mono text-slate-800">1 km × 3.5 m × 40 mm</td><td class="p-3 font-mono">5.5%</td><td class="p-3 font-mono">329.0</td><td class="p-3 font-mono text-amber-600 font-semibold">18.1</td></tr>
-                        <tr><td class="p-3 font-mono text-slate-800">1 km × 3.5 m × 50 mm</td><td class="p-3 font-mono">5.0%</td><td class="p-3 font-mono">411.3</td><td class="p-3 font-mono text-amber-600 font-semibold">20.6</td></tr>
-                        <tr class="bg-amber-50"><td class="p-3 font-mono text-slate-800">1 km × 3.5 m × 50 mm</td><td class="p-3 font-mono text-amber-700 font-bold">5.5%</td><td class="p-3 font-mono text-amber-700 font-bold">411.3</td><td class="p-3 font-mono text-amber-700 font-bold">22.6</td></tr>
-                        <tr><td class="p-3 font-mono text-slate-800">1 km × 3.5 m × 50 mm</td><td class="p-3 font-mono">6.0%</td><td class="p-3 font-mono">411.3</td><td class="p-3 font-mono text-amber-600 font-semibold">24.7</td></tr>
-                        <tr><td class="p-3 font-mono text-slate-800">1 km × 3.5 m × 60 mm</td><td class="p-3 font-mono">5.0%</td><td class="p-3 font-mono">493.5</td><td class="p-3 font-mono text-amber-600 font-semibold">24.7</td></tr>
-                        <tr><td class="p-3 font-mono text-slate-800">1 km × 3.5 m × 60 mm</td><td class="p-3 font-mono">5.5%</td><td class="p-3 font-mono">493.5</td><td class="p-3 font-mono text-amber-600 font-semibold">27.1</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-
-        <!-- BITUMEN CONTENT VS APPLICATION RATE -->
-<div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm mb-16 max-w-4xl">
-    <h2 class="text-2xl font-bold text-slate-900 mb-4">
-        Bitumen Content vs Bitumen Application Rate
-    </h2>
-
-    <p class="text-sm text-slate-600 leading-relaxed mb-4">
-        Bitumen content is the percentage of binder by weight in an asphalt mix. For example, 5.5% bitumen content means approximately 55 kg of bitumen per tonne of total asphalt mix.
-    </p>
-
-    <p class="text-sm text-slate-600 leading-relaxed mb-4">
-        Bitumen application rate, such as for tack coat, prime coat, or surface treatment, is normally expressed as an application quantity over an area, such as kg/m² or L/m². It is a different calculation from asphalt-mix bitumen content.
-    </p>
-
-    <p class="text-sm text-slate-600 leading-relaxed">
-        Use the appropriate calculator for the type of pavement work being estimated.
-    </p>
-</div>
-
-        <!-- RELATED CALCULATORS -->
-<div class="mb-16">
-    <h2 class="text-2xl font-bold text-slate-900 mb-4">Related Calculators & Guides</h2>
-
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-
-        <a href="/asphalt-calculator" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400 transition-colors">
-            <h3 class="font-bold text-sm text-slate-800">Asphalt Calculator</h3>
-            <p class="text-xs text-slate-500 mt-1">
-                Calculate asphalt volume and tonnage for pavement projects.
-            </p>
-        </a>
-
-        <a href="/asphalt-cost-calculator" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400 transition-colors">
-            <h3 class="font-bold text-sm text-slate-800">Asphalt Cost Calculator</h3>
-            <p class="text-xs text-slate-500 mt-1">
-                Estimate asphalt material costs from quantity and price.
-            </p>
-        </a>
-
-        <a href="/asphalt-density" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400 transition-colors">
-            <h3 class="font-bold text-sm text-slate-800">Asphalt Density</h3>
-            <p class="text-xs text-slate-500 mt-1">
-                Learn about asphalt mix density and how it affects tonnage.
-            </p>
-        </a>
-
-        <a href="/bitumen-density" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400 transition-colors">
-            <h3 class="font-bold text-sm text-slate-800">Bitumen Density</h3>
-            <p class="text-xs text-slate-500 mt-1">
-                Reference bitumen density and unit-weight information.
-            </p>
-        </a>
-
-        <a href="/seal-coat-calculator" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400 transition-colors">
-            <h3 class="font-bold text-sm text-slate-800">Seal Coat Calculator</h3>
-            <p class="text-xs text-slate-500 mt-1">
-                Estimate quantities for surface treatment applications.
-            </p>
-        </a>
-
-    </div>
-</div>
-
-        <!-- FAQ SECTION -->
-        <div class="max-w-4xl mb-16">
-            <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">Frequently Asked Questions</h2>
-            <div class="space-y-2">
-                <div class="border border-slate-200 bg-white rounded-lg">
-                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-1">
-                        <span>What is a bitumen calculator?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
-                    </button>
-                    <div id="faq-1" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">Bitumen calculation is the process of estimating how much bitumen (binder) is required for a pavement or asphalt layer based on the mix design, pavement area, thickness, and specified bitumen content. In practice, you first determine the volume of the layer (length × width × thickness), then multiply by the mix density and the percentage of bitumen in that mix to get the required quantity of bitumen.</p></div>
-                </div>
-                <div class="border border-slate-200 bg-white rounded-lg">
-                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-2">
-                        <span>What is the formula for bitumen calculation?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
-                    </button>
-                    <div id="faq-2" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">A common calculation for an asphalt layer is:
-    <strong>
-        Bitumen (tonnes) = Area (m²) × Thickness (mm) ÷ 1000 × Mix Density (t/m³) × Bitumen Content (%) ÷ 100
-    </strong>.
-    Here, Area = length × width. Use the compacted layer thickness, project-specific mix density, and approved bitumen content when available.</p></div>
-                </div>
-                <div class="border border-slate-200 bg-white rounded-lg">
-                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-3">
-                        <span>How much bitumen is in 1 tonne of asphalt?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
-                    </button>
-                    <div id="faq-3" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">At 5.5% bitumen content, 1 tonne of asphalt contains approximately 55 kg of bitumen. The exact amount depends on the mix design, typically ranging from 45 kg (4.5%) to 65 kg (6.5%). Higher bitumen percentages provide more durability but increase cost, while lower percentages may lead to cracking and faster wear.</p></div>
-                </div>
-
-                
-                <div class="border border-slate-200 bg-white rounded-lg">
-                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-4">
-                        <span>How do you calculate asphalt tonnage?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
-                    </button>
-                    <div id="faq-4" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4"> Asphalt tonnage can be estimated by multiplying the pavement volume by the compacted asphalt mix density:
-    <strong>Mix Weight (tonnes) = Length × Width × Thickness × Density ÷ 1,000</strong>
-    when length and width are in metres, thickness is in metres, and density is in kg/m³. </p></div>
-                </div>
-
-                 <div class="border border-slate-200 bg-white rounded-lg">
-                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-5">
-                        <span>What is the density of asphalt?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
-                    </button>
-                    <div id="faq-5" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4"> Asphalt density varies by mix design, aggregate composition, air voids, and compaction. A general reference range is around 2,300–2,500 kg/m³, but the density specified for the actual project should be used whenever available. </p></div>
-                </div>
-
-                  <div class="border border-slate-200 bg-white rounded-lg">
-                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-6">
-                        <span>What is the difference between bitumen and asphalt?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
-                    </button>
-                    <div id="faq-6" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">    Bitumen is the petroleum-based binder used to hold asphalt mix materials together. Asphalt is the finished paving mixture, generally consisting of bitumen binder combined with mineral aggregates and other specified materials.</p></div>
-                </div>
-
-                
-                  <div class="border border-slate-200 bg-white rounded-lg">
-                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-7">
-                        <span>What is the difference between bitumen content and application rate?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
-                    </button>
-                    <div id="faq-7" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">    Bitumen content is the percentage of binder by weight in an asphalt mix, while an application rate describes how much material is applied over a surface area, such as kg/m² or L/m². They represent different calculations and should not be used interchangeably.</p></div>
-                </div>
-                
-                <div class="border border-slate-200 bg-white rounded-lg">
-                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-8">
-                        <span>How to measure the pavement?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
-                    </button>
-                    <div id="faq-8" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">To measure pavement for quantity or bitumen calculation: (1) Measure the length of each section. (2) Measure the width of each section (or average width if it varies). (3) Calculate the area for each section: Area = length × width, then sum all sections. (4) Use the design thickness (or core test results for existing pavement) as the layer thickness. (5) Use these values with the mix density and bitumen content to calculate total mix and bitumen requirements.</p></div>
-                </div>
-                <div class="border border-slate-200 bg-white rounded-lg">
-                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm text-slate-800 cursor-pointer" aria-expanded="false" aria-controls="faq-9">
-                        <span>How much does an asphalt driveway cost?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span>
-                    </button>
-                    <div id="faq-9" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed pb-0"><p class="pb-4">The cost of an asphalt driveway depends on location, thickness, base preparation, asphalt type, and project size. As a general guideline, many homeowners pay roughly about $5–$12 per square foot (around $50–$130 per m²) for a new asphalt driveway including materials and installation, with simple overlays at the lower end and thick or premium systems at the higher end. For accurate pricing, measure your driveway area and get quotes from local contractors, as labor, materials, and haulage rates vary by region.</p></div>
-                </div>
-            </div>
-        </div>
-
-    </main>
-
-  <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-auto">
-    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
-        <div>&#169; <span id="currentYear">2026</span> Bitumen Calculator. For estimation purposes only.</div>
-        <div class="flex gap-4 flex-wrap justify-center">
-            <a href="/about" class="hover:text-white transition-colors">About Us</a>
-            <a href="/contact" class="hover:text-white transition-colors">Contact Us</a>
-            <a href="/terms" class="hover:text-white transition-colors">Terms of Service</a>
-            <a href="/privacy" class="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="/disclaimer" class="hover:text-white transition-colors">Disclaimer</a>
-        </div>
-    </div>
 </footer>
 
-    
-    <!-- Toast -->
-    <div id="toast" class="fixed bottom-4 right-4 bg-slate-900 text-white px-4 py-3 rounded-lg shadow-lg text-sm font-medium opacity-0 pointer-events-none transition-opacity duration-300 z-50" role="status" aria-live="polite"></div>
+<a href="#results" id="mobileBar" class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-amber-500 text-slate-950 font-bold text-sm px-4 py-3 flex justify-between items-center shadow-[0_-2px_8px_rgba(0,0,0,.2)] hidden" style="padding-bottom:calc(.75rem + env(safe-area-inset-bottom,0px))"><span>Bitumen: <span id="mobileBitumen">–</span></span><span>View results ↓</span></a>
+<div id="toast" class="fixed bottom-4 right-4 bg-slate-900 text-white px-4 py-3 rounded-lg shadow-lg text-sm font-medium opacity-0 pointer-events-none transition-opacity duration-300 z-50" role="status" aria-live="polite"></div>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
+<script src="bitumen-advanced.js"></script>
 </body>
 </html>
