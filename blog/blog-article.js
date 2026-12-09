@@ -91,7 +91,7 @@
         const profile = document.createElement('a');
         profile.href = linkedin;
         profile.target = '_blank';
-        profile.rel = 'noopener noreferrer';
+        profile.rel = 'nofollow noopener noreferrer';
         profile.className = 'inline-block mt-3 text-sm font-semibold text-amber-700 hover:text-amber-800';
         profile.textContent = 'Connect on LinkedIn';
 
