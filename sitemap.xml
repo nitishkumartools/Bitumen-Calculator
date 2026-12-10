@@ -159,5 +159,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
+   <url>
+    <loc>https://bitumencalculator.cloud/blog/asphalt-shingle-roof</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   
 </urlset>
