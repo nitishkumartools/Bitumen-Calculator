@@ -20,7 +20,7 @@
     <meta property="og:image" content="https://bitumencalculator.cloud/Logo.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://bitumencalculator.cloud/Logo.png">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/tailwind-built.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
@@ -30,7 +30,7 @@
    <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" role="navigation" aria-label="Main navigation">
     <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
         <a href="/" class="flex items-center gap-2 font-bold text-xl tracking-tight text-amber-500" aria-label="Bitumen Calculator Homepage">
-            <img src="/Logo.png" alt="Bitumen Calculator" class="h-12 w-auto object-contain">
+            <img src="/Logo.webp" alt="Bitumen Calculator" class="h-12 w-auto object-contain" width="240" height="107" decoding="async">
         </a>
         <div class="flex gap-3 sm:gap-5 text-xs sm:text-sm font-medium text-slate-300 overflow-x-auto whitespace-nowrap py-1">
             <a href="/" class="hover:text-amber-400 transition-colors">Bitumen Quantity</a>
@@ -82,7 +82,7 @@
                         <label for="sealArea" class="block text-xs font-semibold text-slate-600 mb-1">Pavement Surface Area</label>
                         <div class="flex rounded-md shadow-sm">
                             <input type="number" id="sealArea" step="any" min="0.001" value="500" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="e.g. 500">
-                            <select id="sealAreaUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
+                            <select id="sealAreaUnit" aria-label="Surface area unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
                                 <option value="m2" selected>m²</option>
                                 <option value="ft2">ft²</option>
                                 <option value="yd2">sq yards (yd²)</option>
@@ -97,7 +97,7 @@
                             <label for="sealRate" class="block text-xs font-semibold text-slate-600 mb-1">Application Rate (per coat)</label>
                             <div class="flex rounded-md shadow-sm">
                                 <input type="number" id="sealRate" step="any" min="0.01" value="0.8" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="e.g. 0.8">
-                                <select id="sealRateUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
+                                <select id="sealRateUnit" aria-label="Application rate unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
                                     <option value="L_m2" selected>L/m²</option>
                                     <option value="gal_yd2">gal/yd²</option>
                                     <option value="gal_1000ft2">gal/1000 ft²</option>

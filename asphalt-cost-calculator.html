@@ -49,7 +49,7 @@
     }
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/tailwind-built.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
@@ -59,7 +59,7 @@
     <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" role="navigation" aria-label="Main navigation">
     <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
         <a href="/" class="flex items-center gap-2 font-bold text-xl tracking-tight text-amber-500" aria-label="Bitumen Calculator Homepage">
-            <img src="/Logo.png" alt="Bitumen Calculator" class="h-12 w-auto object-contain">
+            <img src="/Logo.webp" alt="Bitumen Calculator" class="h-12 w-auto object-contain" width="240" height="107" decoding="async">
         </a>
         <div class="flex gap-3 sm:gap-5 text-xs sm:text-sm font-medium text-slate-300 overflow-x-auto whitespace-nowrap py-1">
             <a href="/" class="hover:text-amber-400 transition-colors">Bitumen Quantity</a>
@@ -114,7 +114,7 @@
                                 <label for="costLength" class="block text-xs font-semibold text-slate-600 mb-1">Length</label>
                                 <div class="flex rounded-md shadow-sm">
                                     <input type="number" id="costLength" step="any" min="0.001" value="50" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="e.g. 50">
-                                    <select id="costLengthUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
+                                    <select id="costLengthUnit" aria-label="Length unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
                                         <option value="m" selected>m</option>
                                         <option value="ft">ft</option>
                                     </select>
@@ -125,7 +125,7 @@
                                 <label for="costWidth" class="block text-xs font-semibold text-slate-600 mb-1">Width</label>
                                 <div class="flex rounded-md shadow-sm">
                                     <input type="number" id="costWidth" step="any" min="0.001" value="6" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="e.g. 6">
-                                    <select id="costWidthUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
+                                    <select id="costWidthUnit" aria-label="Width unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
                                         <option value="m" selected>m</option>
                                         <option value="ft">ft</option>
                                     </select>
@@ -136,7 +136,7 @@
                                 <label for="costThickness" class="block text-xs font-semibold text-slate-600 mb-1">Thickness</label>
                                 <div class="flex rounded-md shadow-sm">
                                     <input type="number" id="costThickness" step="any" min="0.1" value="50" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="e.g. 50">
-                                    <select id="costThicknessUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
+                                    <select id="costThicknessUnit" aria-label="Thickness unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
                                         <option value="mm" selected>mm</option>
                                         <option value="cm">cm</option>
                                         <option value="in">in</option>
@@ -153,7 +153,7 @@
                             <label for="costDensity" class="block text-xs font-semibold text-slate-600 mb-1">Asphalt Density</label>
                             <div class="flex rounded-md shadow-sm">
                                 <input type="number" id="costDensity" step="any" min="100" value="2400" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="2400">
-                                <select id="costDensityUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
+                                <select id="costDensityUnit" aria-label="Density unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
                                     <option value="kg" selected>kg/m³</option>
                                     <option value="lb">lb/ft³</option>
                                 </select>
@@ -180,7 +180,7 @@
                             <div class="flex rounded-md shadow-sm">
                                 <span class="bg-slate-100 border border-r-0 border-slate-300 rounded-l-md px-3 py-2 text-sm text-slate-500 font-semibold">$</span>
                                 <input type="number" id="costLaborRate" step="any" min="0" value="15" class="w-full border border-slate-300 rounded-l-none px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="e.g. 15">
-                                <select id="costLaborUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
+                                <select id="costLaborUnit" aria-label="Labor rate area unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 py-2 text-xs font-medium text-slate-600">
                                     <option value="m2" selected>per m²</option>
                                     <option value="ft2">per ft²</option>
                                 </select>
@@ -196,7 +196,7 @@
                             <div id="costBasePrepWrapper" class="hidden pl-7">
                                 <div class="flex rounded-md shadow-sm max-w-xs">
                                     <span class="bg-slate-100 border border-r-0 border-slate-300 rounded-l-md px-3 py-2 text-sm text-slate-500 font-semibold">$</span>
-                                    <input type="number" id="costBasePrepAmount" step="any" min="0" value="450" class="w-full border border-slate-300 rounded-r-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="Lump sum cost">
+                                    <input type="number" id="costBasePrepAmount" aria-label="Aggregate base prep lump sum cost" step="any" min="0" value="450" class="w-full border border-slate-300 rounded-r-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="Lump sum cost">
                                 </div>
                             </div>
 
@@ -207,7 +207,7 @@
                             <div id="costRemovalWrapper" class="hidden pl-7">
                                 <div class="flex rounded-md shadow-sm max-w-xs">
                                     <span class="bg-slate-100 border border-r-0 border-slate-300 rounded-l-md px-3 py-2 text-sm text-slate-500 font-semibold">$</span>
-                                    <input type="number" id="costRemovalAmount" step="any" min="0" value="800" class="w-full border border-slate-300 rounded-r-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="Lump sum cost">
+                                    <input type="number" id="costRemovalAmount" aria-label="Existing asphalt removal lump sum cost" step="any" min="0" value="800" class="w-full border border-slate-300 rounded-r-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500" placeholder="Lump sum cost">
                                 </div>
                             </div>
                         </div>

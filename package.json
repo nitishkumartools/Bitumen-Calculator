@@ -7,10 +7,15 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node -c server.js",
+    "build:css": "tailwindcss -i ./input.css -o ./tailwind-built.css --minify",
+    "build": "npm run build:css && node -c server.js",
     "lint": "node -c server.js"
   },
   "dependencies": {
     "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   }
 }

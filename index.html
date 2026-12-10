@@ -31,7 +31,7 @@
 {"@type":"Question","name":"What is the density of asphalt?","acceptedAnswer":{"@type":"Answer","text":"Compacted asphalt is typically 2,300–2,450 kg/m³, depending on mix design, aggregate and compaction. Use the project's specified density when available."}},
 {"@type":"Question","name":"What is the difference between bitumen and asphalt?","acceptedAnswer":{"@type":"Answer","text":"Bitumen is the petroleum binder. Asphalt is the finished paving mixture of bitumen and mineral aggregate."}},
 {"@type":"Question","name":"What is the difference between bitumen content and application rate?","acceptedAnswer":{"@type":"Answer","text":"Bitumen content is the percentage of binder by weight in an asphalt mix. An application rate is the amount sprayed over an area, in kg/m² or L/m², such as for tack coat."}}]}</script>
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="/tailwind-built.css">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="responsive.css">
 </head>
@@ -40,7 +40,7 @@
 
 <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" aria-label="Main navigation">
 <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center gap-4">
-<a href="/" aria-label="Bitumen Calculator Homepage" class="shrink-0"><img src="/Logo.png" alt="Bitumen Calculator" style="height: 40px; width: auto;" class="object-contain"></a><div class="flex items-center gap-3 sm:gap-4 text-sm font-medium text-slate-300">
+<a href="/" aria-label="Bitumen Calculator Homepage" class="shrink-0"><img src="/Logo.webp" alt="Bitumen Calculator" style="height: 40px; width: auto;" class="object-contain" width="240" height="107" decoding="async"></a><div class="flex items-center gap-3 sm:gap-4 text-sm font-medium text-slate-300">
 <a href="/asphalt-calculator" target="_blank" rel="noopener" class="hover:text-amber-400">Asphalt</a>
 <a href="/asphalt-millings-calculator" target="_blank" rel="noopener" class="hover:text-amber-400 hidden sm:inline">Millings</a>
 <a href="/asphalt-cost-calculator" target="_blank" rel="noopener" class="hover:text-amber-400 hidden md:inline">Cost</a>
@@ -86,7 +86,7 @@
 <label for="length" class="block text-xs font-semibold text-slate-600 mb-1">Length</label>
 <div class="flex rounded-md shadow-sm">
 <input type="number" inputmode="decimal" id="length" step="any" min="0.001" value="1000" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" aria-describedby="length-error">
-<select id="lengthUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="m" selected>m</option><option value="ft">ft</option><option value="km">km</option></select>
+<select id="lengthUnit" aria-label="Length unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="m" selected>m</option><option value="ft">ft</option><option value="km">km</option></select>
 </div>
 <p id="length-conv" class="text-[11px] text-slate-400 mt-1 h-4"></p>
 <p id="length-error" class="text-red-500 text-xs hidden" role="alert"></p>
@@ -95,7 +95,7 @@
 <label for="width" class="block text-xs font-semibold text-slate-600 mb-1">Width</label>
 <div class="flex rounded-md shadow-sm">
 <input type="number" inputmode="decimal" id="width" step="any" min="0.001" value="3.5" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" aria-describedby="width-error">
-<select id="widthUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="m" selected>m</option><option value="ft">ft</option><option value="km">km</option></select>
+<select id="widthUnit" aria-label="Width unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="m" selected>m</option><option value="ft">ft</option><option value="km">km</option></select>
 </div>
 <p id="width-conv" class="text-[11px] text-slate-400 mt-1 h-4"></p>
 <p id="width-error" class="text-red-500 text-xs hidden" role="alert"></p>
@@ -104,7 +104,7 @@
 <label for="thickness" class="block text-xs font-semibold text-slate-600 mb-1">Compacted thickness</label>
 <div class="flex rounded-md shadow-sm">
 <input type="number" inputmode="decimal" id="thickness" step="any" min="0.1" value="50" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" aria-describedby="thickness-error">
-<select id="thicknessUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="mm" selected>mm</option><option value="cm">cm</option><option value="in">in</option></select>
+<select id="thicknessUnit" aria-label="Thickness unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="mm" selected>mm</option><option value="cm">cm</option><option value="in">in</option></select>
 </div>
 <p id="thickness-conv" class="text-[11px] text-amber-600 font-medium mt-1 h-4"></p>
 <p id="thickness-error" class="text-red-500 text-xs hidden" role="alert"></p>
@@ -140,7 +140,7 @@
 <label for="density" class="block text-xs font-semibold text-slate-600 mb-1">Mix density</label>
 <div class="flex rounded-md shadow-sm">
 <input type="number" inputmode="decimal" id="density" step="any" min="100" value="2350" required class="w-full border border-slate-300 rounded-l-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20" aria-describedby="density-error">
-<select id="densityUnit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="kg" selected>kg/m³</option><option value="lb">lb/ft³</option></select>
+<select id="densityUnit" aria-label="Density unit" class="bg-slate-100 border border-l-0 border-slate-300 rounded-r-md px-2 text-xs font-medium text-slate-600"><option value="kg" selected>kg/m³</option><option value="lb">lb/ft³</option></select>
 </div>
 <p id="density-conv" class="text-[11px] text-slate-400 mt-1 h-4"></p>
 <p id="density-error" class="text-red-500 text-xs hidden" role="alert"></p>
