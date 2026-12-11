@@ -173,5 +173,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
+   <url>
+    <loc>https://bitumencalculator.cloud/blog/what-is-a-headwall-in-construction</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   
 </urlset>
