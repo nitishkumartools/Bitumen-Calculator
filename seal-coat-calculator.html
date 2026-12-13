@@ -17,9 +17,72 @@
 
     <link rel="icon" type="image/png" href="/Logo.png">
     <link rel="apple-touch-icon" href="/Logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bitumen Calculator">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Seal Coat Calculator – Estimate Pavement Sealer Quantity">
+    <meta property="og:description" content="Calculate required seal coat volume in liters and gallons based on surface area, application rate, and number of coats.">
+    <meta property="og:url" content="https://bitumencalculator.cloud/seal-coat-calculator">
     <meta property="og:image" content="https://bitumencalculator.cloud/Logo.png">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Seal Coat Calculator – Estimate Pavement Sealer Quantity">
+    <meta name="twitter:description" content="Calculate required seal coat volume in liters and gallons based on surface area, application rate, and number of coats.">
     <meta name="twitter:image" content="https://bitumencalculator.cloud/Logo.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "Seal Coat Calculator",
+          "description": "Calculate required seal coat volume in liters and gallons based on surface area, application rate, and number of coats.",
+          "url": "https://bitumencalculator.cloud/seal-coat-calculator",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Any",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much sealcoat do I need?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Divide your pavement area by the product's coverage rate (Area ÷ Coverage Rate). For example, 2,000 sq ft at 100 sq ft per gallon requires 20 gallons per coat. Always check the product label, as surface texture and number of coats affect usage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many coats of sealer does a driveway need?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The calculator defaults to 2 coats, which is standard for most residential driveways. Always follow the product label for recommended coats and curing time between passes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How often should I seal coat?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "About every 2 to 3 years, depending on climate, traffic, surface condition, and the product used."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I seal coat asphalt millings?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No, not until they are fully compacted, because seal coat can peel off loose or uncompacted millings."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
     <link rel="stylesheet" href="/tailwind-built.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -64,7 +127,7 @@
         <div class="mb-8 text-center md:text-left">
             <span class="text-xs uppercase font-bold tracking-widest text-amber-600 bg-amber-50 px-2.5 py-1 rounded">Maintenance &amp; Protection Tool</span>
             <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">Seal Coat Calculator</h1>
-            <p class="text-slate-600 mt-1 max-w-2xl">Estimate required liquid seal coat emulsion quantities based on surface area, specified spread rates, and number of passes.</p>
+            <p class="text-slate-600 mt-1 max-w-2xl">This sealcoat calculator (also called a sealcoating calculator) shows how many litres or gallons of sealer your driveway or lot needs. Estimate required liquid seal coat emulsion quantities based on surface area, specified spread rates, and number of passes.</p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
@@ -153,18 +216,62 @@
             </div>
         </div>
 
-        <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm max-w-4xl">
-            <h2 class="text-2xl font-bold text-slate-900">Understanding Surface Seal Coats</h2>
-            <p>A seal coat is a protective liquid emulsion applied over existing asphalt pavements to seal micro-cracks, prevent oxidation from UV exposure, and inhibit water intrusion. It is not structural asphalt.</p>
-            
-            <h3 class="text-lg font-bold text-slate-800">Seal Coat vs. Tack Coat vs. Prime Coat</h3>
-            <ul class="list-disc list-inside space-y-1 text-xs">
-                <li><strong>Seal Coat:</strong> Maintenance surface treatment applied to cured pavement.</li>
-                <li><strong>Tack Coat:</strong> Thin emulsion sprayed between asphalt lifts to bond old and new layers—estimate gallons and spray rate in our <a href="/tack-coat-calculator" target="_blank" rel="noopener" class="text-amber-700 underline">tack coat calculator</a>.</li>
-                <li><strong>Prime Coat:</strong> Low-viscosity binder sprayed onto untreated aggregate base before asphalt placement.</li>
-            </ul>
-            <p class="text-xs text-slate-600 pt-2">Planning driveway maintenance? Compare formulations in our <a href="/blog/best-asphalt-sealer" target="_blank" rel="noopener" class="text-amber-700 underline">best asphalt sealer guide</a>, follow step-by-step application in the <a href="/blog/seal-coating-driveway" target="_blank" rel="noopener" class="text-amber-700 underline">driveway seal coating guide</a>—or for flat roof coatings and membrane patching, see our <a href="/blog/modified-bitumen-roof-repair" target="_blank" rel="noopener" class="text-amber-700 underline">modified bitumen roof repair guide</a>.</p>
-        </section>
+        <div class="space-y-8 max-w-4xl">
+            <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm">
+                <h2 class="text-2xl font-bold text-slate-900">Understanding Surface Seal Coats</h2>
+                <p>A seal coat is a protective liquid emulsion applied over existing asphalt pavements to seal micro-cracks, prevent oxidation from UV exposure, and inhibit water intrusion. It is not structural asphalt.</p>
+                
+                <h3 class="text-lg font-bold text-slate-800">Seal Coat vs. Tack Coat vs. Prime Coat</h3>
+                <ul class="list-disc list-inside space-y-1 text-xs">
+                    <li><strong>Seal Coat:</strong> Maintenance surface treatment applied to cured pavement.</li>
+                    <li><strong>Tack Coat:</strong> Thin emulsion sprayed between asphalt lifts to bond old and new layers—estimate gallons and spray rate in our <a href="/tack-coat-calculator" target="_blank" rel="noopener" class="text-amber-700 underline">tack coat calculator</a>.</li>
+                    <li><strong>Prime Coat:</strong> Low-viscosity binder sprayed onto untreated aggregate base before asphalt placement.</li>
+                </ul>
+                <p class="text-xs text-slate-600 pt-2">Planning driveway maintenance? Compare formulations in our <a href="/blog/best-asphalt-sealer" target="_blank" rel="noopener" class="text-amber-700 underline">best asphalt sealer</a> guide, follow step-by-step application in the <a href="/blog/seal-coating-driveway" target="_blank" rel="noopener" class="text-amber-700 underline">seal coating driveway</a> guide—or for flat roof coatings and membrane patching, see our <a href="/blog/modified-bitumen-roof-repair" target="_blank" rel="noopener" class="text-amber-700 underline">modified bitumen roof repair</a> guide.</p>
+            </section>
+
+            <section id="faq" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-3 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>
+                <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                    <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                        <h3 class="text-sm font-semibold">How much sealcoat do I need?</h3>
+                        <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">Divide your driveway&#x27;s surface area by the product&#x27;s coverage rate (Area &divide; Coverage Rate). For example, 2,000 sq ft at 100 sq ft per gallon = 20 gallons per coat. Always check the product label, since surface texture and number of coats change the final quantity.</div>
+                </details>
+                <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                    <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                        <h3 class="text-sm font-semibold">How many coats of sealer does a driveway need?</h3>
+                        <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">The calculator defaults to 2 coats, which is standard for most residential driveways. Always follow the product label for recommended coats and curing time between passes.</div>
+                </details>
+                <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                    <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                        <h3 class="text-sm font-semibold">How often should I seal coat?</h3>
+                        <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">About every 2 to 3 years, depending on climate, traffic, surface condition, and the product used. Inspect the pavement periodically and see our <a href="/blog/seal-coating-driveway" target="_blank" rel="noopener" class="text-amber-700 underline">seal coating driveway</a> guide for timing checks.</div>
+                </details>
+                <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                    <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                        <h3 class="text-sm font-semibold">Can I seal coat asphalt millings?</h3>
+                        <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">No, not until they are fully compacted, because seal coat can peel off loose or shifting millings. If you are estimating recycled aggregate instead of sealer, use our <a href="/asphalt-millings-calculator" target="_blank" rel="noopener" class="text-amber-700 underline">asphalt millings calculator</a>.</div>
+                </details>
+            </section>
+
+            <section class="bg-slate-100 border border-slate-200 rounded-xl p-6">
+                <h2 class="text-lg font-bold text-slate-900 mb-3">Related Calculators</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs font-semibold">
+                    <a href="/asphalt-calculator" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Calculator &rarr;</a>
+                    <a href="/asphalt-cost-calculator" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Cost Calculator &rarr;</a>
+                    <a href="/asphalt-removal-calculator" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Removal Calculator &rarr;</a>
+                    <a href="/blog/asphalt-resurfacing" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Resurfacing &rarr;</a>
+                </div>
+            </section>
+        </div>
 
     </main>
 
