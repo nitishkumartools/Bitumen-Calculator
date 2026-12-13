@@ -55,6 +55,7 @@
 <a href="/crushed-asphalt-calculator" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Crushed Asphalt</a>
 <a href="/square-feet-to-tons-calculator" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Sq Ft to Tons</a>
 <a href="/seal-coat-calculator" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Seal Coat</a>
+<a href="/tack-coat-calculator" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Tack Coat</a>
 <a href="/asphalt-density" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Asphalt Density</a>
 <a href="/bitumen-density" target="_blank" rel="noopener" class="px-4 py-1.5 hover:bg-slate-700">Bitumen Density</a>
 </div>
@@ -68,7 +69,7 @@
 <div class="mb-6 text-center md:text-left">
 <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">Bitumen Calculator</h1>
 <p class="text-slate-600 mt-2 max-w-2xl">Estimate bitumen quantity (tonnes, kg or litres), total asphalt mix, aggregate and cost from your pavement size, mix density and bitumen content.</p>
-<p class="text-sm mt-2"><a href="#formula" class="text-amber-700 underline">See the bitumen calculation formula</a></p>
+<p class="text-sm mt-2"><a href="#formula" class="text-amber-700 underline">See the bitumen calculation formula</a> &middot; Estimating interlayer emulsion spray instead? Try our <a href="/tack-coat-calculator" target="_blank" rel="noopener" class="text-amber-700 underline">tack coat calculator</a>.</p>
 </div>
 
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-14">
@@ -316,7 +317,7 @@
 <li>Entering loose thickness instead of compacted thickness.</li>
 <li>Using the bitumen % of a different mix type.</li>
 <li>Confusing tonnes with US short tons (1 tonne = 1.10231 short tons).</li>
-<li>Treating tack coat as part of the mix. It is a separate rate in kg/m² or L/m², not a percentage.</li>
+<li>Treating tack coat as part of the mix. It is a separate rate in kg/m² or L/m², not a percentage—estimate spray volume in our <a href="/tack-coat-calculator" target="_blank" rel="noopener" class="text-amber-700 underline">tack coat calculator</a>.</li>
 <li>Ordering the exact net quantity with no wastage allowance.</li>
 </ul>
 </section>
@@ -331,6 +332,7 @@
 <a href="/asphalt-millings-calculator" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Asphalt Millings</b><span class="block text-xs text-slate-500 mt-1">RAP tons, yards &amp; cost.</span></a>
 <a href="/crushed-asphalt-calculator" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Crushed Asphalt</b><span class="block text-xs text-slate-500 mt-1">Crushed RAP driveway &amp; base.</span></a>
 <a href="/seal-coat-calculator" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Seal Coat</b><span class="block text-xs text-slate-500 mt-1">Surface treatment quantity.</span></a>
+<a href="/tack-coat-calculator" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Tack Coat Calculator</b><span class="block text-xs text-slate-500 mt-1">Emulsion gallons, spray rate &amp; drums.</span></a>
 <a href="/asphalt-density" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Asphalt Density</b><span class="block text-xs text-slate-500 mt-1">Converter and reference.</span></a>
 <a href="/bitumen-density" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Bitumen Density</b><span class="block text-xs text-slate-500 mt-1">Converter and reference.</span></a>
 <a href="/blog/modified-bitumen-roof-repair" target="_blank" rel="noopener" class="bg-white border border-slate-200 rounded-lg p-4 hover:border-amber-400"><b>Modified Bitumen Repair</b><span class="block text-xs text-slate-500 mt-1">Flat roof patching &amp; cost guide.</span></a>
@@ -354,7 +356,7 @@
 <div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-3"><span>How much bitumen is in 1 tonne of asphalt?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-3" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4">At 5.5% content, about 55 kg. Typical mixes range from 45 kg (4.5%) to 65 kg (6.5%).</p></div></div>
 <div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-4"><span>What is the density of asphalt?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-4" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4">Compacted asphalt is typically 2,300–2,450 kg/m³, depending on mix design, aggregate and compaction. Use the project's specified density when available.</p></div></div>
 <div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-5"><span>What is the difference between bitumen and asphalt?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-5" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4">Bitumen is the petroleum binder. Asphalt is the finished paving mixture of bitumen and mineral aggregate.</p></div></div>
-<div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-6"><span>What is the difference between bitumen content and application rate?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-6" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4">Content is the percentage of binder by weight in a mix. An application rate is the amount sprayed over an area, in kg/m² or L/m², such as for tack coat or prime coat. They are separate calculations.</p></div></div>
+<div class="border border-slate-200 bg-white rounded-lg"><button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center p-4 text-left font-semibold text-sm cursor-pointer" aria-expanded="false" aria-controls="faq-6"><span>What is the difference between bitumen content and application rate?</span><span class="text-lg font-bold text-amber-500" aria-hidden="true">+</span></button><div id="faq-6" class="accordion-content px-4 text-xs text-slate-600 leading-relaxed"><p class="pb-4">Content is the percentage of binder by weight in a mix. An application rate is the amount sprayed over an area, in kg/m² or L/m², such as for tack coat or prime coat. They are separate calculations—estimate tack spray gallons separately in our <a href="/tack-coat-calculator" target="_blank" rel="noopener" class="text-amber-700 underline">tack coat calculator</a>.</p></div></div>
 </div>
 </section>
 

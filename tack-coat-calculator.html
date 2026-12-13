@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0ER2M3KBQ8"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-0ER2M3KBQ8');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tack Coat Calculator – How to Calculate Gallons &amp; Quantity</title>
+    <meta name="description" content="Free tack coat calculator: enter area, surface condition, emulsion residue %, and dilution ratio to calculate gallons of tack coat, litres, 55-gal drums, and cost.">
+    <meta name="keywords" content="tack coat calculator, how to calculate gallons of tack coat, how to calculate tack coat, how to calculate tack coat quantity">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://bitumencalculator.cloud/tack-coat-calculator" />
+
+    <link rel="icon" type="image/png" href="https://bitumencalculator.cloud/Logo.png">
+    <link rel="apple-touch-icon" href="https://bitumencalculator.cloud/Logo.png">
+    <link rel="stylesheet" href="/tailwind-built.css">
+    <link rel="stylesheet" href="https://bitumencalculator.cloud/style.css">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Bitumen Calculator">
+    <meta property="og:title" content="Tack Coat Calculator – How to Calculate Gallons &amp; Quantity">
+    <meta property="og:description" content="Calculate diluted tack coat spray gallons, litres, undiluted SS-1h/CSS-1h emulsion volume, water dilution, drums, and residual bitumen mass.">
+    <meta property="og:url" content="https://bitumencalculator.cloud/tack-coat-calculator">
+    <meta property="og:image" content="https://bitumencalculator.cloud/Logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tack Coat Calculator – How to Calculate Gallons &amp; Quantity">
+    <meta name="twitter:description" content="Calculate diluted tack coat spray gallons, litres, undiluted emulsion volume, water dilution, 55-gal drums, and residual binder weight.">
+    <meta name="twitter:image" content="https://bitumencalculator.cloud/Logo.png">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://bitumencalculator.cloud/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tack Coat Calculator",
+          "item": "https://bitumencalculator.cloud/tack-coat-calculator"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bitumencalculator.cloud/tack-coat-calculator#webpage",
+      "url": "https://bitumencalculator.cloud/tack-coat-calculator",
+      "name": "Tack Coat Calculator – How to Calculate Gallons & Quantity",
+      "description": "Free tack coat calculator to compute total diluted spray gallons, litres, pure SS-1h or CSS-1h emulsion, dilution water, 55-gallon drums, and cost from surface condition and residual binder rate.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-13",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Bitumen Calculator",
+        "url": "https://bitumencalculator.cloud/"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Tack Coat Calculator",
+      "url": "https://bitumencalculator.cloud/tack-coat-calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Calculate gallons and litres of tack coat emulsion, applied spray rate from residual target, dilution water, drums, and material cost.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate gallons of tack coat for a paving project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Convert pavement area to square yards (sq ft divided by 9) and multiply by your applied spray rate in gal/yd2. Because project specs list residual asphalt rate (for example 0.04 gal/yd2), divide that residual rate by your emulsion residue fraction (such as 0.57 for CSS-1h) and by your dilution fraction (0.50 for 1:1 water dilution) before multiplying by area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the standard tack coat application rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typical residual asphalt binder targets are 0.02 to 0.04 gal/yd2 (0.09 to 0.18 L/m2) on new or tight hot-mix asphalt, 0.04 to 0.06 gal/yd2 (0.18 to 0.27 L/m2) on aged or oxidized pavement, and 0.06 to 0.08 gal/yd2 (0.27 to 0.36 L/m2) on cold-milled asphalt surfaces."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between residual rate and diluted spray rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Residual rate measures only the pure asphalt binder left behind on the road after water evaporates. Diluted spray rate is the total liquid emulsion-and-water volume pumped out of the distributor spray bar. For 57% residue emulsion diluted 1:1 with water, the diluted spray rate is roughly 3.51 times the target residual rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much area does 1 gallon or 1 drum of tack coat cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At a typical 1:1 diluted spray rate of 0.14 gal/yd2 (0.04 gal/yd2 residual), 1 US gallon of diluted tack covers about 7.1 sq yd (64 sq ft). One 55-gallon drum of undiluted SS-1h diluted 1:1 makes 110 gallons of spray and covers roughly 785 sq yd (7,065 sq ft)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does tack coat get included inside asphalt mix tonnage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Hot mix asphalt tonnage and internal binder content cover only the compacted paving layer itself. Tack coat is sprayed onto the underlying surface between lifts and must be calculated separately by surface area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should tack coat cure before paving?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wait until the emulsion breaks—turning from chocolate brown to jet black—and feels tacky rather than wet or slick under foot pressure. Depending on air temperature, humidity, wind, and spray rate, breaking usually takes 15 to 45 minutes."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-amber-500 focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold">Skip to main content</a>
+
+    <nav class="bg-slate-900 text-white sticky top-0 z-40 shadow-md" role="navigation" aria-label="Main navigation">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="/" target="_blank" rel="noopener" class="flex items-center gap-2 font-bold text-xl tracking-tight text-amber-500 shrink-0" aria-label="Bitumen Calculator Homepage">
+                <img src="/Logo.webp" alt="Bitumen Calculator" class="h-12 w-auto object-contain" width="240" height="107" decoding="async">
+            </a>
+            <div class="flex gap-3 sm:gap-5 text-xs sm:text-sm font-medium text-slate-300 overflow-x-auto whitespace-nowrap py-1">
+                <a href="/" target="_blank" rel="noopener" class="hover:text-amber-400 transition-colors">Bitumen Quantity</a>
+                <a href="/blog/" target="_blank" rel="noopener" class="hover:text-amber-400 transition-colors">Blog</a>
+                <a href="/asphalt-calculator" target="_blank" rel="noopener" class="hover:text-amber-400 transition-colors">Asphalt Quantity</a>
+                <a href="/dbm-bc-calculator" target="_blank" rel="noopener" class="hover:text-amber-400 transition-colors">DBM &amp; BC</a>
+                <a href="/asphalt-removal-calculator" target="_blank" rel="noopener" class="hover:text-amber-400 transition-colors">Asphalt Removal</a>
+                <a href="/seal-coat-calculator" target="_blank" rel="noopener" class="hover:text-amber-400 transition-colors">Seal Coat</a>
+                <a href="/tack-coat-calculator" class="text-amber-400 transition-colors" aria-current="page">Tack Coat</a>
+                <a href="/asphalt-density" target="_blank" rel="noopener" class="hover:text-amber-400 transition-colors">Asphalt Density</a>
+                <a href="/bitumen-density" target="_blank" rel="noopener" class="hover:text-amber-400 transition-colors">Bitumen Density</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="flex-grow max-w-4xl w-full mx-auto px-4 py-8 space-y-8">
+
+        <nav aria-label="Breadcrumb" class="mb-4">
+            <ol class="flex text-xs text-slate-500">
+                <li><a href="/" target="_blank" rel="noopener" class="hover:text-amber-600">Home</a></li>
+                <li class="mx-2" aria-hidden="true">/</li>
+                <li class="text-slate-800 font-semibold" aria-current="page">Tack Coat Calculator</li>
+            </ol>
+        </nav>
+
+        <!-- INTRO (No Featured Image per layout rule) -->
+        <div>
+            <span class="text-xs uppercase font-bold tracking-widest text-amber-600 bg-amber-50 px-2.5 py-1 rounded">Interlayer Bonding &amp; Spray Estimator</span>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">Tack Coat Calculator</h1>
+            <p class="text-slate-700 mt-3 text-base leading-relaxed">
+                Use this free <strong>tack coat calculator</strong> to find the exact <strong>gallons, litres, 55-gallon drums, undiluted emulsion, and dilution water</strong> needed before paving an overlay. Unlike simple surface multipliers, it separates <strong>target residual bitumen rate</strong> from your <strong>emulsion residue % (SS-1h / CSS-1h) and water dilution ratio</strong> so your distributor truck sprays the right wet volume.
+            </p>
+            <p class="text-slate-600 mt-3 text-sm leading-relaxed">
+                As a quick benchmark, spraying <strong>10,000 sq ft (1,111 yd&sup2;)</strong> of oxidized asphalt at a <strong>0.04 gal/yd&sup2; residual rate</strong> using 1:1 diluted CSS-1h (57% residue) takes about <strong>156 US gallons of diluted spray mix</strong> (78 gallons of neat emulsion plus 78 gallons of water). Calculate mix tonnage separately in our <a href="/asphalt-calculator" target="_blank" rel="noopener" class="text-amber-700 underline hover:text-amber-600">asphalt calculator</a> or <a href="/" target="_blank" rel="noopener" class="text-amber-700 underline hover:text-amber-600">bitumen calculator</a>.
+            </p>
+            <p class="text-xs text-slate-500 mt-3">Last reviewed: December 2026</p>
+
+            <nav aria-label="On this page" class="mt-4 text-xs flex flex-wrap gap-2">
+                <a href="#calculator" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Calculator</a>
+                <a href="#rate-table" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Application rates</a>
+                <a href="#formula" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">How to calculate tack coat</a>
+                <a href="#field-guide" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Field tips &amp; cost</a>
+                <a href="#faq" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">FAQ</a>
+            </nav>
+        </div>
+
+        <!-- CALCULATOR -->
+        <div id="calculator" class="grid grid-cols-1 lg:grid-cols-2 gap-6 scroll-mt-20 items-start">
+
+            <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4">
+                <div>
+                    <h2 class="text-xl font-bold text-slate-900 mb-1">Surface Area, Emulsion &amp; Spray Rate</h2>
+                    <p class="text-xs text-slate-500">Select a surface condition preset or enter project specs manually.</p>
+                </div>
+
+                <!-- QUICK PRESETS -->
+                <div class="flex flex-wrap gap-1.5 items-center">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mr-1">Presets:</span>
+                    <button type="button" data-tc-preset="driveway" class="tc-preset-btn text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 hover:bg-amber-100 text-slate-700 cursor-pointer transition-colors">10,000 ft&sup2; Driveway</button>
+                    <button type="button" data-tc-preset="milled" class="tc-preset-btn text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 hover:bg-amber-100 text-slate-700 cursor-pointer transition-colors">3,500 m&sup2; Milled Lane</button>
+                    <button type="button" data-tc-preset="new_hma" class="tc-preset-btn text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 hover:bg-amber-100 text-slate-700 cursor-pointer transition-colors">New HMA Lift</button>
+                </div>
+
+                <form id="tackForm" class="space-y-4">
+                    <!-- Area mode toggle -->
+                    <div>
+                        <div class="flex items-center justify-between mb-1">
+                            <label class="block text-xs font-semibold text-slate-600">Pavement Area Input <span class="text-red-500">*</span></label>
+                            <div class="inline-flex rounded-md border border-slate-200 bg-slate-50 p-0.5 text-[11px]">
+                                <button type="button" id="tcModeArea" class="px-2 py-0.5 rounded font-semibold bg-white text-slate-900 shadow-sm cursor-pointer">Total Area</button>
+                                <button type="button" id="tcModeDim" class="px-2 py-0.5 rounded font-medium text-slate-600 hover:text-slate-900 cursor-pointer">L &times; W</button>
+                            </div>
+                        </div>
+
+                        <div id="tcAreaSingleWrap" class="flex gap-2">
+                            <input type="number" inputmode="decimal" id="tcArea" value="10000" min="0.01" step="any" required aria-label="Paving surface area" class="flex-1 min-w-0 border border-slate-300 rounded-md px-3 py-2 text-sm font-mono focus:outline-none focus:border-amber-500">
+                            <select id="tcAreaUnit" aria-label="Surface area unit" class="border border-slate-300 rounded-md px-2 py-2 text-sm bg-slate-50">
+                                <option value="ft2" selected>ft&sup2;</option>
+                                <option value="yd2">yd&sup2;</option>
+                                <option value="m2">m&sup2;</option>
+                            </select>
+                        </div>
+
+                        <div id="tcAreaDimWrap" class="hidden grid-cols-3 gap-2">
+                            <input type="number" inputmode="decimal" id="tcLen" value="250" min="0.01" step="any" placeholder="Length" aria-label="Paving length" class="border border-slate-300 rounded-md px-2.5 py-2 text-sm font-mono focus:outline-none focus:border-amber-500">
+                            <input type="number" inputmode="decimal" id="tcWid" value="40" min="0.01" step="any" placeholder="Width" aria-label="Paving width" class="border border-slate-300 rounded-md px-2.5 py-2 text-sm font-mono focus:outline-none focus:border-amber-500">
+                            <select id="tcDimUnit" aria-label="Dimension unit" class="border border-slate-300 rounded-md px-2 py-2 text-sm bg-slate-50">
+                                <option value="ft" selected>ft</option>
+                                <option value="yd">yd</option>
+                                <option value="m">m</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Surface condition + rate basis -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label for="tcSurface" class="block text-xs font-semibold text-slate-600 mb-1">Existing Surface Condition</label>
+                            <select id="tcSurface" class="w-full border border-slate-300 rounded-md px-2.5 py-2 text-sm bg-slate-50 focus:outline-none focus:border-amber-500">
+                                <option value="new_hma">New / Tight HMA (0.03 gal/yd&sup2;)</option>
+                                <option value="oxidized" selected>Aged / Oxidized HMA (0.04 gal/yd&sup2;)</option>
+                                <option value="milled">Cold-Milled Asphalt (0.06 gal/yd&sup2;)</option>
+                                <option value="pcc">Portland Concrete / PCC (0.05 gal/yd&sup2;)</option>
+                                <option value="custom">Custom Spec Rate</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="tcRateType" class="block text-xs font-semibold text-slate-600 mb-1">Rate Specification Basis</label>
+                            <select id="tcRateType" class="w-full border border-slate-300 rounded-md px-2.5 py-2 text-sm bg-slate-50 focus:outline-none focus:border-amber-500">
+                                <option value="residual" selected>Target Residual Binder Rate</option>
+                                <option value="diluted">Direct Diluted Spray Rate</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Rate value + unit -->
+                    <div>
+                        <label for="tcRate" class="block text-xs font-semibold text-slate-600 mb-1">Tack Coat Rate <span class="text-red-500">*</span></label>
+                        <div class="flex gap-2">
+                            <input type="number" inputmode="decimal" id="tcRate" value="0.04" min="0.001" step="0.005" required class="flex-1 min-w-0 border border-slate-300 rounded-md px-3 py-2 text-sm font-mono focus:outline-none focus:border-amber-500">
+                            <select id="tcRateUnit" aria-label="Application rate unit" class="border border-slate-300 rounded-md px-2 py-2 text-sm bg-slate-50">
+                                <option value="gal_yd2" selected>gal/yd&sup2;</option>
+                                <option value="L_m2">L/m&sup2;</option>
+                                <option value="kg_m2">kg/m&sup2;</option>
+                            </select>
+                        </div>
+                        <p class="text-[11px] text-slate-500 mt-1">Specs normally quote residual binder (0.02–0.08 gal/yd&sup2; or 0.10–0.36 L/m&sup2;).</p>
+                    </div>
+
+                    <!-- Emulsion grade / residue & dilution -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label for="tcResidue" class="block text-xs font-semibold text-slate-600 mb-1">Emulsion Residue (%)</label>
+                            <select id="tcResidue" class="w-full border border-slate-300 rounded-md px-2.5 py-2 text-sm bg-slate-50 focus:outline-none focus:border-amber-500">
+                                <option value="57" selected>57% — SS-1h / CSS-1h (Std)</option>
+                                <option value="60">60% — RS-1 / CRS-1 / Trackless</option>
+                                <option value="65">65% — High-Residue Emulsion</option>
+                                <option value="100">100% — Hot Neat Bitumen</option>
+                                <option value="custom">Custom Residue %</option>
+                            </select>
+                            <input type="number" inputmode="decimal" id="tcResidueCustom" value="57" min="10" max="100" step="1" aria-label="Custom emulsion residue percent" class="hidden mt-2 w-full border border-slate-300 rounded-md px-3 py-1.5 text-sm font-mono focus:outline-none focus:border-amber-500">
+                        </div>
+
+                        <div>
+                            <label for="tcDilution" class="block text-xs font-semibold text-slate-600 mb-1">Dilution Ratio (Emulsion : Water)</label>
+                            <select id="tcDilution" class="w-full border border-slate-300 rounded-md px-2.5 py-2 text-sm bg-slate-50 focus:outline-none focus:border-amber-500">
+                                <option value="1.0">Undiluted (100% Emulsion)</option>
+                                <option value="0.6667">2:1 (66.7% Emulsion / 33.3% Water)</option>
+                                <option value="0.5" selected>1:1 (50% Emulsion / 50% Water)</option>
+                                <option value="custom">Custom Emulsion Share %</option>
+                            </select>
+                            <input type="number" inputmode="decimal" id="tcDilutionCustom" value="50" min="10" max="100" step="1" aria-label="Custom emulsion share percent" class="hidden mt-2 w-full border border-slate-300 rounded-md px-3 py-1.5 text-sm font-mono focus:outline-none focus:border-amber-500">
+                        </div>
+                    </div>
+
+                    <!-- Wastage & optional cost -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label for="tcWaste" class="block text-xs font-semibold text-slate-600 mb-1">Overlap &amp; Wastage (%)</label>
+                            <input type="number" inputmode="decimal" id="tcWaste" value="5" min="0" max="30" step="1" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm font-mono focus:outline-none focus:border-amber-500">
+                        </div>
+                        <div>
+                            <label for="tcCostUnit" class="block text-xs font-semibold text-slate-600 mb-1">Undiluted Price (Optional)</label>
+                            <div class="flex gap-1.5">
+                                <input type="number" inputmode="decimal" id="tcPrice" min="0" step="0.05" placeholder="e.g. 3.50" aria-label="Material unit price" class="flex-1 min-w-0 border border-slate-300 rounded-md px-2.5 py-2 text-sm font-mono focus:outline-none focus:border-amber-500">
+                                <select id="tcCostUnit" aria-label="Price unit" class="border border-slate-300 rounded-md px-2 py-2 text-xs bg-slate-50">
+                                    <option value="gal" selected>$/gal</option>
+                                    <option value="L">$/L</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p id="tcError" class="hidden text-xs text-red-600 font-medium" role="alert"></p>
+
+                    <div class="flex gap-2 pt-1">
+                        <button type="submit" id="tcCalcBtn" class="flex-1 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-2.5 px-4 rounded-md text-sm cursor-pointer transition-colors">Calculate Tack Coat</button>
+                        <button type="button" id="tcResetBtn" class="border border-slate-300 hover:border-slate-400 text-slate-700 font-semibold py-2.5 px-4 rounded-md text-sm cursor-pointer transition-colors">Reset</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- RESULTS PANEL -->
+            <div class="bg-slate-900 text-white rounded-xl p-6 shadow-sm space-y-4" aria-live="polite">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                    <h2 class="text-xl font-bold text-amber-400">Tack Coat Takeoff Output</h2>
+                    <span id="tcSprayBadge" class="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300">1:1 Diluted Mix</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="bg-slate-800 rounded-lg p-4">
+                        <div class="text-[11px] text-slate-400 uppercase tracking-wide">Diluted Tack to Spray</div>
+                        <div class="mt-1"><strong id="resTcSprayGal" class="text-2xl text-amber-400 font-mono">163.8</strong> <span class="text-sm text-slate-300">US gal</span></div>
+                        <div class="text-xs text-slate-400 mt-1 font-mono">&asymp; <span id="resTcSprayL" class="text-white">620.0</span> Litres</div>
+                    </div>
+                    <div class="bg-slate-800 rounded-lg p-4">
+                        <div class="text-[11px] text-slate-400 uppercase tracking-wide">Pure Emulsion Order</div>
+                        <div class="mt-1"><strong id="resTcEmulGal" class="text-2xl text-white font-mono">81.9</strong> <span class="text-sm text-slate-300">US gal</span></div>
+                        <div class="text-xs text-slate-400 mt-1 font-mono">&asymp; <span id="resTcEmulL" class="text-white">310.0</span> L (<span id="resTcDrums" class="text-amber-300">1.5</span> drums)</div>
+                    </div>
+                </div>
+
+                <div class="border-t border-slate-800 pt-3 space-y-2 text-xs font-mono">
+                    <div class="flex justify-between gap-2"><span class="text-slate-400 font-sans">Applied Truck Spray Rate</span><span><strong id="resTcAppliedRate" class="text-white">0.1404 gal/yd&sup2;</strong> <span class="text-slate-400">(<span id="resTcAppliedRateMetric">0.635</span> L/m&sup2;)</span></span></div>
+                    <div class="flex justify-between gap-2"><span class="text-slate-400 font-sans">Dilution Water Needed</span><span><strong id="resTcWaterGal" class="text-white">81.9 gal</strong> <span class="text-slate-400">(<span id="resTcWaterL">310.0</span> L)</span></span></div>
+                    <div class="flex justify-between gap-2"><span class="text-slate-400 font-sans">Net Residual Bitumen Mass</span><span><strong id="resTcBinderKg" class="text-white">181.6 kg</strong> <span class="text-slate-400">(<span id="resTcBinderLb">400</span> lb)</span></span></div>
+                    <div class="flex justify-between gap-2"><span class="text-slate-400 font-sans">Normalized Surface Area</span><strong id="resTcAreaNorm" class="text-white">1,111.1 yd&sup2; (929.0 m&sup2;)</strong></div>
+                    <div id="resTcCostRow" class="hidden flex justify-between gap-2"><span class="text-slate-400 font-sans">Est. Emulsion Material Cost</span><strong id="resTcCost" class="text-emerald-400">$0.00</strong></div>
+                </div>
+
+                <div class="bg-slate-800/70 border border-slate-700/80 rounded-lg p-3">
+                    <div class="text-[10px] uppercase tracking-wider text-slate-400 mb-1">Formula Breakdown (incl. wastage)</div>
+                    <p id="resTcFormulaLine" class="text-[11px] font-mono text-slate-200 leading-relaxed">1,111.1 yd&sup2; &times; [0.04 &divide; (0.57 &times; 0.50)] gal/yd&sup2; &times; 1.05 = 163.8 gal diluted spray</p>
+                </div>
+
+                <div class="flex gap-2 pt-1">
+                    <button type="button" id="tcCopyBtn" class="flex-1 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs py-2 px-3 rounded-lg cursor-pointer transition-colors">Copy Takeoff</button>
+                    <button type="button" id="tcPrintBtn" class="bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 font-semibold text-xs py-2 px-4 rounded-lg cursor-pointer transition-colors">Print</button>
+                </div>
+
+                <p class="text-[11px] text-slate-400">Drum count uses standard 55 US gal (208 L) drums of undiluted emulsion. Verify spray bar nozzle calibration and field surface absorption before paving.</p>
+            </div>
+        </div>
+
+        <!-- APPLICATION RATE TABLE -->
+        <section id="rate-table" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm scroll-mt-20">
+            <h2 class="text-2xl font-bold text-slate-900">Standard Tack Coat Application Rates by Surface Type</h2>
+            <p>Specifications define tack coat by <strong>residual asphalt rate</strong>—the net bitumen film remaining after the water in the emulsion breaks. Distributor operators must convert that residual number into an <strong>applied spray rate</strong> matching the emulsion residue percentage (typically 57%–60% for SS-1h or CSS-1h) and water dilution ratio.</p>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs border-collapse min-w-[560px]">
+                    <caption class="sr-only">Standard residual and diluted tack coat application rates by existing pavement condition</caption>
+                    <thead>
+                        <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                            <th scope="col" class="p-2.5">Existing Surface Condition</th>
+                            <th scope="col" class="p-2.5">Residual Binder (gal/yd&sup2;)</th>
+                            <th scope="col" class="p-2.5">Residual (L/m&sup2;)</th>
+                            <th scope="col" class="p-2.5">Undiluted Emulsion 57% (gal/yd&sup2;)</th>
+                            <th scope="col" class="p-2.5">1:1 Diluted Spray (gal/yd&sup2;)</th>
+                            <th scope="col" class="p-2.5">1:1 Spray per 1,000 ft&sup2;</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 text-slate-700">
+                        <tr>
+                            <th scope="row" class="p-2.5 font-sans font-semibold text-left">New / Tight HMA Lift</th>
+                            <td class="p-2.5 font-mono">0.02 – 0.03</td>
+                            <td class="p-2.5 font-mono">0.09 – 0.14</td>
+                            <td class="p-2.5 font-mono">0.035 – 0.053</td>
+                            <td class="p-2.5 font-mono">0.070 – 0.105</td>
+                            <td class="p-2.5 font-mono">7.8 – 11.7 gal</td>
+                        </tr>
+                        <tr class="bg-amber-50/70">
+                            <th scope="row" class="p-2.5 font-sans font-semibold text-left">Aged / Oxidized Asphalt</th>
+                            <td class="p-2.5 font-mono">0.04 – 0.06</td>
+                            <td class="p-2.5 font-mono">0.18 – 0.27</td>
+                            <td class="p-2.5 font-mono">0.070 – 0.105</td>
+                            <td class="p-2.5 font-mono font-bold text-slate-900">0.140 – 0.211</td>
+                            <td class="p-2.5 font-mono">15.6 – 23.4 gal</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="p-2.5 font-sans font-semibold text-left">Cold-Milled HMA (Textured)</th>
+                            <td class="p-2.5 font-mono">0.06 – 0.08</td>
+                            <td class="p-2.5 font-mono">0.27 – 0.36</td>
+                            <td class="p-2.5 font-mono">0.105 – 0.140</td>
+                            <td class="p-2.5 font-mono">0.211 – 0.281</td>
+                            <td class="p-2.5 font-mono">23.4 – 31.2 gal</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="p-2.5 font-sans font-semibold text-left">Portland Cement Concrete (PCC)</th>
+                            <td class="p-2.5 font-mono">0.04 – 0.05</td>
+                            <td class="p-2.5 font-mono">0.18 – 0.23</td>
+                            <td class="p-2.5 font-mono">0.070 – 0.088</td>
+                            <td class="p-2.5 font-mono">0.140 – 0.175</td>
+                            <td class="p-2.5 font-mono">15.6 – 19.5 gal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-xs text-slate-500">Values above assume standard SS-1h or CSS-1h slow-setting emulsion with 57% asphalt residue. Multiply residual L/m&sup2; by ~1.03 for kg/m&sup2; net bitumen binder weight, verified via our <a href="/bitumen-density" target="_blank" rel="noopener" class="text-amber-700 underline">bitumen density</a> converter.</p>
+        </section>
+
+        <!-- HOW TO CALCULATE TACK COAT -->
+        <section id="formula" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm scroll-mt-20">
+            <h2 class="text-2xl font-bold text-slate-900">How to Calculate Tack Coat Quantity &amp; Gallons</h2>
+            <p>Knowing <strong>how to calculate tack coat</strong> accurately prevents two costly mistakes: under-ordering neat emulsion before milling starts, or flooding a fresh asphalt lift with excess water-diluted binder that causes tracking and slippage. Follow this exact engineering sequence to see <strong>how to calculate gallons of tack coat</strong> from any DOT or contractor spec:</p>
+
+            <figure class="my-4">
+                <img src="/blog-images/tack-coat-residual-vs-diluted-rate.webp" width="1200" height="670" alt="Engineering schematic showing how 0.04 gal/yd2 target residual tack binder divides by 57 percent emulsion residue and 0.50 dilution to equal 0.14 gal/yd2 diluted spray rate" class="w-full h-auto rounded-xl border border-slate-200 bg-white" loading="lazy" decoding="async">
+                <figcaption class="text-xs text-slate-500 mt-2">Converting a project&#x27;s target residual binder rate (left) into the actual distributor truck spray bar setting (right) for 1:1 diluted CSS-1h.</figcaption>
+            </figure>
+
+            <div class="bg-slate-50 p-4 rounded-lg font-mono text-xs border border-slate-200 space-y-1.5">
+                <div>1. Paving Area (yd&sup2;) = Area (ft&sup2;) &divide; 9 &nbsp;|&nbsp; Area (m&sup2;) &times; 1.19599</div>
+                <div>2. Applied Spray Rate = Residual Rate &divide; (Residue % &divide; 100 &times; Emulsion Share)</div>
+                <div>3. Diluted Spray Gallons = Area (yd&sup2;) &times; Applied Spray Rate (gal/yd&sup2;) &times; (1 + Wastage %)</div>
+                <div>4. Pure Emulsion Order (gal) = Diluted Spray Gallons &times; Emulsion Share</div>
+                <div>5. Mixing Water (gal) = Diluted Spray Gallons &minus; Pure Emulsion Order</div>
+                <div>6. Litres &amp; Drums: Litres = US Gallons &times; 3.78541 &nbsp;|&nbsp; 55-gal Drums = Pure Emulsion &divide; 55</div>
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-800 pt-2">Imperial example: How to calculate gallons of tack coat for 10,000 sq ft</h3>
+            <div class="bg-slate-50 p-4 rounded-lg font-mono text-xs border border-slate-200 space-y-1">
+                <div>Area = 10,000 ft&sup2; &divide; 9 = <strong>1,111.1 yd&sup2;</strong> (aged driveway overlay)</div>
+                <div>Target Residual = 0.04 gal/yd&sup2;, using CSS-1h (57% residue) diluted 1:1 (0.50 share)</div>
+                <div>Applied Spray Rate = 0.04 &divide; (0.57 &times; 0.50) = <strong>0.1404 gal/yd&sup2;</strong></div>
+                <div>Net Diluted Spray = 1,111.1 &times; 0.1404 = 156.0 gal (+ 5% overlap = <strong>163.8 US gal</strong>)</div>
+                <div>Purchase Order = 163.8 &times; 0.50 = <strong>81.9 gal neat CSS-1h</strong> (~1.5 drums) + <strong>81.9 gal water</strong></div>
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-800 pt-2">Metric example: How to calculate tack coat quantity on 3,500 m&sup2; milled lane</h3>
+            <div class="bg-slate-50 p-4 rounded-lg font-mono text-xs border border-slate-200 space-y-1">
+                <div>Area = 500 m &times; 7.0 m = <strong>3,500 m&sup2;</strong> (milled wearing course prep)</div>
+                <div>Target Residual = 0.25 L/m&sup2;, using 57% emulsion diluted 1:1 (0.50 share)</div>
+                <div>Applied Spray Rate = 0.25 &divide; (0.57 &times; 0.50) = <strong>0.877 L/m&sup2;</strong></div>
+                <div>Total Diluted Spray (with 5% overlap) = 3,500 &times; 0.877 &times; 1.05 = <strong>3,223.7 L</strong> (~851.6 US gal)</div>
+                <div>Pure Emulsion Order = 3,223.7 &times; 0.50 = <strong>1,611.8 L neat emulsion</strong> (~7.75 drums of 208 L)</div>
+            </div>
+
+            <h3 class="text-lg font-bold text-slate-800 pt-2">How to use the tack coat calculator</h3>
+            <ol class="list-decimal list-inside space-y-1 text-xs text-slate-600">
+                <li><strong>Enter area</strong> directly in ft&sup2;, yd&sup2;, or m&sup2;, or switch to <strong>L &times; W</strong> for rectangular driveways and road lanes.</li>
+                <li><strong>Pick the existing surface condition</strong> (new HMA, oxidized asphalt, milled surface, or concrete) to load the recommended residual rate.</li>
+                <li><strong>Check the specification basis:</strong> select <em>Target Residual Binder Rate</em> when reading DOT/engineering specs, or <em>Direct Diluted Spray Rate</em> if your supplier already specifies wet tank spray rate.</li>
+                <li><strong>Match emulsion residue % and dilution ratio</strong> to your distributor tank ticket (1:1 is most common for uniform coverage; undiluted or trackless grades reduce water wait time).</li>
+                <li><strong>Add 5% wastage</strong> for edge lap, valve prime, and rough patches, then enter optional emulsion $/gal to budget material cost.</li>
+            </ol>
+        </section>
+
+        <!-- FIELD BEST PRACTICES & RELATED WORKFLOW -->
+        <section id="field-guide" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm scroll-mt-20">
+            <h2 class="text-2xl font-bold text-slate-900">Tack Coat Cost, Breaking Time &amp; Surface Comparison</h2>
+            <p>A proper tack coat costs a fraction of total paving—typically <strong>$2.50 to $4.50 per undiluted gallon</strong> in bulk or <strong>$0.04 to $0.12 per sq ft</strong> installed—yet skipping it is the leading cause of overlay slippage and crescent cracking. For full project budgeting across milling, tack spray, and paving lifts, combine this tool with our <a href="/dbm-bc-calculator" target="_blank" rel="noopener" class="text-amber-700 underline">dbm bc calculator</a> for structural road courses or follow step 5 in our <a href="/blog/asphalt-resurfacing" target="_blank" rel="noopener" class="text-amber-700 underline">asphalt resurfacing</a> guide.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                <div class="bg-slate-50 border border-slate-200 rounded-lg p-4 space-y-1.5">
+                    <h3 class="font-bold text-sm text-slate-900">Distributor Spray Checklist</h3>
+                    <ul class="list-disc list-inside space-y-1">
+                        <li><strong>Sweep clean &amp; dry first:</strong> Dust, loose millings, and standing water block adhesion.</li>
+                        <li><strong>Target 100% uniform mist:</strong> Double- or triple-overlap spray bar fans prevent bare streaks without pooling in wheel ruts.</li>
+                        <li><strong>Wait for the break:</strong> Let brown emulsion turn jet black (15–45 min) before haul trucks drive onto the mat.</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-lg p-4 space-y-1.5">
+                    <h3 class="font-bold text-sm text-slate-900">Tack Coat vs. Seal Coat &amp; Mix Binder</h3>
+                    <ul class="list-disc list-inside space-y-1">
+                        <li><strong>Tack coat:</strong> Ultra-thin bonding film between lifts—use this <strong>tack coat calculator</strong>.</li>
+                        <li><strong>Seal coat:</strong> Thick surface protection for finished driveways—estimate with our <a href="/seal-coat-calculator" target="_blank" rel="noopener" class="text-amber-700 underline">seal coat calculator</a>.</li>
+                        <li><strong>Internal mix binder:</strong> Asphalt plant bitumen content (4%–6%)—check via our <a href="/" target="_blank" rel="noopener" class="text-amber-700 underline">bitumen calculator</a> and <a href="/blog/bitumen-formula" target="_blank" rel="noopener" class="text-amber-700 underline">bitumen formula</a> guide.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-3 scroll-mt-20">
+            <h2 class="text-2xl font-bold text-slate-900">Tack Coat Calculator FAQ</h2>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">How do I calculate gallons of tack coat for a paving project?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">Convert pavement area to square yards (sq ft &divide; 9) and multiply by your applied spray rate in gal/yd&sup2;. Because engineering specs state target residual asphalt rate (e.g., 0.04 gal/yd&sup2;), divide that residual rate by your emulsion residue fraction (0.57 for CSS-1h) and dilution share (0.50 for 1:1 water dilution) before multiplying by area.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">What is the standard tack coat application rate?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">Typical residual binder targets are 0.02 to 0.04 gal/yd&sup2; (0.09–0.18 L/m&sup2;) on tight new HMA, 0.04 to 0.06 gal/yd&sup2; (0.18–0.27 L/m&sup2;) on oxidized asphalt, and 0.06 to 0.08 gal/yd&sup2; (0.27–0.36 L/m&sup2;) on textured cold-milled pavement.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">What is the difference between residual rate and diluted spray rate?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">Residual rate measures only pure asphalt left on the road once water evaporates. Diluted spray rate is the total wet liquid pumped from the distributor truck. With 57% emulsion diluted 1:1, the wet spray volume is roughly 3.51 times the residual binder target.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">How much area does 1 gallon or 1 drum of tack coat cover?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">At a 1:1 diluted spray rate of 0.14 gal/yd&sup2; (0.04 gal/yd&sup2; residual), 1 US gallon of diluted tack covers about 7.1 sq yd (64 sq ft). One 55-gallon drum of neat SS-1h diluted 1:1 yields 110 gallons of spray and covers roughly 785 sq yd (7,065 sq ft).</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">Does tack coat get included inside asphalt mix tonnage?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">No. Tonnage from an <a href="/asphalt-calculator" target="_blank" rel="noopener" class="text-amber-700 underline">asphalt calculator</a> covers only the compacted lift itself. Tack coat is applied externally between courses and must always be estimated separately by surface area.</div>
+            </details>
+            <details class="group border border-slate-200 rounded-lg bg-slate-50 open:bg-white">
+                <summary class="cursor-pointer select-none list-none flex justify-between items-center gap-3 p-4 font-semibold text-slate-800 text-sm [&::-webkit-details-marker]:hidden">
+                    <h3 class="text-sm font-semibold">How long should tack coat cure before paving?</h3>
+                    <span class="text-amber-600 text-lg leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+                </summary>
+                <div class="px-4 pb-4 text-sm text-slate-600 leading-relaxed">Allow the emulsion to break—shifting from chocolate brown to jet black—until it feels tacky rather than watery, typically 15 to 45 minutes depending on sunlight, wind, humidity, and application rate.</div>
+            </details>
+        </section>
+
+        <!-- SOURCES -->
+        <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-2 text-slate-600 text-xs">
+            <h2 class="text-base font-bold text-slate-900">Engineering Standards &amp; Notes</h2>
+            <p>Residual and diluted spray guidelines reflect standard state highway agency practice across <a href="https://dot.ca.gov/" target="_blank" rel="nofollow noopener noreferrer" class="text-amber-700 underline">Caltrans (California DOT)</a>, <a href="https://www.wsdot.wa.gov/" target="_blank" rel="nofollow noopener noreferrer" class="text-amber-700 underline">WSDOT (Washington State DOT)</a>, and <a href="https://www.txdot.gov/" target="_blank" rel="nofollow noopener noreferrer" class="text-amber-700 underline">TxDOT (Texas DOT)</a> standard specifications for SS-1h, CSS-1h, and trackless tack emulsions. Always check project special provisions, nozzle calibration, and surface porosity before ordering material. See our <a href="/disclaimer" target="_blank" rel="noopener" class="text-amber-700 underline">disclaimer</a> and <a href="/about" target="_blank" rel="noopener" class="text-amber-700 underline">about page</a>.</p>
+        </section>
+
+        <!-- RELATED -->
+        <section class="bg-slate-100 border border-slate-200 rounded-xl p-6">
+            <h2 class="text-base font-bold text-slate-900 mb-3">Related Calculators &amp; Guides</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 text-xs font-semibold">
+                <a href="/dbm-bc-calculator" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">dbm bc calculator &rarr;</a>
+                <a href="/" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">bitumen calculator &rarr;</a>
+                <a href="/asphalt-calculator" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">asphalt calculator &rarr;</a>
+                <a href="/seal-coat-calculator" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">seal coat calculator &rarr;</a>
+                <a href="/asphalt-density" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">asphalt density &rarr;</a>
+                <a href="/bitumen-density" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">bitumen density &rarr;</a>
+                <a href="/asphalt-cost-calculator" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">asphalt cost calculator &rarr;</a>
+                <a href="/blog/asphalt-resurfacing" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">asphalt resurfacing &rarr;</a>
+                <a href="/blog/bitumen-formula" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">bitumen formula &rarr;</a>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="toast" role="status" aria-live="polite" class="fixed bottom-4 right-4 px-4 py-3 rounded-lg shadow-lg text-sm font-medium opacity-0 pointer-events-none transition-opacity duration-300 z-50 bg-slate-900 text-white border border-slate-700"></div>
+
+    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>&#169; <span id="currentYear">2026</span> Bitumen Calculator. For estimation purposes only.</div>
+            <div class="flex gap-4 flex-wrap justify-center">
+                <a href="/about" target="_blank" rel="noopener" class="hover:text-white transition-colors">About Us</a>
+                <a href="/contact" target="_blank" rel="noopener" class="hover:text-white transition-colors">Contact Us</a>
+                <a href="/terms" target="_blank" rel="noopener" class="hover:text-white transition-colors">Terms of Service</a>
+                <a href="/privacy" target="_blank" rel="noopener" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="/disclaimer" target="_blank" rel="noopener" class="hover:text-white transition-colors">Disclaimer</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    (function () {
+        var GAL_TO_L = 3.785411784;
+        var YD2_TO_M2 = 0.83612736;
+        var FT2_TO_YD2 = 1 / 9;
+        var BINDER_KG_PER_L = 1.03;
+        var KG_TO_LB = 2.20462262;
+        var DRUM_GAL = 55;
+
+        var SURFACE_RATES_GAL_YD2 = {
+            new_hma: 0.03,
+            oxidized: 0.04,
+            milled: 0.06,
+            pcc: 0.05
+        };
+
+        var areaMode = 'area';
+
+        function $(id) { return document.getElementById(id); }
+        function num(id) { var el = $(id); return el ? parseFloat(el.value) : NaN; }
+        function sel(id) { var el = $(id); return el ? el.value : ''; }
+        function fmt(n, d) {
+            return n.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+        }
+
+        function showToast(msg) {
+            var t = $('toast');
+            if (!t) return;
+            t.textContent = msg;
+            t.classList.remove('opacity-0', 'pointer-events-none');
+            t.classList.add('opacity-100');
+            setTimeout(function () {
+                t.classList.remove('opacity-100');
+                t.classList.add('opacity-0', 'pointer-events-none');
+            }, 2400);
+        }
+
+        function syncSurfaceRate() {
+            var surf = sel('tcSurface');
+            if (surf === 'custom' || !(surf in SURFACE_RATES_GAL_YD2)) return;
+            var baseGalYd2 = SURFACE_RATES_GAL_YD2[surf];
+            var rType = sel('tcRateType');
+            var resFrac = getResidueFraction();
+            var dilFrac = getDilutionFraction();
+            var valGalYd2 = rType === 'diluted' ? baseGalYd2 / (resFrac * dilFrac) : baseGalYd2;
+            var unit = sel('tcRateUnit');
+            var outVal = valGalYd2;
+            if (unit === 'L_m2') {
+                outVal = valGalYd2 * GAL_TO_L / YD2_TO_M2;
+            } else if (unit === 'kg_m2') {
+                outVal = (valGalYd2 * GAL_TO_L / YD2_TO_M2) * BINDER_KG_PER_L;
+            }
+            $('tcRate').value = outVal.toFixed(unit === 'gal_yd2' ? 3 : 2);
+        }
+
+        function getResidueFraction() {
+            var v = sel('tcResidue');
+            if (v === 'custom') {
+                var c = num('tcResidueCustom');
+                return isFinite(c) && c > 0 ? Math.min(Math.max(c, 10), 100) / 100 : 0.57;
+            }
+            return parseFloat(v) / 100;
+        }
+
+        function getDilutionFraction() {
+            var v = sel('tcDilution');
+            if (v === 'custom') {
+                var c = num('tcDilutionCustom');
+                return isFinite(c) && c > 0 ? Math.min(Math.max(c, 10), 100) / 100 : 0.50;
+            }
+            return parseFloat(v);
+        }
+
+        function setAreaMode(mode) {
+            areaMode = mode;
+            if (mode === 'area') {
+                $('tcAreaSingleWrap').classList.remove('hidden');
+                $('tcAreaSingleWrap').classList.add('flex');
+                $('tcAreaDimWrap').classList.add('hidden');
+                $('tcAreaDimWrap').classList.remove('grid');
+                $('tcModeArea').className = 'px-2 py-0.5 rounded font-semibold bg-white text-slate-900 shadow-sm cursor-pointer';
+                $('tcModeDim').className = 'px-2 py-0.5 rounded font-medium text-slate-600 hover:text-slate-900 cursor-pointer';
+            } else {
+                $('tcAreaSingleWrap').classList.add('hidden');
+                $('tcAreaSingleWrap').classList.remove('flex');
+                $('tcAreaDimWrap').classList.remove('hidden');
+                $('tcAreaDimWrap').classList.add('grid');
+                $('tcModeDim').className = 'px-2 py-0.5 rounded font-semibold bg-white text-slate-900 shadow-sm cursor-pointer';
+                $('tcModeArea').className = 'px-2 py-0.5 rounded font-medium text-slate-600 hover:text-slate-900 cursor-pointer';
+            }
+        }
+
+        function getAreaYd2() {
+            if (areaMode === 'area') {
+                var a = num('tcArea');
+                if (!isFinite(a) || a <= 0) return NaN;
+                var u = sel('tcAreaUnit');
+                if (u === 'yd2') return a;
+                if (u === 'ft2') return a * FT2_TO_YD2;
+                return a / YD2_TO_M2;
+            }
+            var l = num('tcLen');
+            var w = num('tcWid');
+            if (!isFinite(l) || l <= 0 || !isFinite(w) || w <= 0) return NaN;
+            var du = sel('tcDimUnit');
+            var prod = l * w;
+            if (du === 'yd') return prod;
+            if (du === 'ft') return prod * FT2_TO_YD2;
+            return prod / YD2_TO_M2;
+        }
+
+        function calculate() {
+            var errEl = $('tcError');
+            var areaYd2 = getAreaYd2();
+            var rateRaw = num('tcRate');
+            var waste = num('tcWaste');
+            var price = num('tcPrice');
+
+            if (!isFinite(areaYd2) || areaYd2 <= 0 || !isFinite(rateRaw) || rateRaw <= 0) {
+                errEl.textContent = 'Please enter a valid positive surface area and tack coat rate.';
+                errEl.classList.remove('hidden');
+                return;
+            }
+            errEl.classList.add('hidden');
+
+            var wastePct = isFinite(waste) && waste >= 0 ? waste : 0;
+            var resFrac = getResidueFraction();
+            var dilFrac = getDilutionFraction();
+            var rateUnit = sel('tcRateUnit');
+            var rateType = sel('tcRateType');
+
+            // Convert input rate to US gal / yd2
+            var inputGalYd2 = rateRaw;
+            if (rateUnit === 'L_m2') {
+                inputGalYd2 = rateRaw * YD2_TO_M2 / GAL_TO_L;
+            } else if (rateUnit === 'kg_m2') {
+                inputGalYd2 = (rateRaw / BINDER_KG_PER_L) * YD2_TO_M2 / GAL_TO_L;
+            }
+
+            var appliedSprayGalYd2 = rateType === 'residual'
+                ? inputGalYd2 / (resFrac * dilFrac)
+                : inputGalYd2;
+
+            var residualGalYd2 = rateType === 'residual'
+                ? inputGalYd2
+                : inputGalYd2 * resFrac * dilFrac;
+
+            var areaM2 = areaYd2 * YD2_TO_M2;
+            var factor = 1 + wastePct / 100;
+
+            var dilutedGal = areaYd2 * appliedSprayGalYd2 * factor;
+            var dilutedL = dilutedGal * GAL_TO_L;
+
+            var emulsionGal = dilutedGal * dilFrac;
+            var emulsionL = emulsionGal * GAL_TO_L;
+
+            var waterGal = dilutedGal - emulsionGal;
+            var waterL = dilutedL - emulsionL;
+
+            var drums = emulsionGal / DRUM_GAL;
+
+            var residualGal = areaYd2 * residualGalYd2 * factor;
+            var binderKg = residualGal * GAL_TO_L * BINDER_KG_PER_L;
+            var binderLb = binderKg * KG_TO_LB;
+
+            var appliedSprayLM2 = appliedSprayGalYd2 * GAL_TO_L / YD2_TO_M2;
+
+            // Badge label
+            if (Math.abs(dilFrac - 1) < 0.001) {
+                $('tcSprayBadge').textContent = 'Undiluted (100% Emulsion)';
+            } else if (Math.abs(dilFrac - 0.5) < 0.01) {
+                $('tcSprayBadge').textContent = '1:1 Diluted Mix';
+            } else {
+                $('tcSprayBadge').textContent = Math.round(dilFrac * 100) + '% Emulsion Share';
+            }
+
+            $('resTcSprayGal').textContent = fmt(dilutedGal, dilutedGal >= 100 ? 1 : 2);
+            $('resTcSprayL').textContent = fmt(dilutedL, dilutedL >= 100 ? 1 : 2);
+            $('resTcEmulGal').textContent = fmt(emulsionGal, emulsionGal >= 100 ? 1 : 2);
+            $('resTcEmulL').textContent = fmt(emulsionL, emulsionL >= 100 ? 1 : 2);
+            $('resTcDrums').textContent = fmt(drums, 2);
+
+            $('resTcAppliedRate').textContent = fmt(appliedSprayGalYd2, 4) + ' gal/yd\u00B2';
+            $('resTcAppliedRateMetric').textContent = fmt(appliedSprayLM2, 3);
+            $('resTcWaterGal').textContent = fmt(waterGal, waterGal >= 100 ? 1 : 2) + ' gal';
+            $('resTcWaterL').textContent = fmt(waterL, waterL >= 100 ? 1 : 2);
+            $('resTcBinderKg').textContent = fmt(binderKg, 1) + ' kg';
+            $('resTcBinderLb').textContent = fmt(binderLb, 0);
+            $('resTcAreaNorm').textContent = fmt(areaYd2, 1) + ' yd\u00B2 (' + fmt(areaM2, 1) + ' m\u00B2)';
+
+            if (isFinite(price) && price > 0) {
+                var cost = sel('tcCostUnit') === 'gal' ? emulsionGal * price : emulsionL * price;
+                $('resTcCost').textContent = '$' + fmt(cost, 2);
+                $('resTcCostRow').classList.remove('hidden');
+            } else {
+                $('resTcCostRow').classList.add('hidden');
+            }
+
+            if (rateType === 'residual') {
+                $('resTcFormulaLine').textContent =
+                    fmt(areaYd2, 1) + ' yd\u00B2 \u00D7 [' + fmt(residualGalYd2, 3) +
+                    ' \u00F7 (' + fmt(resFrac, 2) + ' \u00D7 ' + fmt(dilFrac, 2) +
+                    ')] gal/yd\u00B2 \u00D7 ' + fmt(factor, 2) + ' = ' + fmt(dilutedGal, 1) + ' gal diluted spray';
+            } else {
+                $('resTcFormulaLine').textContent =
+                    fmt(areaYd2, 1) + ' yd\u00B2 \u00D7 ' + fmt(appliedSprayGalYd2, 4) +
+                    ' gal/yd\u00B2 \u00D7 ' + fmt(factor, 2) + ' = ' + fmt(dilutedGal, 1) +
+                    ' gal diluted (' + fmt(emulsionGal, 1) + ' gal emulsion)';
+            }
+        }
+
+        // Event wiring
+        $('tcModeArea').addEventListener('click', function () { setAreaMode('area'); calculate(); });
+        $('tcModeDim').addEventListener('click', function () { setAreaMode('dim'); calculate(); });
+
+        $('tcSurface').addEventListener('change', function () {
+            syncSurfaceRate();
+            calculate();
+        });
+        $('tcRateType').addEventListener('change', function () {
+            if (sel('tcSurface') !== 'custom') syncSurfaceRate();
+            calculate();
+        });
+        $('tcRateUnit').addEventListener('change', function () {
+            if (sel('tcSurface') !== 'custom') syncSurfaceRate();
+            calculate();
+        });
+        $('tcRate').addEventListener('input', function () {
+            $('tcSurface').value = 'custom';
+            calculate();
+        });
+
+        $('tcResidue').addEventListener('change', function () {
+            var isCustom = sel('tcResidue') === 'custom';
+            $('tcResidueCustom').classList.toggle('hidden', !isCustom);
+            calculate();
+        });
+        $('tcDilution').addEventListener('change', function () {
+            var isCustom = sel('tcDilution') === 'custom';
+            $('tcDilutionCustom').classList.toggle('hidden', !isCustom);
+            calculate();
+        });
+
+        ['tcArea', 'tcAreaUnit', 'tcLen', 'tcWid', 'tcDimUnit', 'tcResidueCustom', 'tcDilutionCustom', 'tcWaste', 'tcPrice', 'tcCostUnit'].forEach(function (id) {
+            var el = $(id);
+            if (el) {
+                el.addEventListener('input', calculate);
+                el.addEventListener('change', calculate);
+            }
+        });
+
+        document.querySelectorAll('.tc-preset-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var p = btn.getAttribute('data-tc-preset');
+                setAreaMode('area');
+                $('tcRateType').value = 'residual';
+                $('tcResidue').value = '57';
+                $('tcResidueCustom').classList.add('hidden');
+                $('tcWaste').value = '5';
+                if (p === 'driveway') {
+                    $('tcArea').value = '10000';
+                    $('tcAreaUnit').value = 'ft2';
+                    $('tcSurface').value = 'oxidized';
+                    $('tcRateUnit').value = 'gal_yd2';
+                    $('tcDilution').value = '0.5';
+                } else if (p === 'milled') {
+                    $('tcArea').value = '3500';
+                    $('tcAreaUnit').value = 'm2';
+                    $('tcSurface').value = 'milled';
+                    $('tcRateUnit').value = 'L_m2';
+                    $('tcDilution').value = '0.5';
+                } else if (p === 'new_hma') {
+                    $('tcArea').value = '2500';
+                    $('tcAreaUnit').value = 'yd2';
+                    $('tcSurface').value = 'new_hma';
+                    $('tcRateUnit').value = 'gal_yd2';
+                    $('tcDilution').value = '1.0';
+                }
+                $('tcDilutionCustom').classList.add('hidden');
+                syncSurfaceRate();
+                calculate();
+            });
+        });
+
+        $('tackForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            calculate();
+        });
+
+        $('tcResetBtn').addEventListener('click', function () {
+            setAreaMode('area');
+            $('tcArea').value = '10000';
+            $('tcAreaUnit').value = 'ft2';
+            $('tcSurface').value = 'oxidized';
+            $('tcRateType').value = 'residual';
+            $('tcRate').value = '0.04';
+            $('tcRateUnit').value = 'gal_yd2';
+            $('tcResidue').value = '57';
+            $('tcResidueCustom').classList.add('hidden');
+            $('tcDilution').value = '0.5';
+            $('tcDilutionCustom').classList.add('hidden');
+            $('tcWaste').value = '5';
+            $('tcPrice').value = '';
+            calculate();
+        });
+
+        $('tcCopyBtn').addEventListener('click', function () {
+            var summary = [
+                'Tack Coat Takeoff Summary (bitumencalculator.cloud/tack-coat-calculator)',
+                'Area: ' + $('resTcAreaNorm').textContent,
+                'Applied Spray Rate: ' + $('resTcAppliedRate').textContent + ' (' + $('resTcAppliedRateMetric').textContent + ' L/m2)',
+                'Diluted Tack Spray Needed: ' + $('resTcSprayGal').textContent + ' US gal (' + $('resTcSprayL').textContent + ' L)',
+                'Pure Emulsion to Order: ' + $('resTcEmulGal').textContent + ' US gal (' + $('resTcEmulL').textContent + ' L / ' + $('resTcDrums').textContent + ' drums)',
+                'Dilution Water: ' + $('resTcWaterGal').textContent + ' (' + $('resTcWaterL').textContent + ' L)',
+                'Net Residual Bitumen: ' + $('resTcBinderKg').textContent + ' (' + $('resTcBinderLb').textContent + ' lb)'
+            ].join('\n');
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(summary).then(function () {
+                    showToast('Tack coat takeoff copied to clipboard.');
+                }, function () {
+                    showToast('Clipboard blocked in browser.');
+                });
+            }
+        });
+
+        $('tcPrintBtn').addEventListener('click', function () {
+            if (typeof window.print === 'function') window.print();
+        });
+
+        var yr = $('currentYear');
+        if (yr) yr.textContent = String(new Date().getFullYear());
+        calculate();
+    })();
+    </script>
+</body>
+</html>
