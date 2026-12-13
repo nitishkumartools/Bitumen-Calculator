@@ -202,6 +202,7 @@
                 <a href="#converter" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Converter</a>
                 <a href="#density-by-grade" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Density by grade</a>
                 <a href="#kg-to-litres" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Kg to litres</a>
+                <a href="#bitumen-weight-drums" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">kg, litres &amp; drums</a>
                 <a href="#formula" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Formula &amp; examples</a>
                 <a href="#temperature" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">Temperature effect</a>
                 <a href="#faq" class="bg-white border border-slate-200 rounded-full px-3 py-1 hover:border-amber-500">FAQ</a>
@@ -279,7 +280,29 @@
                 </table>
             </div>
 
-            <p class="text-xs text-slate-500">These are typical reference ranges. Emulsion and cutback values depend heavily on the product and solvent or water content, so treat them as indicative. For purchasing or quality control, use the specific gravity on your supplier's test certificate.</p>
+            <h3 class="text-lg font-bold text-slate-800 pt-2">VG-30, VG-40 and 60/70 Bitumen Density Table</h3>
+            <p class="text-xs text-slate-600">Reference densities for the three most common paving grades at ambient test temperatures (15°C–27°C per ASTM D70 / IS 1202). Under IS 73:2013, specific gravity is no longer a mandatory pass/fail limit (older editions specified min. 0.99), so suppliers such as IOCL and HPCL report measured values on each batch Certificate of Analysis.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs border-collapse min-w-[520px]">
+                    <caption class="sr-only">VG-30, VG-40 and 60/70 bitumen density and specific gravity comparison</caption>
+                    <thead>
+                        <tr class="bg-slate-100 border-b border-slate-200 text-slate-700 font-semibold">
+                            <th scope="col" class="p-2">Bitumen grade</th>
+                            <th scope="col" class="p-2">Standard / Spec</th>
+                            <th scope="col" class="p-2">Specific gravity</th>
+                            <th scope="col" class="p-2">Density (kg/m³)</th>
+                            <th scope="col" class="p-2">kg/L</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 font-mono text-slate-700">
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">VG-30</th><td class="p-2 font-sans">IS 73 / IS 1202 (27°C / 15°C)</td><td class="p-2">1.020 – 1.040</td><td class="p-2">1,020 – 1,040</td><td class="p-2">1.02 – 1.04</td></tr>
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">VG-40</th><td class="p-2 font-sans">IS 73 / Supplier CoA (IOCL, HPCL; min. 0.99)</td><td class="p-2">1.020 – 1.050</td><td class="p-2">1,020 – 1,050</td><td class="p-2">1.02 – 1.05</td></tr>
+                        <tr><th scope="row" class="p-2 font-sans font-medium text-left">60/70 Penetration</th><td class="p-2 font-sans">ASTM D70 / EN 12591 (15°C)</td><td class="p-2">1.020 – 1.040</td><td class="p-2">1,020 – 1,040</td><td class="p-2">1.02 – 1.04</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="text-xs text-slate-500">These are typical reference ranges. Emulsion and cutback values depend heavily on the product and solvent or water content, so treat them as indicative. For purchasing or quality control, use the specific gravity on your supplier&#x27;s test certificate.</p>
         </section>
 
         <!-- KG TO LITRES -->
@@ -312,6 +335,50 @@
                 <div>Kilograms = Litres × 1.03</div>
             </div>
             <p class="text-xs text-slate-500">Bitumen is usually bought and sold by weight (tonnes), because its volume changes with temperature. Convert to litres only when you need tank or spray-rate volumes, and correct for temperature (see below).</p>
+        </section>
+
+        <!-- BITUMEN WEIGHT: KG, LITRES AND DRUMS -->
+        <section id="bitumen-weight-drums" class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm space-y-4 text-slate-600 text-sm scroll-mt-20">
+            <h2 class="text-2xl font-bold text-slate-900">Bitumen Weight: kg, Litres and Drums</h2>
+            <p>Convert bitumen quantities between kilograms, litres, metric tonnes, and standard 200-litre drums using your supplier&#x27;s binder density (default 1.03 kg/L).</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div>
+                    <label for="bitWeightAmount" class="block text-xs font-semibold text-slate-600 mb-1">Amount</label>
+                    <input type="number" inputmode="decimal" id="bitWeightAmount" value="1" min="0" step="any" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500">
+                </div>
+                <div>
+                    <label for="bitWeightUnit" class="block text-xs font-semibold text-slate-600 mb-1">Unit</label>
+                    <select id="bitWeightUnit" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-slate-50">
+                        <option value="kg">kg (kilograms)</option>
+                        <option value="litres">litres (L)</option>
+                        <option value="tonnes" selected>tonnes (t)</option>
+                        <option value="drums">drums (200 L)</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="bitWeightDensity" class="block text-xs font-semibold text-slate-600 mb-1">Density (kg/L)</label>
+                    <input type="number" inputmode="decimal" id="bitWeightDensity" value="1.03" min="0.5" max="1.5" step="0.01" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-amber-500">
+                </div>
+            </div>
+
+            <div id="bitWeightResults" aria-live="polite" class="bg-slate-900 text-white p-4 rounded-lg grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-xs font-mono">
+                <div><span class="text-slate-400 block font-sans">Kilograms (kg)</span><strong id="resBWKg" class="text-amber-400 text-sm">1,000</strong></div>
+                <div><span class="text-slate-400 block font-sans">Litres (L)</span><strong id="resBWLitres" class="text-white text-sm">970.9</strong></div>
+                <div><span class="text-slate-400 block font-sans">Tonnes (t)</span><strong id="resBWTonnes" class="text-white text-sm">1.000</strong></div>
+                <div><span class="text-slate-400 block font-sans">Drums (200 L)</span><strong id="resBWDrums" class="text-white text-sm">4.85</strong></div>
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-lg font-mono text-xs border border-slate-200 space-y-1 text-slate-800">
+                <div>Litres = kg ÷ 1.03</div>
+                <div>kg = litres × 1.03</div>
+                <div>Drums (200 L) = litres ÷ 200</div>
+            </div>
+
+            <div class="bg-amber-50/70 border border-amber-200 rounded-lg p-4 text-xs text-slate-700 leading-relaxed space-y-1">
+                <p><strong>Worked example:</strong> 1 tonne (1,000 kg) = 1,000 &divide; 1.03 &asymp; <strong>971 litres</strong> &asymp; <strong>4.85 drums</strong>.</p>
+                <p>Because one litre of paving bitumen weighs about 1.03 kg at 15°C, a standard <strong>200 L drum holds about 206 kg</strong> of bitumen (200 &times; 1.03 = 206 kg).</p>
+            </div>
         </section>
 
         <!-- FORMULA -->
@@ -446,6 +513,8 @@
             <h2 class="text-base font-bold text-slate-900 mb-3">Related Calculators &amp; Guides</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 text-xs font-semibold">
                 <a href="https://bitumencalculator.cloud/" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Bitumen Quantity Calculator &rarr;</a>
+                <a href="https://bitumencalculator.cloud/dbm-bc-calculator" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">DBM &amp; BC Calculator &rarr;</a>
+                <a href="/blog/bitumen-formula" target="_blank" rel="noopener" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Bitumen Formula &rarr;</a>
                 <a href="https://bitumencalculator.cloud/asphalt-density" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Mix Density Guide &rarr;</a>
                 <a href="https://bitumencalculator.cloud/asphalt-calculator" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Quantity Calculator &rarr;</a>
                 <a href="https://bitumencalculator.cloud/asphalt-cost-calculator" class="bg-white p-3 rounded border border-slate-200 hover:border-amber-500">Asphalt Cost Calculator &rarr;</a>
@@ -515,6 +584,38 @@
         var sel = document.getElementById('bitDensityFromUnit');
         if (sel) sel.addEventListener('change', convertBitumenDensityUnits);
         convertBitumenDensityUnits();
+
+        function convertBitumenWeight() {
+            var amtEl = document.getElementById('bitWeightAmount');
+            var unitEl = document.getElementById('bitWeightUnit');
+            var densEl = document.getElementById('bitWeightDensity');
+            if (!amtEl || !unitEl || !densEl) return;
+            var amt = parseFloat(amtEl.value);
+            var dens = parseFloat(densEl.value);
+            if (!isFinite(amt) || amt < 0 || !isFinite(dens) || dens <= 0) {
+                ['resBWKg', 'resBWLitres', 'resBWTonnes', 'resBWDrums'].forEach(function (id) { setText(id, '–'); });
+                return;
+            }
+            var kg = 0, litres = 0;
+            var u = unitEl.value;
+            if (u === 'kg') { kg = amt; litres = kg / dens; }
+            else if (u === 'tonnes') { kg = amt * 1000; litres = kg / dens; }
+            else if (u === 'litres') { litres = amt; kg = litres * dens; }
+            else if (u === 'drums') { litres = amt * 200; kg = litres * dens; }
+            var tonnes = kg / 1000;
+            var drums = litres / 200;
+            setText('resBWKg', fmt(kg, 0, 1));
+            setText('resBWLitres', fmt(litres, 1, 1));
+            setText('resBWTonnes', fmt(tonnes, 3, 3));
+            setText('resBWDrums', fmt(drums, 2, 2));
+        }
+        ['bitWeightAmount', 'bitWeightDensity'].forEach(function (id) {
+            var el = document.getElementById(id);
+            if (el) el.addEventListener('input', convertBitumenWeight);
+        });
+        var bwUnit = document.getElementById('bitWeightUnit');
+        if (bwUnit) bwUnit.addEventListener('change', convertBitumenWeight);
+        convertBitumenWeight();
     })();
     </script>
 </body>
