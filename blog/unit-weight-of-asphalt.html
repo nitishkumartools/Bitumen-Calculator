@@ -413,46 +413,20 @@
                     <!-- HOW TO CALCULATE TONNAGE FROM UNIT WEIGHT (HowTo JSON-LD target) -->
                     <section id="how-to-calculate">
                         <h2 class="text-xl font-bold text-slate-900 mb-3">How to Calculate Asphalt Tonnage Using Unit Weight</h2>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-4">Follow these five engineering steps to turn pavement dimensions and asphalt unit weight into exact US short tons, metric tonnes, or structural deck loads:</p>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">Once you choose the right compacted unit weight (<strong>145 lb/ft&sup3;</strong> or <strong>2,400 kg/m&sup3;</strong>), turn area and depth into plant tons in three steps—or see full square-foot tables, short-ton vs. metric-tonne formulas, and truckload counts in our dedicated guide on <a href="/blog/how-to-calculate-asphalt-tonnage" target="_blank" rel="noopener" class="text-amber-700 font-semibold underline hover:text-amber-600">how to calculate asphalt tonnage</a>.</p>
 
-                        <div class="space-y-3 text-sm text-slate-600 leading-relaxed mb-5">
+                        <div class="space-y-3 text-sm text-slate-600 leading-relaxed mb-4">
                             <div class="bg-white border border-slate-200 rounded-xl p-4">
-                                <h3 class="font-bold text-slate-900 text-base mb-1">1. Measure Area and Compacted Design Thickness</h3>
-                                <p>Measure pavement length and width to find total area in square feet (sq ft) or square meters (m&sup2;), and confirm compacted lift depth in inches or millimeters (for example, 1,200 sq ft at 2.5 inches thick).</p>
-                            </div>
-                            <div class="bg-white border border-slate-200 rounded-xl p-4">
-                                <h3 class="font-bold text-slate-900 text-base mb-1">2. Convert Dimensions Into Unified Cubic Volume</h3>
-                                <p>Divide thickness in inches by 12 before multiplying by area in square feet to get cubic feet (ft&sup3;), or divide thickness in millimeters by 1,000 and multiply by area in m&sup2; to obtain cubic meters (m&sup3;).</p>
+                                <h3 class="font-bold text-slate-900 text-base mb-1">1. Find Compacted Cubic Volume</h3>
+                                <p>Multiply paving area by compacted lift depth in consistent units: <code>ft&sup2; &times; (inches &divide; 12) = ft&sup3;</code>, or <code>m&sup2; &times; (mm &divide; 1,000) = m&sup3;</code>.</p>
                             </div>
                             <div class="bg-white border border-slate-200 rounded-xl p-4">
-                                <h3 class="font-bold text-slate-900 text-base mb-1">3. Apply Job-Specific Unit Weight</h3>
-                                <p>Use the bulk density (G<sub>mb</sub> &times; 62.428 lb/ft&sup3; or 1,000 kg/m&sup3;) from your Job Mix Formula (JMF). When the mix ticket is not yet finalized, use 145 lb/ft&sup3; (2,323 kg/m&sup3;) for general driveways/lots or 150 lb/ft&sup3; (2,400 kg/m&sup3;) for dense highway mixes.</p>
+                                <h3 class="font-bold text-slate-900 text-base mb-1">2. Multiply Volume by Unit Weight &amp; Convert to Tons</h3>
+                                <p>Multiply cubic feet by lb/ft&sup3; and divide by 2,000 for US short tons (<code>1,000 ft&sup2; &times; 2 in &times; 145 &divide; 24,000 = 12.08 tons</code>), or multiply m&sup3; by t/m&sup3; (e.g., <code>2.40 t/m&sup3;</code>) for metric tonnes. Test values in our <a href="/square-feet-to-tons-calculator" target="_blank" rel="noopener" class="text-amber-700 underline hover:text-amber-600">square feet to tons calculator</a>.</p>
                             </div>
                             <div class="bg-white border border-slate-200 rounded-xl p-4">
-                                <h3 class="font-bold text-slate-900 text-base mb-1">4. Multiply Volume by Unit Weight and Convert to Tons</h3>
-                                <p>Multiply cubic feet by lb/ft&sup3; and divide by 2,000 lb/ton for US short tons, or multiply cubic meters by t/m&sup3; (e.g., 2.40 t/m&sup3;) for metric tonnes. Check instant results with our <a href="/square-feet-to-tons-calculator" target="_blank" rel="noopener" class="text-amber-700 underline hover:text-amber-600">square feet to tons calculator</a>.</p>
-                            </div>
-                            <div class="bg-white border border-slate-200 rounded-xl p-4">
-                                <h3 class="font-bold text-slate-900 text-base mb-1">5. Add 5% to 10% Allowance for Yield &amp; Base Irregularities</h3>
-                                <p>Subbase dips, hand-tamped aprons, and truck-bed retention consistently consume extra mix. Add 5% for flat milled surfaces or 10% for rough aggregate bases before placing your plant order in our <a href="/asphalt-calculator" target="_blank" rel="noopener" class="text-amber-700 underline hover:text-amber-600">asphalt quantity calculator</a>.</p>
-                            </div>
-                        </div>
-
-                        <!-- WORKED EXAMPLES -->
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-                            <div class="bg-slate-900 text-slate-200 rounded-xl p-4 space-y-1.5 font-mono">
-                                <div class="font-sans font-bold text-amber-400 text-sm">Imperial Example (145 lb/ft&sup3;)</div>
-                                <div>Area = 2,000 sq ft &bull; Thickness = 3 in (0.25 ft)</div>
-                                <div>Volume = 2,000 &times; 0.25 = 500 ft&sup3;</div>
-                                <div>Weight = 500 ft&sup3; &times; 145 lb/ft&sup3; = 72,500 lb</div>
-                                <div class="text-emerald-400 font-bold">US Short Tons = 72,500 &divide; 2,000 = 36.25 tons (+5% = 38.1 tons)</div>
-                            </div>
-                            <div class="bg-slate-900 text-slate-200 rounded-xl p-4 space-y-1.5 font-mono">
-                                <div class="font-sans font-bold text-amber-400 text-sm">Metric &amp; Structural Load Example (2,400 kg/m&sup3;)</div>
-                                <div>Area = 100 m&sup2; &bull; Thickness = 50 mm (0.05 m)</div>
-                                <div>Volume = 100 &times; 0.05 = 5.0 m&sup3;</div>
-                                <div>Mass = 5.0 m&sup3; &times; 2,400 kg/m&sup3; = 12,000 kg (12.0 tonnes)</div>
-                                <div class="text-emerald-400 font-bold">Dead Load = 0.05 m &times; 23.54 kN/m&sup3; = 1.18 kN/m&sup2; (24.6 psf)</div>
+                                <h3 class="font-bold text-slate-900 text-base mb-1">3. Add 5%–10% Allowance Before Ordering</h3>
+                                <p>Add 5%–10% for base dips and edges, then read our full step-by-step walkthrough on <a href="/blog/how-to-calculate-asphalt-tonnage" target="_blank" rel="noopener" class="text-amber-700 underline hover:text-amber-600">how to calculate asphalt tonnage</a> or enter your dimensions in the <a href="/asphalt-calculator" target="_blank" rel="noopener" class="text-amber-700 underline hover:text-amber-600">asphalt calculator</a>.</p>
                             </div>
                         </div>
                     </section>
@@ -615,6 +589,7 @@
                             <a href="/blog/bitumen-formula" target="_blank" rel="noopener" class="bg-white p-3.5 rounded-lg border border-slate-200 hover:border-amber-500 transition-colors">Bitumen Formula &rarr;<span class="block font-normal text-slate-500 mt-0.5">Tonnes, litres, PDF &amp; chemistry</span></a>
                             <a href="/asphalt-cost-calculator" target="_blank" rel="noopener" class="bg-white p-3.5 rounded-lg border border-slate-200 hover:border-amber-500 transition-colors">Asphalt Cost Calculator &rarr;<span class="block font-normal text-slate-500 mt-0.5">Material &amp; paving budgets</span></a>
                             <a href="/blog/asphalt-resurfacing" target="_blank" rel="noopener" class="bg-white p-3.5 rounded-lg border border-slate-200 hover:border-amber-500 transition-colors">Asphalt Resurfacing Guide &rarr;<span class="block font-normal text-slate-500 mt-0.5">Overlay depth, cost &amp; cure time</span></a>
+                            <a href="/blog/how-to-calculate-asphalt-tonnage" target="_blank" rel="noopener" class="bg-white p-3.5 rounded-lg border border-slate-200 hover:border-amber-500 transition-colors">how to calculate asphalt tonnage &rarr;<span class="block font-normal text-slate-500 mt-0.5">Formulas, sq ft chart &amp; trucks</span></a>
                             <a href="/blog/shim-pad-in-construction" target="_blank" rel="noopener" class="bg-white p-3.5 rounded-lg border border-slate-200 hover:border-amber-500 transition-colors">Shim Pad in Construction &rarr;<span class="block font-normal text-slate-500 mt-0.5">Bearing stress, stacks &amp; grout</span></a>
                         </div>
                     </section>
